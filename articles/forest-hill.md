@@ -1,8 +1,6 @@
 # Forest Hill
 
-![forest-hill](/images/forest-hill-1.jpeg)
-
-**Location:** near present 133rd St and Riverside Drive, Manhattan, New York.
+![forest-hill](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fforest-hill-1.jpeg)**Location:** near present 133rd St and Riverside Drive, Manhattan, New York.
 
 **Built:** early nineteenth century.
 
@@ -31,4 +29,5 @@ During the period of Lawrence residence, the naturalist and artist John James Au
 While residing at Forest Hill he developed close friendships with Victor Audubon and John Woodhouse Audubon, the sons of John James Audubon. These relationships linked the Lawrence and Audubon families through shared scientific interests and helped establish the Hudson River estates of upper Manhattan as an early setting for American ornithological observation and collaboration..
 
 **Later Development**
+
 The Forest Hill property was eventually absorbed into the urban grid as Manhattan expanded northward in the late nineteenth century. The site is now occupied by residential development near West 133rd Street and Riverside Drive, with no visible remains of the original house or landscape.
