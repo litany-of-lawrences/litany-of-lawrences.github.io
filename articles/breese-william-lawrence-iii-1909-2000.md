@@ -1,11 +1,12 @@
 # Breese, William Lawrence III (1909–2000)
 
-![breese-william-lawrence-iii-1909-2000](/images/breese-william-lawrence-iii-1909-2000-1.png)
+![breese-william-lawrence-iii-1909-2000](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreese-william-lawrence-iii-1909-2000-1.png)**Parents:** [William Lawrence](/lawrence-william-1776-1848/) Breese II (1882–1915) and Julia Kean Fish (1884–1960).
 
-**Parents:** [William Lawrence](/lawrence-william-1776-1848/) Breese II (1882–1915) and Julia Kean Fish (1884–1960).
-**Spouse:** Nora Magee (1915–1980).
+ **Spouse:** Nora Magee (1915–1980). 
+
 **Children:** Belinda Lawrence Breese (1941–), Peter Allan Breese (1946–), and Penelope Breese (1950–).
-**Kinship:** Seventh cousin twice removed of the post–World War II Smith generation.
+
+ **Kinship:** Seventh cousin twice removed of the post–World War II Smith generation.
 
 **Early Life and Education**
 
@@ -25,4 +26,4 @@ In 1966 he founded the Longview Foundation for Education in World Affairs and In
 
 [William Lawrence](/lawrence-william-1776-1848/) Breese III’s life traced a full arc from the trauma of war to international reconciliation and cultural exchange. A Harvard scholar, athlete, and humanitarian, he exemplified the Breese family’s enduring commitment to innovation, service, and intellectual engagement across generations.
 
-______________________________________________________________________________
+---
