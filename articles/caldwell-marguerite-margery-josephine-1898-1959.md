@@ -1,8 +1,11 @@
 # Caldwell, Marguerite “Margery” Josephine (1898–1959)
 
-**Parents:** [James Henry Caldwell (1865–1931)](/caldwell-james-henry-1865-1931/) and Marguerite Josephine Christie (1865–1919).
-**Married:** [Livingston Waddell Houston (1891–1977)](/houston-livingston-waddell-1891-1977/).
-**Children:** Margery Christie Houston (1917–2004) , Nancy Evans Houston (1918–2003), Mary Evans Houston (1919–  ), Carol Caldwell Houston (1929–1923).
+**Parents:** [James Henry Caldwell (1865–1931)](/caldwell-james-henry-1865-1931/) and Marguerite Josephine Christie (1865–1919). 
+
+**Married:** [Livingston Waddell Houston (1891–1977)](/houston-livingston-waddell-1891-1977/). 
+
+**Children:** Margery Christie Houston (1917–2004) , Nancy Evans Houston (1918–2003), Mary Evans Houston (1919– ), Carol Caldwell Houston (1929–1923). 
+
 **Kinship:** Second cousin once removed of the post–World War II Smith generation.
 
 **Early Life and Family**
