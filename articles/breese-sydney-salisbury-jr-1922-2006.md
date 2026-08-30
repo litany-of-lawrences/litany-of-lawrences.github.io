@@ -1,8 +1,11 @@
 # Breese, Sydney Salisbury Jr. (1922–2006)
 
-**Parents:** Sydney Salisbury Breese I (1883–1974) and Paula Augusta Matsner (1891–1977).
+**Parents:** Sydney Salisbury Breese I (1883–1974) and Paula Augusta Matsner (1891–1977). 
+
 **Spouse:** Anna Elaine Higgins (1925–2015).
-**Children:** Constance Breese (1957–), Jack Breese, and Peter Breese (1959–),
+
+**Children:** Constance Breese (1957–), Jack Breese, and Peter Breese (1959–). 
+
 **Kinship:** Seventh cousin twice removed of the post–World War II Smith generation.
 
 **Education and Career**
