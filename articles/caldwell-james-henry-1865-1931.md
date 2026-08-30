@@ -1,17 +1,18 @@
 # Caldwell, James Henry (1865–1931)
 
-![caldwell-james-henry-1865-1931](/images/caldwell-james-henry-1865-1931-1.jpeg)
+![caldwell-james-henry-1865-1931](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-james-henry-1865-1931-1.jpeg)**Parents:** Edward Holland Caldwell (1844–1872) and Caroline Amelia Shields (1856–1934). 
 
-**Parents:** Edward Holland Caldwell (1844–1872) and Caroline Amelia Shields (1856–1934).
-**Married:** Marguerite Josephine Christie (1865–1919).
-**Children:** Marguerite “Margery” Josephine Caldwell (1889–1959), John Christie Caldwell (1893–1923), and Carolyn Christie Caldwell (1899–1950).
+**Married:** Marguerite Josephine Christie (1865–1919). 
+
+**Children:** Marguerite “Margery” Josephine Caldwell (1889–1959), John Christie Caldwell (1893–1923), and Carolyn Christie Caldwell (1899–1950). 
+
 **Kinship:** Second great-granduncle of the post–World War II Smith generation.
 
 **Early Life and Education**
 
 James Henry Caldwell, the eldest son of Edward Holland Caldwell and Caroline Amelia Shields Caldwell, was born in Mobile, Alabama, on March 21, 1865. He grew up amid the wealth and prominence that his grandfather, the actor and industrial pioneer James Henry Caldwell (1793–1863), had established through the gas lighting enterprises of the family. His father, Edward Holland Caldwell, managed the Mobile Gas Light and Coke Company until his premature death in 1872, leaving Caroline a young widow with three children.
 
-James received his early education in private schools in Maryland and New York City, environments that reflected both the refinement and the ambition of his family. In 1882, at the age of seventeen, he entered the Rensselaer Polytechnic Institute in Troy, New York—then the leading engineering school in the United States—and graduated with the Bachelor of Science degree in 1886.
+James received his early education in private schools in Maryland and New York City, environments that reflected both the refinement and the ambition of his family. In 1882, at the age of seventeen, he entered the Rensselaer Polytechnic Institute in Troy, New York—then the leading engineering school in the United States—and graduated with a Bachelor of Science degree in 1886.
 
 **Engineering Career and Early Business Work**
 
@@ -43,11 +44,9 @@ Caldwell was an Episcopalian, serving as senior warden of St. Paul’s Church in
 
 **Caldwell, John Christie (1893–1923)**
 
-**Parents: James Henry Caldwell** (1865–1931) and Marguerite Josephine Christie (1865–1919).
-**Married:** Helen Greatsinger Farrell (1898–1970).
+**Parents: James Henry Caldwell** (1865–1931) and Marguerite Josephine Christie (1865–1919). **Married:** Helen Greatsinger Farrell (1898–1970).
 
-**Children:** None recorded.
-**Kinship:** First cousin twice removed of the post–World War II Smith generation.
+**Children:** None recorded. **Kinship:** First cousin twice removed of the post–World War II Smith generation.
 
 **Early Life and Education**
 
@@ -75,4 +74,4 @@ On the night of February 18, 1923, while smoking in bed, he accidentally ignited
 
 Although his life was brief, John Christie Caldwell represented the third generation of Caldwells who combined engineering accomplishment with civic standing. Educated in the best schools and active in both industry and military service, he exemplified the family’s tradition of technical innovation and public responsibility. He was buried in Troy, New York, near his parents and other members of the Caldwell family. His widow, Helen Greatsinger Farrell Caldwell, survived him by many years.
 
-______________________________________________________________________________
+---
