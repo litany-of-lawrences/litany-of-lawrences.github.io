@@ -1,23 +1,26 @@
 # Brown, Allan Tupper (1916–1944)
 
-**\**
-
 **Parents:** Clifton Stevenson Brown (1880–1928) and Katherine Boyce Tupper (1882–1978).
-**Spouse:** Margaret Goodman “Madge” Shedden (1916–2006).
+
+ **Spouse:** Margaret Goodman “Madge” Shedden (1916–2006). 
+
 **Children:** Allen Tupper Brown Jr. (1941–).
+
 **Kinship:** Third cousin once removed of the post–World War II Smith generation.
 
 **Early Life**
 
-Allan Tupper Brown was born in Baltimore in 1916, the younger son of Clifton Stevenson Brown, a Maryland judge, and Katherine Boyce Tupper, who after her husband’s tragic murder in 1928 would later marry George C. Marshall, the future Chief of Staff of the U.S. Army and architect of the Marshall Plan.
+Allan Tupper Brown was born in Baltimore in 1916, the younger son of Clifton Stevenson Brown, a Maryland attorney, and Katherine Boyce Tupper, who after her husband’s tragic murder in 1928 would later marry George C. Marshall, the future Chief of Staff of the U.S. Army and architect of the Marshall Plan.
 
-When Allan was twelve, his father was killed by a disgruntled litigant. The loss marked the family deeply. In her memoir, Katherine recalled the first meeting between her sons and Colonel Marshall:
+When Allan was twelve, his father was killed by a disgruntled litigant. The loss marked the family deeply.
+
+In her memoir, Katherine recalled the first meeting between her sons and Colonel Marshall:
 
 “The next summer I told my sons that I had asked Colonel Marshall to visit us at Fire Island as I wanted him to know them. Clifton said, ‘If it makes you happier, Mother, it is all right with me.’ But Allen, then twelve, said, ‘I don’t know about that—we are happy enough as we are.’ Early the next morning he came to my room. ‘It is all right, Mother, about your asking Colonel Marshall.’ That summer George told me that Allen had written him a most amusing letter: ‘I hope you will come to Fire Island. Don’t be nervous—it is OK with me. (Signed) A friend in need is a friend indeed. Allen Brown.’ And they were friends until the end.”
 
 **Education and Early Career**
 
-Allen attended Gilman School in Baltimore, then Woodberry Forest, and later the University of Virginia. After graduation he joined the promotion department of The New York Times in 1936. He married Margaret Goodman “Madge” Shedden, of Westchester County, New York, and they had one son, Allen Tupper Brown Jr. (born 1941). The family lived in a farmhouse near Poughkeepsie.
+Allen attended Gilman School in Baltimore, then Woodberry Forest, and later the University of Virginia. After graduation he joined the promotion department of the *New York Times* in 1936. He married Margaret Goodman “Madge” Shedden, of Westchester County, New York, and they had one son, Allen Tupper Brown, Jr. (born 1941). The family lived in a farmhouse near Poughkeepsie.
 
 **Military Service**
 
@@ -41,9 +44,7 @@ His brother Clifton Brown, also serving in Italy, arrived at the scene only hour
 
 Here is the last letter that his mother wrote to Allen. It is marked “return to sender.”
 
-![brown-allan-tupper-1916-1944](/images/brown-allan-tupper-1916-1944-1.jpeg)
-
-**Aftermath and Remembrance**
+![brown-allan-tupper-1916-1944](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbrown-allan-tupper-1916-1944-1.jpeg)**Aftermath and Remembrance**
 
 When news reached Washington, General Marshall went home from his office to tell Katherine in person. Hundreds of condolence letters arrived; he answered them all himself, sparing her the task. One note that comforted her read:
 
@@ -55,7 +56,7 @@ Allen’s mother found among his old belongings a black Woodberry Forest sweater
 
 **Reflections and Legacy**
 
-In July 1937, seven years before his death, the twenty-one-year-old Allen had written a letter to The New York Times:
+In July 1937, seven years before his death, the twenty-one-year-old Allen had written a letter to the *New York Times*:
 
 “When a man becomes of importance to the world, is it necessary for him to forget the common decencies of life? Should a man become so great that, encountering opposition to a cause that is of greatest interest, his feelings should be so contorted as to let him dwarf the death of a friend and supporter beside an issue of political importance? Should any man become so great that into his personality creeps a stubbornness and a touch of ego that unbends to nothing—not even to death? How great is a great man?”
 
