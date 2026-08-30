@@ -1,10 +1,11 @@
 # Breese, James Lawrence III (1921–2009)
 
-![breese-james-lawrence-iii-1921-2009](/images/breese-james-lawrence-iii-1921-2009-1.jpeg)
+![breese-james-lawrence-iii-1921-2009](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreese-james-lawrence-iii-1921-2009-1.jpeg)**Parents:** [James Lawrence Breese](/breese-james-lawrence-1854-1934/) II (1884–1959) and [Marjorie Howard Gorges (1894–1948)](/gorges-marjorie-howard-1894-1948/). 
 
-**Parents:** [James Lawrence Breese](/breese-james-lawrence-1854-1934/) II (1884–1959) and [Marjorie Howard Gorges (1894–1948)](/gorges-marjorie-howard-1894-1948/).
-**Spouse:** Eunice Robbins Gehr Berman (1929–2020).
-**Children:** [Gretchen Elizabeth Breese (1954–2016)](/breese-gretchen-elizabeth-1954-2016/).
+**Spouse:** Eunice Robbins Gehr Berman (1929–2020). 
+
+**Children:** [Gretchen Elizabeth Breese (1954–2016)](/breese-gretchen-elizabeth-1954-2016/). 
+
 **Kinship:** Seventh cousin twice removed of the post–World War II Smith generation.
 
 **Early Life and Education**
