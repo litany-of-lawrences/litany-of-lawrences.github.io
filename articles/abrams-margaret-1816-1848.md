@@ -1,10 +1,10 @@
 # Abrams, Margaret (1816–1848)
 
-**Parents:** \[Not yet identified\] 
+**Parents:** Not yet identified
 
-**Spouse:** None reported. 
+**Spouse:** None reported.
 
-**Children:** James Henry Caldwell (1838–1870); Edward Holland Caldwell (1844–1872). 
+**Children:** James Henry Caldwell (1838–1870); Edward Holland Caldwell (1844–1872).
 
 **Kinship:** Mother of [James Henry Caldwell](/caldwell-james-henry-1865-1931/), the third great-grandfather of the post–World War II Smith generation.
 
