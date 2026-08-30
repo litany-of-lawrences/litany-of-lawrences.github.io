@@ -1,8 +1,11 @@
-# Caldwell, Mary Gwendolyn [Gwendolin] “Mamie” Byrd (1863–1909)
+# Caldwell, Mary Gwendolyn \[Gwendolin\] “Mamie” Byrd (1863–1909)
 
 **Parents:** [William Shakespeare Caldwell (1821–1874)](/caldwell-william-shakespeare-1821-1874/) and Mary Elizabeth Grayson Breckenridge (1833–1867).
-**Married:** François Jean Louis, Marquis des Monstiers-Mérinville (1847–1919).
-**Children:** None known.
+
+**Married:** François Jean Louis, Marquis des Monstiers-Mérinville (1847–1919). 
+
+**Children:** None known. 
+
 **Kinship:** First cousin three times removed of the post–World War II Smith generation.
 
 **Early life and inheritance**
@@ -21,19 +24,19 @@ In 1889 she briefly became engaged to Prince Murat; the engagement ended over fi
 
 **Allegations concerning Bishop John Lancaster Spalding**
 
-Beginning in 1901, private and later public statements by the Caldwell sisters alleged long-standing sexual misconduct by Spalding; the claims, their reception, and the archival treatment of related materials have been debated by historians. The standard scholarly defense of Spalding is C. Walker Gollar’s “The Double Doctrine of the Caldwell Sisters” (Catholic Historical Review, 1995), which questions the sisters’ reliability and attributes their accusations to illness, unhappy marriages, and ecclesiastical disputes (e.g., an annulment).
+Beginning in 1901, private and later public statements by the Caldwell sisters alleged long-standing sexual misconduct by Spalding; the claims, their reception, and the archival treatment of related materials have been debated by historians. The standard scholarly defense of Spalding is C. Walker Gollar’s “The Double Doctrine of the Caldwell Sisters” (*Catholic Historical Review*, 1995), which questions the sisters’ reliability and attributes their accusations to illness, unhappy marriages, and ecclesiastical disputes (e.g., an annulment).
 
 A later methodological review by Gollar discusses how earlier Spalding scholarship (notably under John Tracy Ellis) handled and, at points, omitted or minimized sensitive correspondence, reflecting broader archival and historiographical issues surrounding the case. (This article analyzes editorial practice and transmission of documents rather than adjudicating facts of the alleged relationship.)
 
-Counter-narratives exist in modern commentary arguing that church officials privately took the sisters’ claims seriously enough to affect Spalding’s prospects for promotion, though these accounts rely on correspondence and summaries not all of which are publicly reproduced in full; they should be treated cautiously and weighed against the peer-reviewed literature.
+Counter-narratives exist in modern commentary arguing that church officials privately took the sisters’ claims seriously enough to affect Spalding’s prospects for promotion, though these accounts rely on correspondence and summaries not all of which are publicly reproduced in full; they should be treated cautiously.
 
 **Lina Caldwell (Mary Elizabeth) and the public break with Rome (context)**
 
-Her sister Lina funded Caldwell Chapel at the university and later published The Double Doctrine of the Church of Rome (1906), a polemical work critiquing Jesuit casuistry and “probabilism,” reflecting the sisters’ break with Catholic authorities in the early 1900s.
+Her sister Lina funded Caldwell Chapel at the university and later published *The Double Doctrine of the Church of Rome* (1906), a polemical work critiquing Jesuit casuistry and “probabilism,” reflecting the sisters’ break with Catholic authorities in the early 1900s.
 
 **Later years and death**
 
-Caldwell suffered from chronic illness in her last years. She died aboard the German liner Kronprinzessin Cecilie while it waited to dock in New York Harbor on October 5, 1909; bright’s disease was reported as the cause of death. She was buried in Cave Hill Cemetery, Louisville.
+Caldwell suffered from chronic illness in her last years. She died aboard the German liner Kronprinzessin Cecilie while it waited to dock in New York Harbor on October 5, 1909; Bright’s Disease was reported as the cause of death. She was buried in Cave Hill Cemetery, Louisville.
 
 **Legacy**
 
@@ -41,8 +44,6 @@ As the initiating benefactor of The Catholic University of America, Caldwell pla
 
 She and her sister both renounced the Catholic Church. The Caldwell sisters were buried in a secular cemetery, not in their father’s grave in the Catholic cemetery in Louisville. On their monument stands the inscription: You shall know the truth, and the truth shall set you free.
 
-![caldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909](/images/caldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909-1.jpeg)
+![caldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909-1.jpeg)The monument was restored with funds from the Catholic University of America.
 
-The monument was restored with funds from the Catholic University of America.
-
-____________________________________________________________
+---
