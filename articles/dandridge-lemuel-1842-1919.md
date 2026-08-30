@@ -1,10 +1,13 @@
 # Dandridge, Lemuel (1842–1919)
 
-Captain, C.S.A.
+**Captain, C.S.A.**
 
-**Parents:** William Dandridge (1810–1884) and Mary Elizabeth Pendleton (1818–1891).
+**Parents:** William Dandridge (1810–1884) and Mary Elizabeth Pendleton (1818–1891). 
+
 **Spouse:** [Isabella Lawrence (1846–1914)](/lawrence-isabella-1846-1914/)
-**Children:** [Edmund Pendleton Dandridge (1880–1959)](/dandridge-edmund-pendleton-1880-1959/) and others who died in infancy.
+
+**Children:** [Edmund Pendleton Dandridge (1880–1959)](/dandridge-edmund-pendleton-1880-1959/) and others who died in infancy. 
+
 **Kinship:** Husband of the second cousin four times removed of the post–World War II Smith generation.
 
 **Early Life and Ancestry**
@@ -17,12 +20,11 @@ Educated privately and at the Hanover Academy, Lemuel entered the University of 
 
 **Postwar Career and Removal to New York**
 
-Following the war, Dandridge readmitted himself to the bar but found the practice of law in postwar Virginia unremunerative. In 1871 he removed to New York City, where family and business connections offered new prospects. By the mid-1870s he was employed as a legal adjuster and insurance underwriter for the New York Mutual and later the Atlantic Fire Insurance Company, maintaining offices on Cedar Street, Manhattan. He became active in the Episcopal Church and in Southern expatriate circles, frequently contributing to the Southern Churchman on church affairs and reconciliation.
+Following the war, Dandridge readmitted himself to the bar but found the practice of law in postwar Virginia unremunerative. In 1871 he removed to New York City, where family and business connections offered new prospects. By the mid-1870s he was employed as a legal adjuster and insurance underwriter for the New York Mutual and later the Atlantic Fire Insurance Company, maintaining offices on Cedar Street, Manhattan. He became active in the Episcopal Church and in Southern expatriate circles, frequently contributing to the *Southern Churchman* on church affairs and reconciliation.
 
 **Marriage and Family**
 
-On November 16, 1876, at Flushing, Long Island, he married [Isabella Lawrence (1846–1914)](/lawrence-isabella-1846-1914/),  daughter of John Watson Lawrence (1812–1888) and Elizabeth Bowne (1815–1891), thereby
-uniting two prominent colonial lines. The Lawrences were an old Quaker mercantile family descended from [John Lawrence (1618–1699)](/lawrence-john-1618-1699/), one of the founders and later mayor of New York, and from the Bownes and Townsends of Flushing. Their marriage symbolized the reconciliation of Northern and Southern elites after the Civil War — Virginia gentry meeting New York Quaker merchants through shared education, Anglican worship, and civic standing.
+On November 16, 1876, at Flushing, Long Island, he married [Isabella Lawrence (1846–1914)](/lawrence-isabella-1846-1914/), daughter of John Watson Lawrence (1812–1888) and Elizabeth Bowne (1815–1891), thereby uniting two prominent colonial lines. The Lawrences were an old Quaker mercantile family descended from [John Lawrence (1618–1699)](/lawrence-john-1618-1699/), one of the founders and later mayor of New York, and from the Bownes and Townsends of Flushing. Their marriage symbolized the reconciliation of Northern and Southern elites after the Civil War — Virginia gentry meeting New York Quaker merchants through shared education, Anglican worship, and civic standing.
 
 Their only surviving child, [Edmund Pendleton Dandridge (1880–1959)](/dandridge-edmund-pendleton-1880-1959/), educated at Virginia, Oxford, and Sewanee, became Bishop of Tennessee (1938–1953). Lemuel’s piety, reserve, and sense of duty deeply influenced his son’s clerical vocation.
 

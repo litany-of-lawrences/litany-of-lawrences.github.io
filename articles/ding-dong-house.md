@@ -1,8 +1,6 @@
 # Ding Dong House
 
-![ding-dong-house](/images/ding-dong-house-1.jpeg)
-
-**Location:** 35 Washington Spring Road, Palisades, New York.
+![ding-dong-house](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fding-dong-house-1.jpeg)**Location:** 35 Washington Spring Road, Palisades, New York.
 
 **Built:** 1750 and later additions.
 
@@ -22,4 +20,4 @@ In the mid-nineteenth century, around the 1860s, the house was substantially exp
 
 In the twentieth century, the Ding Dong House became part of the artistic and intellectual milieu for which Snedens Landing became known. The hamlet attracted writers, musicians, actors, and visual artists seeking privacy and inspiration within easy reach of New York City. Among the notable figures associated with the house at various times were composer Aaron Copland, choreographer Jerome Robbins, and actress Margot Kidder. In the late twentieth and early twenty-first centuries, it was owned jointly by actors Uma Thurman and Ethan Hawke.
 
-**[Mary Trimble Lawrence](/lawrence-mary-trimble-1869-1945/)** Tonetti also lived in the Ding Dong House, adding the property to the network of residences associated with the Lawrence family and its descendants along the Hudson River.
+[Mary Trimble Lawrence](/lawrence-mary-trimble-1869-1945/) Tonetti also lived in the Ding Dong House, adding the property to the network of residences associated with the Lawrence family and its descendants along the Hudson River.
