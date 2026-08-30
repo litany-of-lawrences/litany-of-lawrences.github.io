@@ -1,15 +1,16 @@
 # Caldwell, Mary Elizabeth Breckenridge Byrd “Lina” (1865–1910)
 
-**Parents: [William Shakespeare Caldwell](/caldwell-william-shakespeare-1821-1874/)** (1821–1874) and Mary Elizabeth Grayson Breckenridge (1833–1867).
-**Married:** Moritz Kurt, Baron von Zedtwitz (1852–1896).
-**Children:** Waldemar Conrad von Zedtwitz (1896–1984).
+**Parents:** [William Shakespeare Caldwell](/caldwell-william-shakespeare-1821-1874/) (1821–1874) and Mary Elizabeth Grayson Breckenridge (1833–1867).
+
+**Married:** Moritz Kurt, Baron von Zedtwitz (1852–1896). 
+
+**Children:** Waldemar Conrad von Zedtwitz (1896–1984). 
+
 **Kinship:** First cousin three times removed of the post–World War II Smith generation.
 
 **Early Life**
 
-![caldwell-mary-elizabeth-breckenridge-byrd-lina-1865-1910](/images/caldwell-mary-elizabeth-breckenridge-byrd-lina-1865-1910-1.jpeg)
-
-Mary Elizabeth Breckenridge Byrd Caldwell, known as “Lina,” was born in 1865 into one of the most prominent Catholic families in postbellum America. Her father, [William Shakespeare Caldwell](/caldwell-william-shakespeare-1821-1874/), was the son of [James Henry Caldwell](/caldwell-james-henry-1865-1931/), the actor and entrepreneur who established the family’s fortune through gas-lighting enterprises in New Orleans and Mobile. Her mother, Mary Elizabeth Grayson Breckenridge, was a granddaughter of U.S. Senator and Attorney General John Breckinridge of Kentucky, connecting Lina to one of the most distinguished political families of the South.
+![caldwell-mary-elizabeth-breckenridge-byrd-lina-1865-1910](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-mary-elizabeth-breckenridge-byrd-lina-1865-1910-1.jpeg)Mary Elizabeth Breckenridge Byrd Caldwell, known as “Lina,” was born in 1865 into one of the most prominent Catholic families in postbellum America. Her father, [William Shakespeare Caldwell](/caldwell-william-shakespeare-1821-1874/), was the son of [James Henry Caldwell](/caldwell-james-henry-1865-1931/), the actor and entrepreneur who established the family’s fortune through gas-lighting enterprises in New Orleans and Mobile. Her mother, Mary Elizabeth Grayson Breckenridge, was a granddaughter of U.S. Senator and Attorney General John Breckinridge of Kentucky, connecting Lina to one of the most distinguished political families of the South.
 
 **Patronage and the Caldwell Chapel**
 
