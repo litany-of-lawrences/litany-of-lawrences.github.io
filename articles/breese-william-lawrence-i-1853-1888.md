@@ -2,15 +2,17 @@
 
 ![breese-william-lawrence-i-1853-1888](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreese-william-lawrence-i-1853-1888-1.jpeg)**Parents:** Josiah Salisbury Breese (1813–1865) and Augusta Eloise Lawrence (1828–1908).
 
- **Spouse:** Marie Louise Parsons (1857–1948). 
+**Spouse:** Marie Louise Parsons (1857–1948).
 
-**Children:** [William Lawrence](/lawrence-william-1776-1848/) Breese II (1882–1915). 
+**Children:** [William Lawrence](/lawrence-william-1776-1848/) Breese II (1882–1915).
 
 **Kinship:** Fifth cousin four times removed of the post–World War II Smith generation.
 
 **Career and Family Connections**
 
-[William Lawrence](/lawrence-william-1776-1848/) Breese I was part of the distinguished Breese–Lawrence lineage, descended through his grandmother, Catharine Livingston, from the prominent Livingston family of colonial and early national New York. Alongside his elder brother, James Lawrence Breese (1851–1934), he co-founded the New York stockbroking firm Breese & Smith, which prospered during the Gilded Age.
+---
+
+William Lawrence Breese I was part of the distinguished Breese–Lawrence lineage, descended through his grandmother, Catharine Livingston, from the prominent Livingston family of colonial and early national New York. Alongside his elder brother, James Lawrence Breese (1851–1934), he co-founded the New York stockbroking firm Breese & Smith, which prospered during the Gilded Age.
 
 Like his brother, William moved in elite circles of New York society, where art, finance, and scandal frequently mingled. Both attended the notorious “Pie Girl Dinner” hosted by architect Stanford White, one of the most infamous society scandals of the 1890s (see entry for [James Lawrence Breese](/breese-james-lawrence-1854-1934/)).
 
