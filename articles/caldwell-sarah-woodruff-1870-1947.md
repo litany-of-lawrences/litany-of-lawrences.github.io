@@ -2,9 +2,12 @@
 
 dren, Nathalie Florence and Nathaniel Jules Reynal.
 
-Sarah Woodruff Caldwell Reynal survived her husband by nearly two decades. She died in 1947, remembered by her descendants for her refinement, generosity, and quiet piety. Through her marriages to Rutter and Reynal she united three families—Caldwell, Rutter, and ReynalParents: Edward Holland Caldwell (1844–1872) and Caroline Amelia Shields (1856–1934).
-**Married:** (1) Nathaniel Enzie Rutter (1863–1891); (2) Nathaniel Claude Reynal (1871–1928).
-**Children:** With Nathaniel Rutter: Nathaniel Edward Caldwell Rutter (1890–1947);  with Nathaniel Reynal: Nathalie Florence Reynal (1902–1968), Nathaniel Claude Reynal Jr. (1903–1905), Nathaniel Jules Reynal (1903–1950), and Amelie Reynal (1909–1917).
+Sarah Woodruff Caldwell Reynal survived her husband by nearly two decades. She died in 1947, remembered by her descendants for her refinement, generosity, and quiet piety. Through her marriages to Rutter and Reynal she united three families—Caldwell, Rutter, and ReynalParents: Edward Holland Caldwell (1844–1872) and Caroline Amelia Shields (1856–1934). 
+
+**Married:** (1) Nathaniel Enzie Rutter (1863–1891); (2) Nathaniel Claude Reynal (1871–1928). 
+
+**Children:** With Nathaniel Rutter: Nathaniel Edward Caldwell Rutter (1890–1947); with Nathaniel Reynal: Nathalie Florence Reynal (1902–1968), Nathaniel Claude Reynal Jr. (1903–1905), Nathaniel Jules Reynal (1903–1950), and Amelie Reynal (1909–1917). 
+
 **Kinship:** Great-grand-aunt of the post–World War II Smith generation.
 
 **Early Life and First Marriage**
