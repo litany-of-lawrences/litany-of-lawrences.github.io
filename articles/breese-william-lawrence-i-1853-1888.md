@@ -1,10 +1,11 @@
 # Breese, William Lawrence I (1853–1888)
 
-![breese-william-lawrence-i-1853-1888](/images/breese-william-lawrence-i-1853-1888-1.jpeg)
+![breese-william-lawrence-i-1853-1888](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreese-william-lawrence-i-1853-1888-1.jpeg)**Parents:** Josiah Salisbury Breese (1813–1865) and Augusta Eloise Lawrence (1828–1908).
 
-**Parents:** Josiah Salisbury Breese (1813–1865) and Augusta Eloise Lawrence (1828–1908).
-**Spouse: Marie Louise Parsons** (1857–1948).
-**Children:** [William Lawrence](/lawrence-william-1776-1848/) Breese II (1882–1915).
+ **Spouse:** Marie Louise Parsons (1857–1948). 
+
+**Children:** [William Lawrence](/lawrence-william-1776-1848/) Breese II (1882–1915). 
+
 **Kinship:** Fifth cousin four times removed of the post–World War II Smith generation.
 
 **Career and Family Connections**
