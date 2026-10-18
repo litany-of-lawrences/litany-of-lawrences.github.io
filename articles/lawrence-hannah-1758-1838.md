@@ -3,13 +3,13 @@
 ![lawrence-hannah-1758-1838](/images/lawrence-hannah-1758-1838-1.png)
 
 **Parents:** John Lawrence (1732–1794) and Ann Burling (1735–1821)
-**Spouse:** Jacob Schieffelin (1757–1835)
-**Children:** Edward Lawrence Schieffelin (1781–1850), Henry Hamilton Schieffelin (1783–1865), Anna Maria Schieffelin (1788–1843), Effingham Schieffelin (1791–1863), Jacob Schieffelin (1793–1880), [John Lawrence](/lawrence-john-1618-1699/) Schieffelin (1796–1866), and [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1899)
+**Spouse:** [Jacob Schieffelin (1757–1835)](/schieffelin-jacob-1757-1835/)
+**Children:** Edward Lawrence Schieffelin (1781–1850), [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/), Anna Maria Schieffelin (1788–1843), Effingham Schieffelin (1791–1863), Jacob Schieffelin (1793–1880), John Lawrence Schieffelin (1796–1866), and [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1899)
 **Kinship:** Fourth great-grandmother of the post-World War II Smith generation
 
 **Early Life and Family Background**
 
-Hannah Lawrence was born in New York City into two deeply rooted colonial families. Her father, [John Lawrence](/lawrence-john-1618-1699/), came of the Flushing Quaker line that had long been associated with civic leadership, trade, and the early settlement of Manhattan and Long Island. Her mother, Ann Burling, was of a prominent Quaker family whose members were active in mercantile, civic, and religious life. Hannah was raised within the disciplined culture of the Society of Friends, among relations who valued modesty, plain living, and obedience to the Meetings that governed Quaker conduct.
+Hannah Lawrence was born in New York City into two deeply rooted colonial families. Her father, John Lawrence, came of the Flushing Quaker line that had long been associated with civic leadership, trade, and the early settlement of Manhattan and Long Island. Her mother, Ann Burling, was of a prominent Quaker family whose members were active in mercantile, civic, and religious life. Hannah was raised within the disciplined culture of the Society of Friends, among relations who valued modesty, plain living, and obedience to the Meetings that governed Quaker conduct.
 
 In the years before the American Revolution, the Lawrences maintained a position of influence in New York’s affairs, and many of their kin enjoyed social standing in the city and in the rural estates across the East River. Hannah was given an education above the ordinary scope of young women of her day, and she early displayed a literary gift which her family encouraged, though always within the bounds of propriety expected of Friends.
 
@@ -21,7 +21,7 @@ Hannah’s sympathies lay unmistakably with the American cause. Though she remai
 
 **Courtship**
 
-It was amid this tense and divided atmosphere that Hannah met Jacob Schieffelin, a young officer in the British service. Born in Germany and raised in Montréal, Jacob had been serving as a lieutenant in the British Army when he was captured by American forces. His escape to New York brought him into the circle of Loyalist households, and it was likely in such company that he first saw the young Quaker poet whose reputation for charm and intelligence had already attracted notice.
+It was amid this tense and divided atmosphere that Hannah met [Jacob Schieffelin](/schieffelin-jacob-1757-1835/), a young officer in the British service. Born in Germany and raised in Montréal, Jacob had been serving as a lieutenant in the British Army when he was captured by American forces. His escape to New York brought him into the circle of Loyalist households, and it was likely in such company that he first saw the young Quaker poet whose reputation for charm and intelligence had already attracted notice.
 
 Jacob was smitten. He contrived to be billeted near the Lawrence home; then, with a boldness equal to his affection, he sought an introduction. Hannah was cautious. She noted in her journal, written with candor under the name “Lavinia,” her struggle between feeling and duty. But affection deepened quickly. “Opportunity almost hourly of discovering new merits,” she confessed, and her reserve yielded to attachment.
 

@@ -10,7 +10,7 @@ These associations are interesting possibilities for connecting the American Law
 
 **Proven English Origins**
 
-The earliest ancestor who can be identified with reasonable certainty is [John Lawrence](/lawrence-john-1618-1699/), chief burgess of St. Albans in 1553 and mayor of that city from 1567 to 1575. He married Katerin Beaumont. Their son John married Margaret Robertes in 1586; they had [Thomas Lawrence](/lawrence-thomas-1733-1817/). The family was already established in St. Albans, and the speed with which they succeeded in the colonies suggests they may have brought both capital and political acumen from England.
+The earliest ancestor who can be identified with reasonable certainty is John Lawrence, chief burgess of St. Albans in 1553 and mayor of that city from 1567 to 1575. He married Katerin Beaumont. Their son John married Margaret Robertes in 1586; they had [Thomas Lawrence](/lawrence-thomas-1733-1817/). The family was already established in St. Albans, and the speed with which they succeeded in the colonies suggests they may have brought both capital and political acumen from England.
 
 **Emigration to New England**
 
@@ -20,7 +20,7 @@ The earliest fully documented ancestral line begins with Thomas Lawrence (1589�
 • Thomas Lawrence (1619–1703)
 • Joseph Lawrence (1618–1667)
 
-Thomas died in England. His widow Joan married John Tuttle (1596–1656), and the entire combined family sailed to Massachusetts on the Planter in 1635 with Gov. Winthrop of the Massachusetts Bay Colony. From this point forward, documentation is far more secure, though the frequent repetition of the name [John Lawrence](/lawrence-john-1618-1699/) occasionally causes confusion.
+Thomas died in England. His widow Joan married John Tuttle (1596–1656), and the entire combined family sailed to Massachusetts on the Planter in 1635 with Gov. Winthrop of the Massachusetts Bay Colony. From this point forward, documentation is far more secure, though the frequent repetition of the name John Lawrence occasionally causes confusion.
 
 **Early American Settlement and Prosperity**
 
@@ -58,7 +58,7 @@ Family members stood on both sides of the slavery question. In general, they adv
 
 All direct descendants of Thomas Lawrence (1589–1625) are cousins. Because cousin marriages occurred frequently, many modern descendants are related to the Lawrences through multiple lines. Ancestry.com often prefers to describe such connections by elaborate in-law relationships rather than the more accurate repeated cousinships. In this encyclopedia, the relationships are described as Ancestry.com presents them to [Mary Elizabeth Alexandre](/alexandre-mary-elizabeth-1894-1970/) Smith Podles, the representative of the post–World War II Smith generation.
 
-Her siblings are: Kennedy Smith, Edward Caldwell Smith, Frederick Alexandre Smith, Mark Smith, and Anne Templeton Smith.
+Her siblings are: [Kennedy Smith](/smith-kennedy-1922-1996/), Edward Caldwell Smith, Frederick Alexandre Smith, Mark Smith, and Anne Templeton Smith.
 
 Line of Descent:
 

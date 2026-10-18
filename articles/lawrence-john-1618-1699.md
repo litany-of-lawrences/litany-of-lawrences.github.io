@@ -4,7 +4,7 @@ Mayor of New York City
 
 **Parents:** William [Thomas Lawrence](/lawrence-thomas-1733-1817/) (d. 1625) and Joane Antrobus (later married John Tuttle)
 **Spouse:** Susanna Batchelor (traditionally said to have been born c.1624; her parentage is sometimes given as connected to the Rev. Stephen Bachiler, but documentary proof is lacking)
-**Children:** John Lawrence (m. Sarah Cornell Willett), [Thomas Lawrence](/lawrence-thomas-1733-1817/), [Joseph Lawrence](/lawrence-joseph-1783-1817/), Susanna Lawrence (1654–1738) (m. first Mayor Gabriel Minvielle; second Alderman William Smith), [Mary Lawrence](/lawrence-mary-1640-1704/) (m. 1660 William Whittinghame), and other children including Jonathan, Samuel, Isaac, and Nathaniel
+**Children:** John Lawrence (m. Sarah Cornell Willett), [Thomas Lawrence](/lawrence-thomas-1733-1817/), [Joseph Lawrence](/lawrence-joseph-1783-1817/), Susanna Lawrence (1654–1738) (m. first Mayor Gabriel Minvielle; second Alderman William Smith), Mary Lawrence (m. 1660 William Whittinghame), and other children including Jonathan, Samuel, Isaac, and Nathaniel
 **Kinship:** Eighth great-granduncle of the post–World War II Smith generation
 
 **Early Life and Migration**
@@ -23,6 +23,6 @@ Upon the restoration of English rule in 1674, Governor Andros reestablished muni
 
 **Family and Legacy**
 
-John Lawrence and his wife Susanna were the ancestors of several prominent New York families. Their daughter [Mary Lawrence](/lawrence-mary-1640-1704/) married William Whittinghame, a Harvard graduate. Their daughter by this marriage, Mary Whittinghame, noted for her learning and benefactions to Harvard and Yale, married Governor Gurdon Saltonstall of Connecticut, founding the distinguished Saltonstall line.
+John Lawrence and his wife Susanna were the ancestors of several prominent New York families. Their daughter Mary Lawrence married William Whittinghame, a Harvard graduate. Their daughter by this marriage, [Mary Whittingham](/whittingham-mary-1679-1730/)e, noted for her learning and benefactions to Harvard and Yale, married Governor Gurdon Saltonstall of Connecticut, founding the distinguished Saltonstall line.
 
 John Lawrence was one of the earliest English mayors of New York City, serving two non-consecutive terms (1673–1675 and 1691). His ability to retain regard under both Dutch and English rule, and the forbearance shown him by Dutch citizens in 1673, attest to his prudence and character in a politically volatile age. In his will he wrote of his children: “Soe I pray God Bless them as my children & make them His children, by faith and love in Christ Jesus.”

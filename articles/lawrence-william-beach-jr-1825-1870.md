@@ -15,9 +15,9 @@ Unlike his father, whose public career and writings are well documented, the you
 
 His brothers and sisters included:
 
-**[Isaac Lawrence](/lawrence-isaac-1768-1841/)** (1828–1919), lawyer and Democratic candidate for Governor of Rhode Island.
+**Isaac Lawrence** (1828–1919), lawyer and Democratic candidate for Governor of Rhode Island.
 
-**[Esther Gracie Lawrence](/lawrence-esther-gracie-1832-1893/)** (b. c. 1830), who married Dr. W. L. Wheeler.
+**Esther Gracie Lawrence** (b. c. 1830), who married Dr. W. L. Wheeler.
 
 **[Albert Gallatin Lawrence](/lawrence-albert-gallatin-1836-1887/)** (1836–1887), Union brigadier-general and U.S. Minister to Costa Rica.
 

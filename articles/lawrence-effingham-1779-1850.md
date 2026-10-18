@@ -4,7 +4,7 @@
 
 **Parents:** Joseph Lawrence (1741–1813) and Phebe Townsend (1740–1816).
 **Spouse:** Anne Townsend (1782–1845), his cousin.
-**Children:** Solomon Townsend Lawrence (1808–1839), [Henry Effingham Lawrence (1810–1875)](/lawrence-henry-effingham-1810-1875/), [Lydia Ann Lawrence (1811–1879)](/lawrence-lydia-ann-1811-1879/), [William Effingham Lawrence (1813–1871)](/lawrence-william-effingham-1813-1871/), Robert Townsend Lawrence (1816–1842), [Effingham Lawrence (1820–1878)](/lawrence-effingham-1820-1878/), Mary Nicoll Lawrence (1822–1896), Joseph Effingham Lawrence (1824–1878), Cornelius B. Lawrence (1826–1896).
+**Children:** [Solomon Townsend](/townsend-solomon-1746-1811/) Lawrence (1808–1839), [Henry Effingham Lawrence (1810–1875)](/lawrence-henry-effingham-1810-1875/), [Lydia Ann Lawrence (1811–1879)](/lawrence-lydia-ann-1811-1879/), [William Effingham Lawrence (1813–1871)](/lawrence-william-effingham-1813-1871/), Robert Townsend Lawrence (1816–1842), [Effingham Lawrence (1820–1878)](/lawrence-effingham-1820-1878/), Mary Nicoll Lawrence (1822–1896), Joseph Effingham Lawrence (1824–1878), Cornelius B. Lawrence (1826–1896).
 **Kinship:** Fourth great-grandfather of the post–World War II Smith generation.
 
 **Early Life and Farm Holdings**
@@ -20,5 +20,5 @@ In July 1841 a new Queens County Agricultural Society was formed to replace the 
 **Horses, Hunting, and Social Life**
 Judge Lawrence was also known as a breeder of fine horses, and in his younger days he took part in the hunt. In season he would pack up his family for a two-day trip to Smithtown to visit his relative Richard Smith. The countryside around Lake Ronkonkoma provided excellent fox and deer hunting, and these excursions reflected both the social rhythms and country sporting life of the Long Island gentry of the period.
 
-**Stone House and Later Life**
-Stone House (see Houses and Estates) was built in 1822 by Isaac Stansbury for Judge Lawrence on 49 acres overlooking Little Neck Bay in Queens. He continued to oversee and improve his properties into his later years and remained active in agricultural affairs. Judge Lawrence died in 1850 and was buried in the Lawrence Cemetery in Bayside.
+**[Stone House](/stone-house/) and Later Life**
+[Stone House](/stone-house/) (see Houses and Estates) was built in 1822 by Isaac Stansbury for Judge Lawrence on 49 acres overlooking Little Neck Bay in Queens. He continued to oversee and improve his properties into his later years and remained active in agricultural affairs. Judge Lawrence died in 1850 and was buried in the Lawrence Cemetery in Bayside.

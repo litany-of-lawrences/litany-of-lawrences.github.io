@@ -8,7 +8,7 @@
 **Kinship:** Third cousin three times removed of the post–World War II Smith generation
 
 **Background**
-Annette “Anita” Townsend Lawrence was born into a socially prominent branch of the Lawrence family of Flushing, Long Island. During her adult years she resided at Willow Bank with her parents and her brother, Townsend Boune Lawrence (1871–1951). (See Houses and Estates.) Her upbringing placed her within the respectable New York social world of club life, charity events, and church associations.
+Annette “Anita” Townsend Lawrence was born into a socially prominent branch of the Lawrence family of Flushing, Long Island. During her adult years she resided at [Willow Bank](/willow-bank/) with her parents and her brother, Townsend Boune Lawrence (1871–1951). (See Houses and Estates.) Her upbringing placed her within the respectable New York social world of club life, charity events, and church associations.
 
 **The Centre of Divine Ministry**
 In the early twentieth century, Anita Lawrence became involved in a religious healing movement known as the Centre (also called the Circle) of Divine Ministry. She had been a member for several years before ascending to its presidency in December 1908. She hired a young Englishwoman, Herminia M. M. Barnes (1873–1913), as her secretary; Barnes later served as both a teacher and a member of the Centre’s Advisory Board.

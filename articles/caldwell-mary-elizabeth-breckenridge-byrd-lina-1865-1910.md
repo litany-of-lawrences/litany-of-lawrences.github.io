@@ -2,7 +2,7 @@
 
 **Parents: [William Shakespeare Caldwell](/caldwell-william-shakespeare-1821-1874/)** (1821–1874) and Mary Elizabeth Grayson Breckenridge (1833–1867).
 **Married:** Moritz Kurt, Baron von Zedtwitz (1852–1896).
-**Children:** Waldemar Conrad von Zedtwitz (1896–1984).
+**Children:** [Waldemar Conrad von Zedtwitz (1896–1984)](/zedtwitz-waldemar-conrad-von-1896-1984/).
 **Kinship:** First cousin three times removed of the post–World War II Smith generation.
 
 **Early Life**
@@ -17,9 +17,9 @@ Lina Caldwell was closely associated with her elder sister, Mary Gwendoline Cald
 
 **Marriage and Tragedy**
 
-In Caldwell Chapel, with Bishop John Lancaster Spalding of Peoria officiating, Lina married Baron Moritz Kurt von Zedtwitz, a German nobleman and yachtsman, in a ceremony that attracted considerable public attention. The marriage linked her to the European aristocracy, and for several years the couple lived abroad.
+In Caldwell Chapel, with Bishop John Lancaster Spalding of Peoria officiating, Lina married Baron [Moritz Kurt von Zedtwitz](/zedtwitz-moritz-kurt-von-1852-1896/), a German nobleman and yachtsman, in a ceremony that attracted considerable public attention. The marriage linked her to the European aristocracy, and for several years the couple lived abroad.
 
-In 1896 Baron von Zedtwitz was killed in a regatta when Kaiser Wilhelm II’s yacht collided with his own. The accident left Lina widowed with an infant son, Waldemar Conrad von Zedtwitz, then only four months old. She returned to the United States, where Bishop Spalding became the child’s guardian.
+In 1896 Baron von Zedtwitz was killed in a regatta when Kaiser Wilhelm II’s yacht collided with his own. The accident left Lina widowed with an infant son, [Waldemar Conrad von Zedtwitz](/zedtwitz-waldemar-conrad-von-1896-1984/), then only four months old. She returned to the United States, where Bishop Spalding became the child’s guardian.
 
 **Later Life and Controversy**
 

@@ -52,7 +52,7 @@ These nineteenth-century alterations account for much of the building’s “Vic
 
 Palisades
 
-In 1898, Lydia Green Underhill Lawrence (1830-1913) —whose husband Henry [Effingham Lawrence](/lawrence-effingham-1760-1800/) was distantly related to the earlier Lawrence family—purchased the house for use as the Palisades Library. To accommodate this function, interior changes were made, including the opening of an archway between two large downstairs rooms and the cutting of additional windows through the stone walls to increase daylight.
+In 1898, Lydia Green Underhill Lawrence (1830-1913) —whose husband Henry Effingham Lawrence was distantly related to the earlier Lawrence family—purchased the house for use as the Palisades Library. To accommodate this function, interior changes were made, including the opening of an archway between two large downstairs rooms and the cutting of additional windows through the stone walls to increase daylight.
 
 **Library Use and Twentieth-Century Preservation**
 

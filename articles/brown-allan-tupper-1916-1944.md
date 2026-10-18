@@ -2,14 +2,14 @@
 
 **\**
 
-**Parents:** Clifton Stevenson Brown (1880–1928) and Katherine Boyce Tupper (1882–1978).
+**Parents:** Clifton Stevenson Brown (1880–1928) and [Katherine Boyce Tupper (1882–1978)](/tupper-katherine-boyce-1882-1978/).
 **Spouse:** Margaret Goodman “Madge” Shedden (1916–2006).
 **Children:** Allen Tupper Brown Jr. (1941–).
 **Kinship:** Third cousin once removed of the post–World War II Smith generation.
 
 **Early Life**
 
-Allan Tupper Brown was born in Baltimore in 1916, the younger son of Clifton Stevenson Brown, a Maryland judge, and Katherine Boyce Tupper, who after her husband’s tragic murder in 1928 would later marry George C. Marshall, the future Chief of Staff of the U.S. Army and architect of the Marshall Plan.
+Allan Tupper Brown was born in Baltimore in 1916, the younger son of Clifton Stevenson Brown, a Maryland judge, and [Katherine Boyce Tupper](/tupper-katherine-boyce-1882-1978/), who after her husband’s tragic murder in 1928 would later marry George C. Marshall, the future Chief of Staff of the U.S. Army and architect of the Marshall Plan.
 
 When Allan was twelve, his father was killed by a disgruntled litigant. The loss marked the family deeply. In her memoir, Katherine recalled the first meeting between her sons and Colonel Marshall:
 

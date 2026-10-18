@@ -8,10 +8,10 @@
 **Kinship:** Second cousin five times removed of the post–World War II Smith generation.
 
 **Early Life**
-Effingham Billopp Lawrence was born in Tasmania in 1834, the sixth son of William Effingham and Mary Ann George (Smither) Lawrence. His parents belonged to the Tasmanian branch of the Lawrence family, descended from Captain [Effingham Lawrence](/lawrence-effingham-1760-1800/), who settled in Tasmania in the early nineteenth century.
+Effingham Billopp Lawrence was born in [Tasmania](/tasmania/) in 1834, the sixth son of William Effingham and Mary Ann George (Smither) Lawrence. His parents belonged to the [Tasmania](/tasmania/)n branch of the Lawrence family, descended from Captain Effingham Lawrence, who settled in [Tasmania](/tasmania/) in the early nineteenth century.
 
 **Marriage and Family**
-He married Clara Barnard on 2 April 1857 in Tasmania. Following her death in 1861, he married her younger sister, Grace Barnard, a practice not uncommon among the Lawrences and other families of the period, as it maintained familial continuity and ensured the care of the children within the same kinship circle.
+He married Clara Barnard on 2 April 1857 in [Tasmania](/tasmania/). Following her death in 1861, he married her younger sister, Grace Barnard, a practice not uncommon among the Lawrences and other families of the period, as it maintained familial continuity and ensured the care of the children within the same kinship circle.
 
 **Later Life and Death**
-Effingham Billopp Lawrence remained in Tasmania throughout his life. He died on 10 August 1908 at Cressy, Tasmania, and was buried in the Cygnet Anglican Cemetery in Cygnet, Tasmania. Grace Barnard Lawrence survived him by twenty years.
+Effingham Billopp Lawrence remained in [Tasmania](/tasmania/) throughout his life. He died on 10 August 1908 at Cressy, [Tasmania](/tasmania/), and was buried in the Cygnet Anglican Cemetery in Cygnet, [Tasmania](/tasmania/). Grace Barnard Lawrence survived him by twenty years.

@@ -13,7 +13,7 @@ Isaac Lawrence was born into a well-established New York family of Dutch and Eng
 
 **Mercantile Career**
 
-During the Revolutionary War period, the Lawrence family was engaged in business in New York. Isaac’s elder brother, [John Lawrence](/lawrence-john-1618-1699/), conducted his trade from 162 Queen Street (later Pearl Street). In 1795, after two years serving as a clerk, Isaac formally entered the firm, and the new sign of John & Isaac Lawrence was raised at 154 Water Street, corner of Fly Market.
+During the Revolutionary War period, the Lawrence family was engaged in business in New York. Isaac’s elder brother, John Lawrence, conducted his trade from 162 Queen Street (later Pearl Street). In 1795, after two years serving as a clerk, Isaac formally entered the firm, and the new sign of John & Isaac Lawrence was raised at 154 Water Street, corner of Fly Market.
 
 The firm prospered. John & Isaac Lawrence became importers and shippers, conducting an extensive West India trade. Their success was aided by family connections in the Caribbean, including their brother William Lawrence (1770–1803), who owned a plantation in Demerara, British Guiana, and died there. Another brother, [Richard Lawrence](/lawrence-richard-1725-1781/), was also engaged in commerce, with a country seat at Hell Gate, where he died in 1816.
 

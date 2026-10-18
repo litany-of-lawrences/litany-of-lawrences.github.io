@@ -2,17 +2,17 @@
 
 ![lawrence-mary-trimble-1869-1945](/images/lawrence-mary-trimble-1869-1945-1.png)
 
-**Parents:** [Henry Effingham Lawrence (1829–1890)](/lawrence-henry-effingham-1829-1890/) and Lydia Greene Underhill (1830–1913). 
+**Parents:** [Henry Effingham Lawrence (1829–1890)](/lawrence-henry-effingham-1829-1890/) and [Lydia Greene Underhill (1830–1913)](/underhill-lydia-greene-1830-1913/). 
 
-**Spouse:** **François Michel Louis Tonetti** (1864–1929). 
+**Spouse:** **[François Michel Louis Tonetti](/tonetti-françois-michel-louis-1864-1920/)** (1864–1929). 
 
-**Children:** Oliver Pellier Tonetti (d. 1901), Ann Elizabeth Tonetti (1903–1990), Lydia Lawrence Tonetti (1904–1943), [Joseph Lawrence](/lawrence-joseph-1783-1817/) Tonetti (1905–1963), Marie Françoise “Chrissie” Tonetti (1907–1972), and Alexandra Tonetti (1909–1991). 
+**Children:** Oliver Pellier Tonetti (d. 1901), Ann Elizabeth Tonetti (1903–1990), [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/), [Joseph Lawrence](/lawrence-joseph-1783-1817/) Tonetti (1905–1963), Marie Françoise “Chrissie” Tonetti (1907–1972), and Alexandra Tonetti (1909–1991). 
 
 **Kinship:** Third cousin three times removed of the post–World War II Smith generation.
 
 **Early Life and Family Background**
 
-Mary Trimble Lawrence was born in New York City in 1869 into a cultivated and socially prominent Lawrence family. She was the youngest of five children of Henry [Effingham Lawrence](/lawrence-effingham-1760-1800/) and Lydia Greene Underhill. Her sisters Edith and Margaret, her brother Joseph, and her sister Lillian formed a close-knit sibling circle. The family lived in Manhattan on East 25th Street, next door to Mary’s beloved Aunt Annie Underhill Trimble and her husband, Merritt Trimble. Mary’s middle name honored Merritt Trimble, and her warm relationship with her Aunt Annie remained one of the formative influences of her early life.
+Mary Trimble Lawrence was born in New York City in 1869 into a cultivated and socially prominent Lawrence family. She was the youngest of five children of [Henry Effingham Lawrence](/lawrence-henry-effingham-1829-1890/) and [Lydia Greene Underhill](/underhill-lydia-greene-1830-1913/). Her sisters Edith and Margaret, her brother Joseph, and her sister Lillian formed a close-knit sibling circle. The family lived in Manhattan on East 25th Street, next door to Mary’s beloved Aunt Annie Underhill Trimble and her husband, Merritt Trimble. Mary’s middle name honored Merritt Trimble, and her warm relationship with her Aunt Annie remained one of the formative influences of her early life.
 
 The family attended Grace Church on Broadway and Tenth Street, where they occupied the pew directly behind the celebrated author Edith Wharton, reflecting the Lawrences’ placement within New York’s cultivated society. Summers, however, were spent in the countryside, where Mary’s artistic sensibilities were awakened and encouraged.
 
@@ -88,7 +88,7 @@ Mary in a Work Smock (right)
 
 **The Columbus Statue and Major Public Works**
 
-In 1891, plans for the Columbia Exhibition in Chicago included a central statue of Christopher Columbus. Saint-Gaudens recommended Mary to model and execute the main figure. At only twenty-three years old, Mary undertook the commission, producing a work praised for its vigor and breadth. Frank Millet, a fair organizer, attempted to move the statue to a less prominent location near the train station, but the architect Charles Follen McKim, who had become enamored with Mary’s skill and character, successfully restored it to its intended placement. Saint-Gaudens later commented, “Miss [Mary Lawrence](/lawrence-mary-1640-1704/), now Mrs. François M. L. Tonetti, modeled and executed it; and to her goes all the credit of the virility and breadth of treatment which it revealed.”
+In 1891, plans for the Columbia Exhibition in Chicago included a central statue of Christopher Columbus. Saint-Gaudens recommended Mary to model and execute the main figure. At only twenty-three years old, Mary undertook the commission, producing a work praised for its vigor and breadth. Frank Millet, a fair organizer, attempted to move the statue to a less prominent location near the train station, but the architect Charles Follen McKim, who had become enamored with Mary’s skill and character, successfully restored it to its intended placement. Saint-Gaudens later commented, “Miss Mary Lawrence, now Mrs. François M. L. Tonetti, modeled and executed it; and to her goes all the credit of the virility and breadth of treatment which it revealed.”
 
 Model of Christopher Columbus for the Chicago World’s Fair, 1893 (left)
 
@@ -100,7 +100,7 @@ General Logan Monument (left)
 
 **Marriage and Artistic Partnership with François Tonetti**
 
-Mary Trimble Lawrence met François Michel Louis Tonetti through artistic circles in New York and Paris. François, who was taken with Mary, persuaded Monnies to send him to New York to assist with the completion of sculptures for the Brooklyn Memorial Arch on Grand Army Plaza. They were engaged in 1899. St. Gaudens was delighted. He wrote to Mrs. Lawrence: “I never knew two people more made for one another, and that they should have been brought together is a smile of fortune. Besides the qualities that befit him peculiarly for Mary, he is a most affectionate and loveable man…I know they will be happy together.”
+Mary Trimble Lawrence met [François Michel Louis Tonetti](/tonetti-françois-michel-louis-1864-1920/) through artistic circles in New York and Paris. François, who was taken with Mary, persuaded Monnies to send him to New York to assist with the completion of sculptures for the Brooklyn Memorial Arch on Grand Army Plaza. They were engaged in 1899. St. Gaudens was delighted. He wrote to Mrs. Lawrence: “I never knew two people more made for one another, and that they should have been brought together is a smile of fortune. Besides the qualities that befit him peculiarly for Mary, he is a most affectionate and loveable man…I know they will be happy together.”
 
 They married in 1900 at Grace Church, New York, when Mary was thirty-two and François thirty-six. Following their marriage, they converted the former Murray Hill Presbyterian Church at 135 East 40th Street (where the Rum, Romanism, and Rebellion sermon was preached) into a combined residence and studio. The space allowed Mary to continue her sculptural work while François executed commissions for significant public monuments.
 
@@ -118,7 +118,7 @@ About 1900, judging from the age of the models, Mary did a sculpture of Louis Co
 
 **Children and Family Life**
 
-Mary and François had six children: Oliver Pellier Tonetti, who died shortly after birth in 1901; Ann Elizabeth Tonetti (1903–1990), who married architect [Eric Gugler](/gugler-eric-1889-1974/); Lydia Lawrence Tonetti (1904–1943), who married Robert McKee Hyde; [Joseph Lawrence](/lawrence-joseph-1783-1817/) Tonetti (1905–1963), who married Susan McKee Hyde; Marie Françoise “Chrissie” Tonetti (1907–1972), who married first John Drury Ratcliff and then Allan B. Sheldon; and Alexandra Tonetti (1909–1991), who married Harwood A. White. Despite a busy professional life, Mary ensured her children were educated and exposed to the arts, continuing the family tradition of cultural engagement.
+Mary and François had six children: Oliver Pellier Tonetti, who died shortly after birth in 1901; Ann Elizabeth Tonetti (1903–1990), who married architect [Eric Gugler](/gugler-eric-1889-1974/); [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/), who married Robert McKee Hyde; [Joseph Lawrence](/lawrence-joseph-1783-1817/) Tonetti (1905–1963), who married Susan McKee Hyde; Marie Françoise “Chrissie” Tonetti (1907–1972), who married first John Drury Ratcliff and then Allan B. Sheldon; and Alexandra Tonetti (1909–1991), who married Harwood A. White. Despite a busy professional life, Mary ensured her children were educated and exposed to the arts, continuing the family tradition of cultural engagement.
 
 **Later Life, Final Works, and Legacy**
 

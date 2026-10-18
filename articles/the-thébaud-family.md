@@ -1,0 +1,23 @@
+# The Thébaud Family
+
+The Thébaud family of New York traced its origins to the port city of Nantes in Brittany, France, a major hub of eighteenth-century Atlantic commerce. The family were merchants and shipowners engaged in trade between France, the West Indies, and the Americas. By the 1790s, members of the family had settled in the United States, joining the wave of French émigrés who fled the Revolution and re-established mercantile networks in New York and New England.
+
+**Origins in France and Settlement in America**
+The first American ancestor, [Joseph Thébaud (1772–1811)](/thébaud-joseph-1772-1811/), came from Nantes as a representative of the French East India Company. In 1792 he founded Thébaud Brothers, an importing firm that dealt in silks, wines, sugar, and other goods from France and the French colonies. Based at 11 Beekman Street in lower Manhattan, opposite the family residence at 121 Beekman, the firm prospered and quickly became one of the best-known mercantile houses in the early republic.
+
+Joseph married Marie Thérèse Félicité Le Breton (1778–1824), whose family came from Martinique, and through her brought connections to the French colonial gentry and to other émigré families who had settled in the Northeast. He was known for his refinement and his wide interests. An accomplished amateur botanist, he cultivated exotic plants in large greenhouses on his Orchard Street estate, which contemporaries described as “the wonder of the town.” He was one of the founders of the Société Française de Bienfaisance, the French Benevolent Society of New York, and a director of the Mechanics’ Bank, one of the city’s earliest commercial banks.
+
+**Nineteenth-Century Expansion and Social Prominence**
+Joseph’s son Edward T. Thébaud (1798–1883) carried on the family’s trading interests, expanding into Europe and the West Indies. His descendants, including Paul Louis Thébaud (1829–1928) and Paul Gibert Thébaud (1866–1925), maintained the family’s commercial reputation and became active in civic life. By the mid-nineteenth century the Thébauds belonged to New York’s small circle of wealthy Catholic families—among them the McCurdys, Reynal, Des Monstiers Mérinville, and Alexandres—who often intermarried and were regarded as the Catholic equivalent of the city’s older Quaker and Huguenot elites.
+
+**Marriages and Kinship Connections**
+A notable alliance was that of Paul Gibert Thébaud Sr. (1866–1925) and Mathilde Eugénie Reynal (1870–1938), married on June 16, 1889, in St. Francis Xavier Church in Manhattan. The ceremony, conducted by Archbishop Michael Corrigan, was one of the most elaborate of its day, with twenty priests, a hundred choristers, and nearly three thousand guests. Mathilde’s brother, Nathaniel Reynal, married Sarah Caldwell, who later became the wife of Nathaniel Rutter, connecting the Thébauds indirectly to the Alexandre and Lawrence families. Though distant, the relationship was socially meaningful, and the families remained in friendly contact for generations. Family recollection preserves the anecdote of young Nathanael Edward Rutter asking his mother, after receiving a gift, “Who is Mrs. The Bawd?”
+
+**Notes on the Gibert/Gilbert Name**
+The name Gibert entered the Thébaud line through Nicholas Gibert (1770–1851), born in the French West Indies and later settled in New York. His son William Anglicized the name to Gilbert, and both spellings continued to appear within the extended family, sometimes even used by the same person. For consistency, the spelling Gibert is used throughout this encyclopedia.
+
+**Other Members of Note**
+Several other members of the Thébaud family achieved distinction in professional and artistic fields. François Thébaud (born 1909) became a Rear Admiral in the French Navy, serving with the Free French forces during World War II and later holding NATO commands. Victor Émile Thébaud (1872–1950) settled in Cleveland Heights, Ohio, after 1901 and designed several civic and ecclesiastical buildings in the Midwest, including galleries of the Cleveland Museum of Art in Wade Park.
+
+**Legacy**
+Over the course of more than two centuries the Thébaud family evolved from French merchants to American professionals and naval officers. Their descendants preserved a tradition of cosmopolitanism, public service, and philanthropy. Admiral [Leo Hewlett Thébaud](/thébaud-leo-hewlett-1890-1980/) and Rear Admiral [Cynthia McCulley Thébaud](/thébaud-cynthia-mcculley-1963/) carried the family’s maritime legacy into the twentieth and twenty-first centuries, while others such as Commodore [Reynal de St. Michel (“Mike”) Thébaud](/thébaud-reynal-de-st-michel-mike-1933-2012/) sustained the family’s connection to yachting and civic life.

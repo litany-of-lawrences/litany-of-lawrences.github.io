@@ -1,6 +1,6 @@
 # Lawrence, Alfred Newbold (1903–1978)
 
-**Parents:** [John Lawrence](/lawrence-john-1618-1699/) Lawrence (1857–1930) and Alice Warner Woke (1875–1966)
+**Parents:** [John Lawrence Lawrence (1857–1930)](/lawrence-john-lawrence-1857-1930/) and Alice Warner Woke (1875–1966)
 **Spouse:** Marianna Casserly (1908–1971)
 **Child:** Alfred [Newbold Lawrence](/lawrence-newbold-1809-1885/) Jr. (1931–2023)
 **Kinship:** Second cousin three times removed of the post–World War II Smith generation

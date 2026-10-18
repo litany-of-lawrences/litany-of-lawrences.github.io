@@ -2,7 +2,7 @@
 
 ![alexandre-line](/images/alexandre-line-1.jpeg)
 
-The Alexandre Line — later formally styled the New York, Havana & Mexico Steamship Line—was a pioneering nineteenth-century maritime enterprise that established the first regular steamship service linking New York with Cuba and the Gulf ports of Mexico. Founded by [Frederick Francis Alexandre](/alexandre-frederick-francis-1809-1889/) (François Alexandre, 1809–1889), the company became an important participant in the growing commercial and passenger traffic between the United States, the Caribbean, and Mexico during the mid- and late nineteenth century.
+The Alexandre Line — later formally styled the New York, Havana & Mexico Steamship Line—was a pioneering nineteenth-century maritime enterprise that established the first regular steamship service linking New York with Cuba and the Gulf ports of Mexico. Founded by Frederick Francis Alexandre (François Alexandre, 1809–1889), the company became an important participant in the growing commercial and passenger traffic between the United States, the Caribbean, and Mexico during the mid- and late nineteenth century.
 
 Frederick Alexandre was born on the Island of Jersey in the Channel Islands to a farming family of French origin. After the death of his father when he was thirteen, English primogeniture laws left him little prospect of inheritance, and he chose a life at sea. Beginning as a common sailor, he rose rapidly through the ranks of the merchant marine and by the age of twenty-one had become a captain engaged in the Brazil trade, commanding vessels such as the Nina.
 

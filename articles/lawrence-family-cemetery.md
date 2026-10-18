@@ -13,7 +13,7 @@ The [Lawrence Family](/lawrence-family/) Cemetery is located at the corner of 21
 There are between forty and fifty graves within the cemetery grounds. Interments began in 1832 and continued until 1939. Among those buried there are notable members of the Lawrence family, including:
 
 • Cornelius W. Lawrence, Mayor of New York City
-• Judge [Effingham Lawrence](/lawrence-effingham-1760-1800/)
+• Judge Effingham Lawrence
 • [Frederick Newbold Lawrence](/lawrence-frederick-newbold-1834-1916/)
 • Mary Nicolls Lawrence, second wife of Mayor Andrew H. Mickle
 

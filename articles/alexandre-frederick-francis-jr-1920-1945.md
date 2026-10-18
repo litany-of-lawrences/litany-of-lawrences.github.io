@@ -12,7 +12,7 @@
 
 **Early Life** 
 
-Frederick Francis “Freddy” Alexandre Jr. was born in 1920, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1809-1889/) and Regina Mathilde Saportas. He was very active in the young set in socialite New York.
+Frederick Francis “Freddy” Alexandre Jr. was born in 1920, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1894-1968/) and Regina [Mathilde Saportas](/saportas-mathilde-1898-1956/). He was very active in the young set in socialite New York.
 
 ![alexandre-frederick-francis-jr-1920-1945](/images/alexandre-frederick-francis-jr-1920-1945-2.jpeg)
 

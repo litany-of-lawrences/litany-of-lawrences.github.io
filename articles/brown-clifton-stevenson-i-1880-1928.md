@@ -2,7 +2,7 @@
 
 **Parents:** Sebastian Brown (1840–1909) and Susan Stevenson Clifton (1846–1897).
 
-**Spouse:** Katherine Boyce Tupper (1882–1978).
+**Spouse:** [Katherine Boyce Tupper (1882–1978)](/tupper-katherine-boyce-1882-1978/).
 
 **Children:** [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/), Clifton Stevenson Brown Jr. (1914–1952), and Allen Tupper Brown (1916–1944).
 

@@ -20,7 +20,7 @@ During his service in Squadron A he served alongside two relatives: Francis Drap
 
 **Marriage and Family Life**
 
-Townsend Lawrence fell in love with his sister Anita Lawrence’s social secretary, Herminia Barnes, an Englishwoman. They were married at the Church of the Transfiguration (“the Little Church Around the Corner”) on 12 September 1912 and made their home at Willow Bank, the ancestral Lawrence residence.
+Townsend Lawrence fell in love with his sister Anita Lawrence’s social secretary, Herminia Barnes, an Englishwoman. They were married at the Church of the Transfiguration (“the Little Church Around the Corner”) on 12 September 1912 and made their home at [Willow Bank](/willow-bank/), the ancestral Lawrence residence.
 
 Herminia Lawrence died suddenly on 15 May 1913 while giving birth to their son, [David Lawrence](/lawrence-david-1737-1809/), who also died at birth. Both Herminia and Anita Lawrence were members of a faith-healing group. Although other deaths were reportedly associated with this group, there is no direct evidence that faith-healing practices contributed to the deaths of Herminia or her child.
 

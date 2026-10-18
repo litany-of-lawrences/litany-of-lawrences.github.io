@@ -4,7 +4,7 @@ Justice of the Supreme Court of New York
 
 ![lawrence-abraham-riker-1832-1917](/images/lawrence-abraham-riker-1832-1917-1.png)
 
-**Parents:** [John Lawrence](/lawrence-john-1618-1699/) Lawrence (1785–1849) and Sarah Augusta Smith (1794–1877).
+**Parents:** [John Lawrence Lawrence (1785–1849)](/lawrence-john-lawrence-1785-1849/) and Sarah Augusta Smith (1794–1877).
 **Spouse:** Elizabeth “Eliza” Williams Miner (1838–1915).
 **Children:** [William Miner Lawrence (1861–1935)](/lawrence-william-miner-1861-1935/) and [Ruth Woodhull Lawrence (1866–1956)](/lawrence-ruth-woodhull-1866-1956/).
 **Kinship:** Brother-in-law of the third great-granduncle of the post–World War II Smith generation.
@@ -24,7 +24,7 @@ In 1870 Lawrence was a leading member of Apollo Hall, the Democratic reform move
 Lawrence was elected a Justice of the Supreme Court of New York in 1873. He served with distinction for twenty–eight years, until December 31, 1901, and was re–elected in 1887. After his formal retirement, he continued to serve in a judicial capacity as the official Referee of the Supreme Court from 1911 until his death.
 
 **Notable Case: “M’Liss” Litigation**
-During his tenure on the bench, Lawrence heard a number of widely followed cases. One was connected indirectly to his cousin, Joseph [Effingham Lawrence](/lawrence-effingham-1760-1800/), through a theatrical rights dispute originating in San Francisco involving dramatizations of Bret Harte’s story M’Liss. In Widmer v. Greene & Thompson, 56 How. Pr. 91 (N.Y. Sup. Ct., filed Sept. 15, 1878), Lawrence continued a temporary injunction against a rival production of M’Liss while the matter was tried. Contemporary theatrical reporting noted that on September 14, 1878, “Judge Lawrence of the Supreme Court” heard arguments on the injunction. For background on how the controversy originated on the West Coast, see Bret Harte, Mark Twain and The Golden Era.
+During his tenure on the bench, Lawrence heard a number of widely followed cases. One was connected indirectly to his cousin, Joseph Effingham Lawrence, through a theatrical rights dispute originating in San Francisco involving dramatizations of Bret Harte’s story M’Liss. In Widmer v. Greene & Thompson, 56 How. Pr. 91 (N.Y. Sup. Ct., filed Sept. 15, 1878), Lawrence continued a temporary injunction against a rival production of M’Liss while the matter was tried. Contemporary theatrical reporting noted that on September 14, 1878, “Judge Lawrence of the Supreme Court” heard arguments on the injunction. For background on how the controversy originated on the West Coast, see Bret Harte, Mark Twain and The Golden Era.
 
 **Affiliations and Honors**
 Judge Lawrence was active in leading New York societies and cultural institutions. He was a member of the Union Club, the Century Club, and the Manhattan Club. He belonged to the Society of Colonial Wars, serving as Chancellor in 1895, and was involved with the American Rifle Association. He also served as the twenty–fifth president of the Saint Nicholas Society of the City of New York from 1882 to 1883.

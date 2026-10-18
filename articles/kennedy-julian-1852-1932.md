@@ -106,7 +106,7 @@ Engineers designed the mills that produced armaments. During the First World War
 
 He left the Presbyterian church of his childhood and joined the First Unitarian Church of Pittsburgh. Indeed, one of his sons Thomas Kennedy married the daughter of the minster there. On Layman’s Sunday at that church, Julian preached a sermon, “Community Efficiency.” (What else?) He and his wife supported Unitarian national initiatives.
 
-Kennedy’s influence extended beyond industry into the civic sphere. His wife, Jennie Breneman Kennedy, and daughters Lucy Kennedy Miller and Eliza Kennedy Smith became leading suffragists in Pittsburgh. Lucy served as the first president of the Pennsylvania League of Women Voters, while Eliza was a prominent organizer of the Women’s International League for Peace and Freedom.
+Kennedy’s influence extended beyond industry into the civic sphere. His wife, Jennie Breneman Kennedy, and daughters Lucy Kennedy Miller and Eliza [Kennedy Smith](/smith-kennedy-1922-1996/) became leading suffragists in Pittsburgh. Lucy served as the first president of the Pennsylvania League of Women Voters, while Eliza was a prominent organizer of the Women’s International League for Peace and Freedom.
 
 Thus, the Kennedy household illustrates how engineering elites intersected with Progressive Era reform. While Julian engineered steel mills, his family engineered civic movements for women’s political participation. The Kennedys exemplify the interweaving of technical and social modernization in early twentieth-century Pittsburgh.
 

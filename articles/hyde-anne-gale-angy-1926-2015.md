@@ -2,14 +2,14 @@
 
 ![hyde-anne-gale-angy-1926-2015](/images/hyde-anne-gale-angy-1926-2015-1.jpeg)
 
-**Parents:** Robert McKee Hyde (1900–1969) and Lydia Lawrence Tonetti (1904–1943).
+**Parents:** Robert McKee Hyde (1900–1969) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/).
 **Spouse:** Filip Lloyd Bjorklund (1927-1973).
 **Children:** Eric Filip Bjorklund (1955-), Robert Bjorklund (1956 - ), twins Susan A. and Gail Bjorklund (1958- ).
 **Kinship:** Fifth cousin once removed of the post–WWII Smith generation.
 
 **Early Life**
 
-Anne Gale Hyde, always known as “Angy,” was born in 1926 to Robert “Bobby” Hyde and Lydia Lawrence Tonetti. Her early childhood was marked by both privilege and loss. Her mother Lydia, granddaughter of the sculptor [Mary Lawrence](/lawrence-mary-1640-1704/) Tonetti of Snedens Landing, died while Angy was still very young. With her father increasingly drawn back to Santa Barbara to establish his bohemian enclaves, Angy and her siblings were largely raised at Pirate’s Lair, the Tonetti family home overlooking the Hudson. Their formidable grandmother [Mary Lawrence](/lawrence-mary-1640-1704/) Tonetti became their guardian, supported by the loyal family butler James. Angy grew up in an atmosphere that was part Hudson Valley gentility, part avant-garde artist colony, steeped in Tonetti eccentricity and Lawrence family traditions.
+Anne Gale Hyde, always known as “Angy,” was born in 1926 to Robert “Bobby” Hyde and [Lydia Lawrence Tonetti](/tonetti-lydia-lawrence-1904-1943/). Her early childhood was marked by both privilege and loss. Her mother Lydia, granddaughter of the sculptor [Mary Lawrence Tonetti](/tonetti-mary-lawrence-1933/) of Snedens Landing, died while Angy was still very young. With her father increasingly drawn back to Santa Barbara to establish his bohemian enclaves, Angy and her siblings were largely raised at Pirate’s Lair, the Tonetti family home overlooking the Hudson. Their formidable grandmother [Mary Lawrence Tonetti](/tonetti-mary-lawrence-1933/) became their guardian, supported by the loyal family butler James. Angy grew up in an atmosphere that was part Hudson Valley gentility, part avant-garde artist colony, steeped in Tonetti eccentricity and Lawrence family traditions.
 
 **Education and Adventurous Youth**
 

@@ -9,7 +9,7 @@
 The path to Effingham’s marital happiness was strewn with nettles from the very beginning. He was born into the well-connected Lawrence–Mickle circle of New York, with every social expectation of a smooth and prosperous life.
 
 **Courtship and Broken Engagement**
-During an on-and-off engagement, Jennie Kingsland Travis in 1886 sued Mr. and Mrs. James Winslow for $20,000, claiming that Mrs. Winslow had written to Effingham Edward, “saying that Miss Travis was not a fit person to enter the Lawrence family.” Mrs. James Winslow was also a Lawrence, the daughter of [William Lawrence](/lawrence-william-1776-1848/), the uncle of Edward Effingham. The Winslows denied writing any letter and denied any attempt to influence Effingham Edward. The supposed letter concerned the long visit of Jack Kingsland, a relative of the Travises, to the Travis house in Great Neck.
+During an on-and-off engagement, Jennie Kingsland Travis in 1886 sued Mr. and Mrs. James Winslow for $20,000, claiming that Mrs. Winslow had written to Effingham Edward, “saying that Miss Travis was not a fit person to enter the Lawrence family.” Mrs. James Winslow was also a Lawrence, the daughter of William Lawrence, the uncle of Edward Effingham. The Winslows denied writing any letter and denied any attempt to influence Effingham Edward. The supposed letter concerned the long visit of Jack Kingsland, a relative of the Travises, to the Travis house in Great Neck.
 
 **The Niantic Club Incident (1887)**
 The following year, 1887, Effingham Edward was involved in a scene at the Niantic Club. Flushing at that time was rural and had many estates. When business detained them late in New York, prominent men of Flushing would often dine late at the Club.
@@ -28,7 +28,7 @@ Meanwhile, at the Niantic Club, the cook who had been involved in the original c
 **Marriage and Scandal**
 In the meanwhile, the Effingham marriage was not going well, but it was not the wife’s behavior that caused the trouble.
 
-Within a year of their marriage in St. Bartholomew’s Church, clouds descended. While Effingham was out, an intoxicated woman called on his wife at the Twenty-Second Street home, claiming that she was the real Mrs. [Effingham Lawrence](/lawrence-effingham-1760-1800/). Jennie’s father had detectives follow Effingham, and they soon had proof of his infidelity.
+Within a year of their marriage in St. Bartholomew’s Church, clouds descended. While Effingham was out, an intoxicated woman called on his wife at the Twenty-Second Street home, claiming that she was the real Mrs. Effingham Lawrence. Jennie’s father had detectives follow Effingham, and they soon had proof of his infidelity.
 
 Jennie sued for absolute divorce; Effingham made a general denial and said she had condoned his behavior. In 1889 Jennie was granted an absolute divorce and resumed her maiden name.
 

@@ -7,7 +7,7 @@
 
 **Early Life and Background**
 
-Henry [Effingham Lawrence](/lawrence-effingham-1760-1800/) was born into the well-established Lawrence family of New York, with ancestral roots in Flushing and Manhattan. His father was a respected member of the Lawrence line connected with civic leadership, mercantile affairs, and early Manhattan social history. Through his mother, Anne Townsend, Henry also belonged to the influential Townsend family, further linking him to a network of prominent Long Island Quaker-descended families.
+Henry Effingham Lawrence was born into the well-established Lawrence family of New York, with ancestral roots in Flushing and Manhattan. His father was a respected member of the Lawrence line connected with civic leadership, mercantile affairs, and early Manhattan social history. Through his mother, Anne Townsend, Henry also belonged to the influential Townsend family, further linking him to a network of prominent Long Island Quaker-descended families.
 
 Little is recorded of Henry’s early education or professional pursuits, but by the mid-19th century he had settled with his wife, Frances Emily Brashear, among her family connections in Louisiana. The Brashears were a respected Southern family of Kentucky and Louisiana, involved in law and landholding, and the young Lawrence family resided for a time in the region before later returning north.
 
@@ -25,4 +25,4 @@ Nineteenth-century medical records rarely identify the cause of congenital deafn
 
 **Assessment**
 
-Although Henry [Effingham Lawrence](/lawrence-effingham-1760-1800/) did not play a public role in civic or commercial affairs like some of his relations, the story of his family remains notable for the challenges they faced and the thoughtful measures taken to provide for their children’s education and welfare. Their experience also offers a window into the history of deaf education in the United States and Canada during the mid-19th century, and illustrates how families of standing sought to adapt with dignity and responsibility to unexpected circumstances.
+Although Henry Effingham Lawrence did not play a public role in civic or commercial affairs like some of his relations, the story of his family remains notable for the challenges they faced and the thoughtful measures taken to provide for their children’s education and welfare. Their experience also offers a window into the history of deaf education in the United States and Canada during the mid-19th century, and illustrates how families of standing sought to adapt with dignity and responsibility to unexpected circumstances.

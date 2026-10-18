@@ -12,7 +12,7 @@ Kinship: First cousin once removed of the post–World War II Smith generation.
 
 **Early Life and Education**
 
-Anthony “Tony” Joseph Alexandre was born in 1926, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1809-1889/) and Regina Mathilde Saportas. He grew up on Long Island, where he formed friendships that lasted throughout his life. He attended the Canterbury School in Connecticut before enrolling at Princeton University, where he earned his degree.
+Anthony “Tony” Joseph Alexandre was born in 1926, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1894-1968/) and Regina [Mathilde Saportas](/saportas-mathilde-1898-1956/). He grew up on Long Island, where he formed friendships that lasted throughout his life. He attended the Canterbury School in Connecticut before enrolling at Princeton University, where he earned his degree.
 
 **Military Service**
 

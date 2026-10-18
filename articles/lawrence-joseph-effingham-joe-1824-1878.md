@@ -10,7 +10,7 @@
 
 **Early Life and Family Background**
 
-Joseph [Effingham Lawrence](/lawrence-effingham-1760-1800/) was born in 1824. He graduated from Columbia College in 1841, the only printed record in which his full name regularly appears. In later life he dropped “Effingham” and preferred to be known simply as Joe Lawrence.
+Joseph [Effingham Lawrence](/lawrence-effingham-1779-1850/) was born in 1824. He graduated from Columbia College in 1841, the only printed record in which his full name regularly appears. In later life he dropped “Effingham” and preferred to be known simply as Joe Lawrence.
 
 His siblings were [Lydia Ann Lawrence (1811–1879)](/lawrence-lydia-ann-1811-1879/), noted Spiritualist known for her cousin marriages; [Henry Effingham Lawrence (1810–1875)](/lawrence-henry-effingham-1810-1875/), New Orleans merchant and father of six children, four of whom were deaf and subsequently significant in the history of deaf education in the Old South; and [Effingham Lawrence (1820–1878)](/lawrence-effingham-1820-1878/), owner of Magnolia Plantation in Louisiana.
 
@@ -36,4 +36,4 @@ Lawrence retired from the Golden Era in 1867 and returned to [Flushing, New York
 
 Joaquin Miller left a memorable description of their last meeting: “Lawrence came to me in New York a few years back leaning on the arm of Prentice Mulford. The courtly, handsome, heroic gentleman of the old heroic days was dying. I took them to the theater, for Lawrence seemed so very sad. His brain was failing him—sunstroke, he said—but he could not stay out of the play. He arose with something of his old-time courtliness, for there were ladies in the box, shook hands gently with us all. And then he and Mulford went out into the night and—beyond the night, please God.”
 
-Joseph Effingham Lawrence died at Toms River, New Jersey, on July 14, 1878.
+Joseph [Effingham Lawrence](/lawrence-effingham-1820-1878/) died at Toms River, New Jersey, on July 14, 1878.

@@ -6,7 +6,7 @@
 **Kinship:** Second cousin five times removed of the post–World War II Smith generation.
 
 **Early Life**
-Lawrence Jones was the eldest son of Sir John Thomas Jones, K.C.B., 1st Baronet of [Cranmer Hall](/cranmer-hall/), Norfolk, and Catherine Maria Lawrence, daughter of [Effingham Lawrence](/lawrence-effingham-1760-1800/) of Bayside, Long Island, who had returned to England.
+Lawrence Jones was the eldest son of Sir John Thomas Jones, K.C.B., 1st Baronet of [Cranmer Hall](/cranmer-hall/), Norfolk, and Catherine Maria Lawrence, daughter of Effingham Lawrence of Bayside, Long Island, who had returned to England.
 
 **Career and Travels**
 Educated in England, Sir Lawrence inherited the baronetcy on his father’s death in 1843. He traveled extensively through Europe and the Levant.

@@ -6,7 +6,7 @@
 
 **Spouse**: Anita Livingston Ord (1894–1955).
 
-**Children**:  William [Effingham Lawrence](/lawrence-effingham-1760-1800/) III (1922–2011), Jean Ord Lawrence (1926–) and Roger Ord Lawrence (1928–2001).
+**Children**:  William Effingham Lawrence III (1922–2011), Jean Ord Lawrence (1926–) and Roger Ord Lawrence (1928–2001).
 
 **Kinship**: Second cousin  three times removed of the post-World War II Smith generation.
 

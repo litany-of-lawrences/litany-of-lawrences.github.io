@@ -14,7 +14,7 @@
 
 **Career and Activities**
 
-Alexandre worked at [Effingham Lawrence](/lawrence-effingham-1760-1800/) & Co., a firm with deep family associations, reflecting the long-standing commercial ties between the Alexandres and the Lawrences. His professional life centered on finance and investment management, typical of his generation within these interrelated New York families.
+Alexandre worked at Effingham Lawrence & Co., a firm with deep family associations, reflecting the long-standing commercial ties between the Alexandres and the Lawrences. His professional life centered on finance and investment management, typical of his generation within these interrelated New York families.
 
 **Residences and Social Life**
 
