@@ -26,7 +26,7 @@ Mr. Bonner defended Violet, telling reporters that she was “a very fine young 
 
 **Public Life and Notoriety**
 
-Jerome’s impulsive streak continued. In March 1907, only weeks after coming into his inheritance, he was arrested for speeding at 24 miles per hour along Riverside Drive, listing his occupation as “capitalist” and claiming District Attorney Jerome as his cousin. Later that year, he raced his Thomas automobile from New York to Cape Charles in a record 19½ hours. He also announced plans to “solve a family mystery” connected to Nirvana (see Houses and Estates).
+Jerome’s impulsive streak continued. In March 1907, only weeks after coming into his inheritance, he was arrested for speeding at 24 miles per hour along Riverside Drive, listing his occupation as “capitalist” and claiming District Attorney Jerome as his cousin. Later that year, he raced his Thomas automobile from New York to Cape Charles in a record 19½ hours. He also announced plans to “solve a family mystery” connected to Nirvana, his family's house on Long Island.
 
 **Family Life and Tragedy**
 

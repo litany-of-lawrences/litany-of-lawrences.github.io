@@ -1,8 +1,11 @@
 # Clark, Samuel Adams (1875–1931)
 
-**Parents:** John Snowden Henry Clark (1850–1907) and Mary Eliza Davenport (1852–1913).
-**Married:** [Gertrude Jerome](/jerome-gertrude-1853-1883/) Alexandre (1879–1949).
-**Children:** Samuel Adams Clark Jr. (1910–1998) and Francis Adams Clark (1914–2002).
+**Parents:** John Snowden Henry Clark (1850–1907) and Mary Eliza Davenport (1852–1913). 
+
+**Married:** [Gertrude Jerome](/jerome-gertrude-1853-1883/) Alexandre (1879–1949). 
+
+**Children:** Samuel Adams Clark Jr. (1910–1998) and Francis Adams Clark (1914–2002). 
+
 **Kinship:** Husband of the grandaunt of the post–World War II Smith generation.
 
 **Early Life and Education**
