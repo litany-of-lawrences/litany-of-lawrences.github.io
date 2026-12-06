@@ -1,14 +1,14 @@
 # Gilbert Lawrence (1775–1870)
 
-![gilbert-lawrence-1775-1870](/images/gilbert-lawrence-1775-1870-1.jpeg)
-
-**Parents:** Leonard Lawrence (1741–1821) and Margaret Doughty (1749–1821).
+![gilbert-lawrence-1775-1870](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fgilbert-lawrence-1775-1870-1.jpeg)**Parents:** Leonard Lawrence (1741–1821) and Margaret Doughty (1749–1821).
 
 **Spouse:** Esther Pearsall (1772–1847).
 
 **Children**: Deborah A. Lawrence (1818-1886), William Lawrence (1820–1893), and Amy Lawrence.
 
 **Kinship:** Third cousin six times removed of post-World War II Smith generation.
+
+**A Quaker Lawrence**
 
 From his obituary it was apparent that he preserved his Quaker legacy.
 
