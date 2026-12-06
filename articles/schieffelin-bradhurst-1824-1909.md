@@ -1,8 +1,11 @@
 # Schieffelin, Bradhurst (1824–1909)
 
-**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872).
+**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872). 
+
 **Married:** (1) Name unknown; sometimes reported in later secondary sources as Eleanor McGinn, but no contemporary record confirms this; she died young. (2) An unnamed Canadian woman, who kept a boarding house; she also predeceased him. (3) On 24 May 1883 in Hoboken, New Jersey (invalidly, as she was still legally married to Nathaniel Hewitt), Lucy Cady Dodge, daughter of Thomas Cady of Montpelier, Vermont; she had previously been the wife of a Harvard graduate named Faust and later the estranged wife of Hewitt.
-**Children:** Two daughters by his first wife, both educated in Germany and later residing in Europe; their names do not appear in contemporary records.
+
+**Children:** Two daughters by his first wife, both educated in Germany and later residing in Europe; their names do not appear in contemporary records. 
+
 **Kinship:** Second cousin four times removed of the post-World War II Smith generation.
 
 **Early Life and Family Background**
@@ -17,17 +20,17 @@ Later in life he invested money in the Metropolitan Publishing Company and its a
 
 **Politics**
 
-He ran  in 1883 as a candidate for state senate of the People’s Party, which he had founded. He received one vote. With Charles O’Conor and Horace Greeley, he formulated a petition introduced into the United States Congress by Roscoe Conkling for the prevention of the appropriation for the use of religious corporations of public moneys or property. He believed that no republic can exist where wealth is allowed to accumulate in the hands of a small minority, and favored a law limiting inheritance
+He ran in 1883 as a candidate for state senate of the People’s Party, which he had founded. He received one vote. With Charles O’Conor and Horace Greeley, he formulated a petition introduced into the United States Congress by Roscoe Conkling for the prevention of the appropriation for the use of religious corporations of public moneys or property. He believed that no republic can exist where wealth is allowed to accumulate in the hands of a small minority, and favored a law limiting inheritance
 
 **Married Life and Domestic Difficulties**
 
 His domestic life was marked by early bereavement. His first wife, Elenor McGinn, the sister of one of his trickmen, died after bearing two daughters, and his second wife, a Canadian boarding-house keeper, also died before the early 1880s. Schieffelin was widely reported to have been sincerely attached to both women, and their deaths left him emotionally and socially vulnerable.
 
-In 1883 he married (legally invalidly) Lucy Cady Dodge, who was then widely known under an array of aliases, including Mrs. Faust, Mrs. Hewitt, Maud Raymond, and Mrs. Chapman. She had married a Harvard graduate in youth, been widowed, and later wed Nathaniel Hewitt of a   wealthy Vermont family.
+In 1883 he married (legally invalidly) Lucy Cady Dodge, who was then widely known under an array of aliases, including Mrs. Faust, Mrs. Hewitt, Maud Raymond, and Mrs. Chapman. She had married a Harvard graduate in youth, been widowed, and later wed Nathaniel Hewitt of a wealthy Vermont family.
 
 She was active in the social scene in Washington, D. C .and then moved to Cleveland. Hewitt (perhaps because of the move to Cleveland) took to whiskey and stock speculation and lost his fortune. They separated. He unsuccessfully sued for divorce in Connecticut; he then swore he would get a divorce if he had to found a town to get it in. Hewitt founded the town of Hewitt in Colorado and Lucy said he told her he had gotten a divorce there. But she was never legally divorced, a fact established publicly during the ensuing scandal.
 
-Lucy had drifted into spiritualist circles in New York and Washington, where she became acquainted with Mrs. Spence, a medium; Mrs. Spence introduced her to Schieffelin while attempting to secure him as a husband for her own daughter, for whose musical education Schieffelin was paying. Lucy spent $1,000  for her trousseau with E.J. Denning and Co.   Mrs. Spence sued the new Mrs. Schieffelin for $10,000 for her work in bringing about the match.
+Lucy had drifted into spiritualist circles in New York and Washington, where she became acquainted with Mrs. Spence, a medium; Mrs. Spence introduced her to Schieffelin while attempting to secure him as a husband for her own daughter, for whose musical education Schieffelin was paying. Lucy spent $1,000 for her trousseau with E.J. Denning and Co. Mrs. Spence sued the new Mrs. Schieffelin for $10,000 for her work in bringing about the match.
 
 The marriage, contracted in Hoboken on 24 May 1883, was socially recognized but legally void. The household at Long Branch, New Jersey, soon became divided. Lucy and Bradhurst went to live in a villa in a spiritualist colony on Long Island On the advice of counsel, Schieffelin lived apart from Lucy in the gardener’s cottage while she remained in the main house. Their relations were further strained by Lucy’s efforts to gain control of his remaining property and by her involvement in spiritualist publishing ventures financed by him.
 
