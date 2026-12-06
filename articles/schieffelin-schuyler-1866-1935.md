@@ -10,6 +10,6 @@
 
 Schuyler Schieffelin linked old New York mercantile lineage to the industrial philanthropy of the Coopers. Educated at MIT, he entered Schieffelin & Co. as vice president in 1889, continuing the family’s leadership in American pharmaceuticals and imported spirits.
 
-A soldier as well as a businessman, he served as Second Lieutenant in the Spanish–American War and later commanded an aero squadron in France during World War I. Cosmopolitan yet disciplined, he embodied the old New York balance of commerce, duty, and culture. His Manhattan residence at 173 Fifth Avenue—now the site of the Flatiron Building—and his country estate, Arrow Park were landmarks of refinement and hospitality.
+A soldier as well as a businessman, he served as Second Lieutenant in the Spanish–American War and later commanded an aero squadron in France during World War I. Cosmopolitan yet disciplined, he embodied the old New York balance of commerce, duty, and culture. His Manhattan residence at 173 Fifth Avenue—now the site of the Flatiron Building—and his country estate, Arrow Park, were landmarks of refinement and hospitality.
 
 ---
