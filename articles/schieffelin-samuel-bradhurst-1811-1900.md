@@ -1,10 +1,11 @@
 # Schieffelin, Samuel Bradhurst (1811–1900)
 
-![schieffelin-samuel-bradhurst-1811-1900](/images/schieffelin-samuel-bradhurst-1811-1900-1.png)
+![schieffelin-samuel-bradhurst-1811-1900](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-samuel-bradhurst-1811-1900-1.png)**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872). 
 
-**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872).
 **Spouse:** Lucretia Holmes Hazard (1816–1899).
-**Children:** [William Henry Schieffelin (1836–1895)](/schieffelin-william-henry-1836-1895/), Alice Holmes Schieffelin (1838–1913), and Maria Theresa Bradhurst Schieffelin (1840–1910).
+
+ **Children:** [William Henry Schieffelin (1836–1895)](/schieffelin-william-henry-1836-1895/), Alice Holmes Schieffelin (1838–1913), and Maria Theresa Bradhurst Schieffelin (1840–1910). 
+
 **Kinship:** Second cousin three times removed of the post–World War II Smith generation.
 
 Samuel [Bradhurst Schieffelin](/schieffelin-bradhurst-1824-1909/) succeeded his father in Schieffelin Brothers & Co., where, with his brothers James Lawrence and Sidney Augustus, he expanded the firm into a national leader in pharmaceuticals. After retiring in 1865, he devoted his life to religious and historical writing.
