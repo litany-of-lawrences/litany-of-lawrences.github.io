@@ -20,7 +20,7 @@ Although the formal entrance was placed on East 78th Street and approached by a 
 
 **History**
 
-Lawrence built the mansion as his primary Manhattan residence during Fifth Avenue's golden era of private palaces. He and Sarah Bates Lawrence (whom he married in 1867; she died in 1926) raised their family there. The family occupied it for decades, but high property taxes (as noted in family accounts) eventually prompted Lawrence to move to Westlands, his house in Bronxville. . It sold in December 1918 for about $1.5 million.
+Lawrence built the mansion as his primary Manhattan residence during Fifth Avenue's golden era of private palaces. He and Sarah Bates Lawrence (whom he married in 1867; she died in 1926) raised their family there. The family occupied it for decades, but high property taxes (as noted in family accounts) eventually prompted Lawrence to move to [Westlands](/westlands/), his house in Bronxville. . It sold in December 1918 for about $1.5 million.
 
 Plans were soon announced to demolish the mansion and erect a luxury apartment hotel on the site. On May 4, 1919, The Sun reported that the proposed structure would be among the most luxurious of its kind ever built, designed by George and Edward Blum.
 

@@ -4,7 +4,7 @@
 
 **Parents:** John Burling Lawrence (1774–1844) and Hannah Newbold (1782–1832).
 **Spouse:** Elizabeth Lawrence (1820–1884).
-**Children:** Woodhull Lawrence (1850–1870), Hannah Newbold Lawrence (1852–1925), [John Lawrence](/lawrence-john-1618-1699/) Lawrence (1857–1930).
+**Children:** Woodhull Lawrence (1850–1870), Hannah Newbold Lawrence (1852–1925), [John Lawrence Lawrence (1857–1930)](/lawrence-john-lawrence-1857-1930/).
 **Kinship:** Third great-granduncle of the post–World War II Smith generation.
 
 **Early Life and Family Background**

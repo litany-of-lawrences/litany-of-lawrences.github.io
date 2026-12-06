@@ -8,7 +8,7 @@
 **Kinship:** Second cousin four times removed of the post–World War II Smith generation.
 
 **Early Life and Education**
-Francis [Effingham Lawrence](/lawrence-effingham-1760-1800/) was born in 1827 into the Lawrence and Prince families of New York. He entered the ministry of the Protestant Episcopal Church at a time of theological ferment, when American Anglicanism was negotiating the influence of both Evangelical piety and the Oxford Movement. He was ordained deacon in 1853 and priest in 1854.
+Francis Effingham Lawrence was born in 1827 into the Lawrence and Prince families of New York. He entered the ministry of the Protestant Episcopal Church at a time of theological ferment, when American Anglicanism was negotiating the influence of both Evangelical piety and the Oxford Movement. He was ordained deacon in 1853 and priest in 1854.
 
 **Clerical Career and Churchmanship**
 In 1854 he was appointed assistant at the Church of the Holy Communion in Manhattan, founded by the Rev. Dr. William Augustus Muhlenberg, the foremost advocate of “Evangelical Catholic” churchmanship in the United States. Muhlenberg, like the English Ritualists, believed that beauty, music, and symbolism in worship were aids to devotion, particularly for the poor, who found bare churches and long doctrinal sermons spiritually uninviting.

@@ -12,7 +12,7 @@ Sarah Woodruff Caldwell Reynal survived her husband by nearly two decades. She d
 
 **Early Life and First Marriage**
 
-Sarah Woodruff Caldwell was born in 1870, the youngest child of Edward Holland Caldwell and Caroline Amelia Shields of Mobile, Alabama. Her father’s early death in 1872 left her mother a widow with three young children, who were raised partly in the South and partly among relatives in the Northeast.
+Sarah Woodruff Caldwell was born in 1870, the youngest child of Edward Holland Caldwell and [Caroline Amelia Shields](/shields-caroline-amelia-1846-1934/) of Mobile, Alabama. Her father’s early death in 1872 left her mother a widow with three young children, who were raised partly in the South and partly among relatives in the Northeast.
 
 In 1888 Sarah married Nathaniel Enzie Rutter, a young businessman. Their marriage was short-lived: Rutter died in 1891, leaving Sarah with one infant son, Nathaniel Edward Caldwell Rutter (1890–1947). She subsequently made her home in New York, where she moved within the social circles of other Southern families established in the city.
 

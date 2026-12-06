@@ -8,6 +8,6 @@
 
 **Kinship:** Second cousin five times removed of the post-World War II Smith generation.
 
-William Lawrence was born in Tasmania. He inherited the family estate [Formosa](/formosa/) when his brother died, but never lived there. He travelled extensively in Europe during 1851–1855. He married Mary Isabella Lannon in St. John’s Church, Cork, Ireland in 1861. William seems to have settled at his estate Verulam in Southland, New Zealand. In 1884 this advertisement appeared:
+William Lawrence was born in [Tasmania](/tasmania/). He inherited the family estate [Formosa](/formosa/) when his brother died, but never lived there. He travelled extensively in Europe during 1851–1855. He married Mary Isabella Lannon in St. John’s Church, Cork, Ireland in 1861. William seems to have settled at his estate Verulam in Southland, New Zealand. In 1884 this advertisement appeared:
 
 ![lawrence-william-1823-1898](/images/lawrence-william-1823-1898-1.png)

@@ -37,6 +37,10 @@ He took a leading role in banking, commerce, and early education. In 1828 he hel
 A strong proponent of education, in 1826 he drafted a plan for the Cornwall Collegiate Institution, intended as a center of scientific and liberal education, with laboratories, a botanical garden, and a public reading room. Although the institution did not succeed in its initial form, his advocacy laid groundwork for later educational initiatives, including the Church of England Grammar School at Launceston, established in 1846.
 
 **Reputation and Death**
+<<<<<<< HEAD
+=======
+William Effingham Lawrence died at Launceston on 18 April 1841. Contemporary tributes praised his intellect, integrity, and public service. One obituary wrote that he was “foremost in advocating popular rights… a valuable friend, an able advocate, a disinterested patriot… by pursuing an honest and honourable course of public life… he had rendered himself greatly prized and esteemed.”
+>>>>>>> 07cc33684518d923f70c73ea98aabcdc6ddae7a2
 
 William Effingham Lawrence died  at Launceston on 18 April 1841. Contemporary tributes praised his intellect, integrity, and public service. One obituary wrote that he was “foremost in advocating popular rights… a valuable friend, an able advocate, a disinterested patriot… by pursuing an honest and honourable course of public life… he had rendered himself greatly prized and esteemed.”
 

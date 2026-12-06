@@ -1,0 +1,5 @@
+# Schenck Family
+
+This branch of the Schenck family (the name means cupbearer or tavern keeper) was in North America at least since the early eighteenth century in New Jersey. They were probably from Holland, as they used the Dutch pronunciation of their name, skenk, and married into Dutch families—the Van Dorens and the Van Sicklens.
+
+John Schenck (1750–1823) was a captain in the New Jersey Militia during the American Revolutionary War. [John Frederic(k) Schenck (1848–1905)](/schenck-john-frederick-1848-1905/) was a successful New York stockbroker who retired to [Lenox](/lenox/), Massachusetts. [Frederic Schenck (1887–1919)](/schenck-frederic-1887-1919/) married [Marie Civilise Alexandre (1891–1967)](/alexandre-marie-civilise-1891-1967/), and through this marriage the Schencks are related to the Lawrences. Frederic’s daughter, [Anna Remsen Schenck (1919–1993)](/schenck-anna-anne-nancy-remsen-1919-1993/), married David Bruce Huxley (1915–1992), connecting the Schencks with the Huxleys and Darwins. David and Anna’s children in the post–World War II generation are third cousins of the post–World War II Smith generation.

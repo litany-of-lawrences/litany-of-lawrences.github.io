@@ -7,7 +7,7 @@
 **Kinship**: Third great-granduncle of the post–World War II Smith generation
 
 **Early Life and Family Background**
-Frederick Arthur Lawrence was born into the well-established Lawrence–Townsend family of Flushing, Long Island. His father, Judge [Effingham Lawrence](/lawrence-effingham-1760-1800/), was a respected figure in local public life, and the family was connected to many of the most prominent old New York and Long Island families.
+Frederick Arthur Lawrence was born into the well-established Lawrence–Townsend family of Flushing, Long Island. His father, Judge [Effingham Lawrence](/lawrence-effingham-1779-1850/), was a respected figure in local public life, and the family was connected to many of the most prominent old New York and Long Island families.
 
 **Career**
 Frederick became a lawyer and appears to have practiced in New York. Though not a major public figure, he was well known in legal and social circles.

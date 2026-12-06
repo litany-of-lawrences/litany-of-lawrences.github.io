@@ -22,7 +22,7 @@ Smith designed the main residence as an Italianate villa incorporating Arts and 
 
 **Islesmere** **Farm** was developed in the early twentieth century as a country estate in Monroe, Orange County, New York. The property occupies a bowl-shaped hollow overlooking a small lake along what is now Orange Turnpike (Route 17M), a setting deliberately chosen for its pastoral and picturesque qualities.
 
-The estate was created in 1909 by Schuyler Schieffelin and his wife Julia Cooper Schieffelin, a member of the Cooper family associated with Cooper Union in New York City. The Schieffelins purchased the land from railroad magnate E. H. Harriman.
+The estate was created in 1909 by [Schuyler Schieffelin](/schieffelin-schuyler-1866-1935/) and his wife Julia Cooper Schieffelin, a member of the Cooper family associated with Cooper Union in New York City. The Schieffelins purchased the land from railroad magnate E. H. Harriman.
 
 Alongside its function as a summer residence, the property operated as a working dairy farm, known as Islesmere Farm, producing milk and farm goods; surviving dairy artifacts bearing the Islesmere name attest to this phase of its history.
 

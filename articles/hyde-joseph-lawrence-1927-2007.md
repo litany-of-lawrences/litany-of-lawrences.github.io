@@ -2,14 +2,14 @@
 
 ![hyde-joseph-lawrence-1927-2007](/images/hyde-joseph-lawrence-1927-2007-1.jpeg)
 
-**Parents:** [Robert “Bobby” McKee Hyde (1900–1969)](/hyde-robert-bobby-mckee-1900-1969/) and Lydia Lawrence Tonetti (1904–1943).
+**Parents:** [Robert “Bobby” McKee Hyde (1900–1969)](/hyde-robert-bobby-mckee-1900-1969/) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/).
 **Spouse:** Abigail Wrenn (1936– ).
 **Children:** Annette Tonetti Hyde (1956– ), Phillip Lawrence Hyde (1957– ), and Bartholemew Lawrence Hyde (1966–  ).
 **Kinship:** Fifth cousin once removed of the post–World War II Smith generation.
 
 **Early Life**
 
-Joseph was born in Palisades in 1927, the middle child of Bobby Hyde and Lydia Lawrence Tonetti. His mother Lydia was the daughter of the sculptor [Mary Lawrence](/lawrence-mary-1640-1704/) Tonetti, the matriarch of Snedens Landing. His father, restless and unconventional, soon left the family and returned to California to marry his childhood sweetheart. The three Hyde children — Angy, Joe, and François — were largely raised in Snedens under the care of “Granny” Tonetti and her faithful butler James.
+Joseph was born in Palisades in 1927, the middle child of Bobby Hyde and [Lydia Lawrence Tonetti](/tonetti-lydia-lawrence-1904-1943/). His mother Lydia was the daughter of the sculptor [Mary Lawrence Tonetti](/tonetti-mary-lawrence-1933/), the matriarch of Snedens Landing. His father, restless and unconventional, soon left the family and returned to California to marry his childhood sweetheart. The three Hyde children — Angy, Joe, and François — were largely raised in Snedens under the care of “Granny” Tonetti and her faithful butler James.
 
 **Culinary Apprenticeship**
 

@@ -10,7 +10,7 @@
 
 **Early Life and Education**
 
-James Henry Caldwell, the eldest son of Edward Holland Caldwell and Caroline Amelia Shields Caldwell, was born in Mobile, Alabama, on March 21, 1865. He grew up amid the wealth and prominence that his grandfather, the actor and industrial pioneer James Henry Caldwell (1793–1863), had established through the gas lighting enterprises of the family. His father, Edward Holland Caldwell, managed the Mobile Gas Light and Coke Company until his premature death in 1872, leaving Caroline a young widow with three children.
+James Henry Caldwell, the eldest son of Edward Holland Caldwell and [Caroline Amelia Shields](/shields-caroline-amelia-1846-1934/) Caldwell, was born in Mobile, Alabama, on March 21, 1865. He grew up amid the wealth and prominence that his grandfather, the actor and industrial pioneer James Henry Caldwell (1793–1863), had established through the gas lighting enterprises of the family. His father, Edward Holland Caldwell, managed the Mobile Gas Light and Coke Company until his premature death in 1872, leaving Caroline a young widow with three children.
 
 James received his early education in private schools in Maryland and New York City, environments that reflected both the refinement and the ambition of his family. In 1882, at the age of seventeen, he entered the Rensselaer Polytechnic Institute in Troy, New York—then the leading engineering school in the United States—and graduated with a Bachelor of Science degree in 1886.
 

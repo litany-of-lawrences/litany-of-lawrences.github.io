@@ -1,6 +1,6 @@
 # Lawrence, James Gore King (1844–1895)
 
-**Parents: [William Beach Lawrence](/lawrence-william-beach-1800-1881/)** (1800–1881) and Esther Rogers Gracie (1801–1857)
+**Parents: William Beach Lawrence** (1800–1881) and Esther Rogers Gracie (1801–1857)
 **Spouse:** Catherine Augusta LeRoy (1858–1932)
 **Children:** William Beach Lawrence (1881–1924), James Gore King Lawrence (1889–1936), and Eleanor LeRoy Lawrence (1894–1972)
 **Kinship:** Sixth cousin four times removed of the post–World War II Smith generation
@@ -19,7 +19,7 @@ A man of social ease and club life rather than of commerce or public office, Jam
 
 **Family**
 
-James and Catherine Augusta LeRoy Lawrence were the parents of three children. Their eldest son, [William Beach Lawrence](/lawrence-william-beach-1800-1881/), continued the family’s tradition of bearing the Beach name; their younger son, James Gore King Lawrence, carried his father’s name into the next generation; and their daughter Eleanor LeRoy Lawrence preserved the LeRoy connection.
+James and Catherine Augusta LeRoy Lawrence were the parents of three children. Their eldest son, William Beach Lawrence, continued the family’s tradition of bearing the Beach name; their younger son, James Gore King Lawrence, carried his father’s name into the next generation; and their daughter Eleanor LeRoy Lawrence preserved the LeRoy connection.
 
 **Assessment**
 

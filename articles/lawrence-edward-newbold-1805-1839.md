@@ -6,7 +6,7 @@
 **Kinship:** Third great-grandfather of the post–World War II Smith generation.
 
 **Early Life and Family Background**
-Edward [Newbold Lawrence](/lawrence-newbold-1809-1885/) was born in 1805 into the Flushing branch of the Lawrence family, descended from [John Lawrence](/lawrence-john-1618-1699/), the seventeenth-century settler, and connected through marriage with the Newbolds, Townsends, Hickses, and other Long Island Quaker families. His mother, Hannah Newbold, belonged to the respected Newbold family of New Jersey, whose Philadelphia and Burlington County branches intermarried frequently with Quaker mercantile families.
+Edward [Newbold Lawrence](/lawrence-newbold-1809-1885/) was born in 1805 into the Flushing branch of the Lawrence family, descended from John Lawrence, the seventeenth-century settler, and connected through marriage with the Newbolds, Townsends, Hickses, and other Long Island Quaker families. His mother, Hannah Newbold, belonged to the respected Newbold family of New Jersey, whose Philadelphia and Burlington County branches intermarried frequently with Quaker mercantile families.
 
 **Marriage and Residence**
 He married his first cousin, [Lydia Ann Lawrence](/lawrence-lydia-ann-1811-1879/), daughter of John L. Lawrence of Bayside. Their only child, [Frederick Newbold Lawrence](/lawrence-frederick-newbold-1834-1916/), was born in 1834. Lydia survived her husband by forty years. She did not remarry and remained closely connected with the Lawrence family circle. She died in 1879 and is buried in the Lawrence Cemetery.

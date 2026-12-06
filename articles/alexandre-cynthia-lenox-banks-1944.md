@@ -8,7 +8,7 @@
 
 **Early Life and Family** 
 
-Cynthia [Lenox](/lenox/) Banks Alexandre was born in 1944, the daughter of [Dewitt Loomis Alexandre](/alexandre-dewitt-loomis-1917-1982/) and Cynthia [Lenox](/lenox/) Banks. She belongs to the branch of the Alexandre family descended from the prominent New York shipping merchant [Frederick Francis Alexandre](/alexandre-frederick-francis-1809-1889/).
+Cynthia [Lenox](/lenox/) Banks Alexandre was born in 1944, the daughter of [Dewitt Loomis Alexandre](/alexandre-dewitt-loomis-1917-1982/) and Cynthia [Lenox](/lenox/) Banks. She belongs to the branch of the Alexandre family descended from the prominent New York shipping merchant Frederick Francis Alexandre.
 
 **Career and Activities** 
 

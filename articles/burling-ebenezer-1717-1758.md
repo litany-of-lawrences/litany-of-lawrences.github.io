@@ -9,8 +9,12 @@
 **Kinship:** Husband of the fifth great-grandaunt of the post–World War II Smith generation.
 
 **Early Life and Marriage**
+<<<<<<< HEAD
 
 Ebenezer Burling was born in 1717, the son of [William Burling](/burling-william-1678-1743/), a Quaker minister of Flushing, Long Island, and Rebecca Slocum, who came from another well-known Quaker family. The Burlings were part of the network of English and Dutch Quaker settlers who shaped early colonial Queens County, noted for their integrity, literacy, and skill in trade. The union of the Burling and Lawrence families began with the marriage of Ebenezer and Mary. Two of the siblings of [Mary Lawrence](/lawrence-mary-1640-1704/), Ebenezer’s wife, also married Burlings. In 1754 Caleb Lawrence (1723–1799) married Sarah Burling (1729-1809), Ebenezer’s first cousin. John Lawrence (1731–1794) married Ann Burling (1735-1821), also a first cousin of Ebenezer.
+=======
+Ebenezer Burling was born in 1717, the son of [William Burling](/burling-william-1678-1743/), a Quaker minister of Flushing, Long Island, and Rebecca Slocum, who came from another well-known Quaker family. The Burlings were part of the network of English and Dutch Quaker settlers who shaped early colonial Queens County, noted for their integrity, literacy, and skill in trade. The union of the Burling and Lawrence families began with the marriage of Ebenezer and Mary. Two of the siblings of Mary Lawrence, Ebenezer’s wife, also married Burlings. In 1754 Caleb Lawrence (1723–1799) married Sarah Burling (1729-1809), Ebenezer’s first cousin. John Lawrence (1731–1794) married Ann Burling (1735-1821), also a first cousin of Ebenezer.
+>>>>>>> 07cc33684518d923f70c73ea98aabcdc6ddae7a2
 
 In 1736, at age twenty, Ebenezer married Mary Lawrence (1718–1776) of the prominent Lawrence family of Flushing. Both were members of the Society of Friends. Their courtship, however, attracted the attention of their meeting. The records of the Flushing Monthly Meeting for 1737 record the following admonition:
 
@@ -25,8 +29,12 @@ Ebenezer Burling established himself as a miller and landowner in Eastchester, t
 The family’s Quaker faith shaped their daily conduct: the Burlings avoided oaths, military service, and extravagance, and they maintained close ties with the Friends’ meetings of Flushing, Purchase, and Westbury. Ebenezer’s name appears in the Records of the Westchester Monthly Meeting as a contributor to relief funds and as an overseer of property disputes.
 
 **Death and Descendants**
+<<<<<<< HEAD
 
 Ebenezer Burling died in 1758 at the age of forty-one, leaving his widow [Mary Lawrence](/lawrence-mary-1640-1704/) Burling with several young children. Their son [Thomas Burling (1746–1831)](/burling-thomas-1746-1831/) became a cabinetmaker and craftsman in New York City, continuing the family’s reputation for industriousness and integrity. Through the marriages of the Burling daughters into the Lawrence and Rodman families, the Burlings were connected to a wide Quaker kinship circle extending from Flushing to Philadelphia. Two of the siblings of [Mary Lawrence](/lawrence-mary-1640-1704/), Ebenezer’s wife, also married Burlings. In 1754 Caleb Lawrence married Sarah Burling, Ebenezer’s first cousin. [John Lawrence](/lawrence-john-1618-1699/) married Ann Burling, also a first cousin of Ebenezer.
+=======
+Ebenezer Burling died in 1758 at the age of forty-one, leaving his widow Mary Lawrence Burling with several young children. Their son [Thomas Burling (1746–1831)](/burling-thomas-1746-1831/) became a cabinetmaker and craftsman in New York City, continuing the family’s reputation for industriousness and integrity. Through the marriages of the Burling daughters into the Lawrence and Rodman families, the Burlings were connected to a wide Quaker kinship circle extending from Flushing to Philadelphia. Two of the siblings of Mary Lawrence, Ebenezer’s wife, also married Burlington. In 1754 Caleb Lawrence married Sarah Buring, Ebenezer’s first cousin. John Lawrence married Ann Burling, also a first cousin of Ebenezer.
+>>>>>>> 07cc33684518d923f70c73ea98aabcdc6ddae7a2
 
 **Legacy**
 

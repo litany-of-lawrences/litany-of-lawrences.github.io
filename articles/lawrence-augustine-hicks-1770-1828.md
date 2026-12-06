@@ -30,4 +30,4 @@ In 1799–1800, Augustine built a Federal-style row house at what is now 94 Gree
 As alderman, Lawrence commissioned a set of chairs (left) for the new City Hall from the celebrated French-American cabinetmaker Charles-Honoré Lannuier at a cost of fourteen dollars each. These chairs reflected the neoclassical elegance of the period and the civic aspirations of the young city.
 
 **Portrait**
-A portrait of Augustine Hicks Lawrence, attributed to Gilbert Stuart and dated circa 1812–1815, was given to the New-York Historical Society by his granddaughter, [Eloise Lawrence Breese](/breese-eloise-lawrence-1857-1921/) Norrie.
+A portrait of Augustine Hicks Lawrence, attributed to Gilbert Stuart and dated circa 1812–1815, was given to the New-York Historical Society by his granddaughter, Eloise Lawrence Breese Norrie.

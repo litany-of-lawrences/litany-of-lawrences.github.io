@@ -9,8 +9,12 @@
 **Kinship:** Third great-granduncle of the post–World War II Smith generation.
 
 **Early Life and Family Background**
+<<<<<<< HEAD
 
 William Effingham Lawrence was a member of the Bayside branch of the Lawrence family, descended from early Long Island settlers with longstanding commercial and marital ties to the Townsends. His first wife was his cousin, Caroline Augusta Lawrence, who died young in 1841. His second marriage to Rachel Augusta Mickle linked him to the New York City political world through her father, Andrew H. Mickle, a mid-nineteenth-century mayor.
+=======
+William [Effingham Lawrence](/lawrence-effingham-1779-1850/) was a member of the Bayside branch of the Lawrence family, descended from early Long Island settlers with longstanding commercial and marital ties to the Townsends. His first wife was his cousin, Caroline Augusta Lawrence, who died young in 1841. His second marriage to Rachel Augusta Mickle linked him to the New York City political world through her father, Andrew H. Mickle, a mid-nineteenth-century mayor.
+>>>>>>> 07cc33684518d923f70c73ea98aabcdc6ddae7a2
 
 **Residences and Family Connections**
 

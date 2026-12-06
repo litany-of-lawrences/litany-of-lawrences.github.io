@@ -1,6 +1,6 @@
 # Lawrence, Lydia Ann (1811–1879)
 
-**Parents:** **Judge** **[Effingham Lawrence](/lawrence-effingham-1760-1800/)** (1779–1850) and Anne Townsend (1782–1845).
+**Parents:** **Judge** **Effingham Lawrence** (1779–1850) and Anne Townsend (1782–1845).
 **Spouse:** (1) [Edward Newbold Lawrence (1805–1839)](/lawrence-edward-newbold-1805-1839/) on June 4, 1833; (2) [Cornelius Van Wyck Lawrence (1791–1861)](/lawrence-cornelius-van-wyck-1791-1861/) on June 5, 1844.
 **Children:** [Frederick Newbold Lawrence (1834–1916)](/lawrence-frederick-newbold-1834-1916/).
 **Kinship:** Great-grandaunt of the post–World War II Smith generation.

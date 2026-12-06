@@ -2,7 +2,7 @@
 
 **Parents:** Henry Kneeland Bogert (1801–1875) and Mary Elizabeth Bogert (1804–1891). 
 
-**Spouse:** [Mary Bowne Lawrence (1830–1898)](/lawrence-mary-bowne-1830-1898/). **Children:** Mary “Minnie” Lawrence Bogert (1855–1893), Henry Lawrence Bogert (1857–1933), [John Lawrence](/lawrence-john-1618-1699/) Bogert (1857–1956), Emily Lawrence Bobert (1860–1864), Edward Ludlow Bobert (1862–1863), [Walter Lawrence](/lawrence-walter-1781-1872/) Bogert (1864–1959), James Lawrence Bogert (1867–1867), Marston Taylor Bogert (1868–1954), Francis Lawrence Bogert (1869–1870), Frances Lawrence Bogert (1870–1947), and Theodore Lawrence Bobert (1875–1947). 
+**Spouse:** [Mary Bowne Lawrence (1830–1898)](/lawrence-mary-bowne-1830-1898/). **Children:** Mary “Minnie” Lawrence Bogert (1855–1893), Henry Lawrence Bogert (1857–1933), John Lawrence Bogert (1857–1956), Emily Lawrence Bobert (1860–1864), Edward Ludlow Bobert (1862–1863), [Walter Lawrence](/lawrence-walter-1781-1872/) Bogert (1864–1959), James Lawrence Bogert (1867–1867), Marston Taylor Bogert (1868–1954), Francis Lawrence Bogert (1869–1870), Frances Lawrence Bogert (1870–1947), and Theodore Lawrence Bobert (1875–1947). 
 
 **Kinship:** Husband of [Mary Bowne Lawrence](/lawrence-mary-bowne-1830-1898/), the second cousin four times removed of the post–World War II Smith generation.
 
@@ -22,7 +22,7 @@ An active Republican, Bogert served as secretary of the first Republican club or
 
 **Family and Education Legacy**
 
-Education was a defining theme in the Bogert family. Several of Henry’s sons followed him to Columbia: [John Lawrence](/lawrence-john-1618-1699/) Bogert (A.B. 1878), [Henry Lawrence Bogert](/bogert-henry-lawrence-1857-1933/) (A.B. 1878), Marston Taylor Bogert (A.B. 1890)—later a distinguished chemist and Columbia professor—and Theodore Lawrence Bogert (A.B. 1897). Their shared connection to Columbia underscores the family’s multi-generational engagement with the city’s intellectual and professional life.
+Education was a defining theme in the Bogert family. Several of Henry’s sons followed him to Columbia: John Lawrence Bogert (A.B. 1878), [Henry Lawrence Bogert](/bogert-henry-lawrence-1857-1933/) (A.B. 1878), Marston Taylor Bogert (A.B. 1890)—later a distinguished chemist and Columbia professor—and Theodore Lawrence Bogert (A.B. 1897). Their shared connection to Columbia underscores the family’s multi-generational engagement with the city’s intellectual and professional life.
 
 **Death**
 

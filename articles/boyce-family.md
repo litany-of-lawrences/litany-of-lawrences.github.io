@@ -20,7 +20,7 @@ He served as president of the Bank of Charleston, founded several manufacturing 
 
 The family’s religious trajectory shifted through Ker’s marriages to two sisters, Nancy Johnston (1795–1823) and Amanda Caroline Johnston (1806–1837). Because the second marriage was forbidden by Presbyterian law, the family aligned with the Baptists. Amanda was converted under the preaching of the Baptist minister Basil Manly Sr. in Charleston.
 
-Her conversion marked the family’s lasting connection to the Baptist denomination. This legacy was solidified not only by her son [James Petigru Boyce (1827–1888)](/boyce-james-petigru-1827-1888/) but also by her daughter Nancy Johnston Boyce (1828–1888), who married Rev. Henry Allen Tupper, a distinguished leader who served for decades as the Secretary of the Foreign Mission Board of the Southern Baptist Convention.
+Her conversion marked the family’s lasting connection to the Baptist denomination. This legacy was solidified not only by her son [James Petigru Boyce (1827–1888)](/boyce-james-petigru-1827-1888/) but also by her daughter Nancy Johnston Boyce (1828–1888), who married Rev. [Henry Allen Tupper](/tupper-henry-allen-1828-1902/), a distinguished leader who served for decades as the Secretary of the Foreign Mission Board of the Southern Baptist Convention.
 
 **[James Petigru Boyce](/boyce-james-petigru-1827-1888/): The Theologian and Educator**
 

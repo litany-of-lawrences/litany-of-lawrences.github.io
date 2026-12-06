@@ -2,7 +2,9 @@
 
 Baptist Minister
 
-![boyce-james-petigru-1827-1888](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fboyce-james-petigru-1827-1888-1.jpeg)**Parents:** Ker Boyce (1787–1855) and Amanda Jane Caroline Johnston (1806–1837). 
+![boyce-james-petigru-1827-1888](/images/boyce-james-petigru-1827-1888-1.jpeg)
+
+**Parents:** Ker Boyce (1787–1855) and Amanda Jane Caroline Johnston (1806–1837). 
 
 **Spouse:** Elizabeth Llewellyn Ficklen (1828–1894), married December 20, 1848. 
 
@@ -38,7 +40,7 @@ The seminary prospered briefly but was forced to close in 1862 when its students
 
 **The War and Reconstruction**
 
-Boyce owned twenty-three slaves and defended slavery as a legitimate institution provided masters gave moral and religious instruction and preserved family bonds. Yet he later acknowledged that the South’s sins in this regard had invited divine judgment. Writing to his brother-in-law Henry Allen Tupper, he said: “I believe I see in all this the end of slavery…our sins as to this institution have cursed us…God is going to sweep it away.”
+Boyce owned twenty-three slaves and defended slavery as a legitimate institution provided masters gave moral and religious instruction and preserved family bonds. Yet he later acknowledged that the South’s sins in this regard had invited divine judgment. Writing to his brother-in-law [Henry Allen Tupper](/tupper-henry-allen-1828-1902/), he said: “I believe I see in all this the end of slavery…our sins as to this institution have cursed us…God is going to sweep it away.”
 
 He served six months as a Confederate chaplain and was elected to the South Carolina legislature in 1862 and 1864. His wartime correspondence reveals growing disillusionment with slavery and a theological acceptance of its demise.
 

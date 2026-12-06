@@ -3,17 +3,17 @@
 ![lawrence-henry-effingham-1829-1890](/images/lawrence-henry-effingham-1829-1890-1.jpeg)
 
 **Parents:** Joseph Lawrence (1796–1860) and Rosetta Townsend (1805–1875)
-**Spouse:** Lydia Greene Underhill (1830–1913)
+**Spouse:** [Lydia Greene Underhill (1830–1913)](/underhill-lydia-greene-1830-1913/)
 **Children:** Edith Lawrence (1861-1934), Margaret Lawrence (1864-1931), Joseph Lawrence (1866-1898), and Mary Trimble Lawrence (1869-1945).
 **Kinship:** Second cousin four times removed of the post–World War II Smith generation
 
 **Early Life and Family Background**
 
-Henry [Effingham Lawrence](/lawrence-effingham-1760-1800/) was born into a distinguished New York family whose influence in the city’s mercantile and financial life was considerable. His father, [Joseph Lawrence](/lawrence-joseph-1783-1817/), was one of the early presidents of the United States Trust Company and also served as president of the New York State Bank. His mother, Rosetta Townsend, belonged to the Townsend family of Oyster Bay, thereby reinforcing the long-standing web of kinship among the Lawrence, Townsend, and Underhill families of New York and Long Island.
+Henry Effingham Lawrence was born into a distinguished New York family whose influence in the city’s mercantile and financial life was considerable. His father, [Joseph Lawrence](/lawrence-joseph-1783-1817/), was one of the early presidents of the United States Trust Company and also served as president of the New York State Bank. His mother, Rosetta Townsend, belonged to the Townsend family of Oyster Bay, thereby reinforcing the long-standing web of kinship among the Lawrence, Townsend, and Underhill families of New York and Long Island.
 
 **Marriage**
 
-In 1850 Henry married Lydia Greene Underhill of a prominent Quaker family on Long Island. Lydia’s decision to marry outside the Society of Friends led to her being read out of meeting, a customary disciplinary measure imposed when a Friend married a non-Quaker. Despite the loss of formal membership, Lydia remained closely connected to her birth family and retained the gentle manners and moderated style associated with her upbringing.
+In 1850 Henry married [Lydia Greene Underhill](/underhill-lydia-greene-1830-1913/) of a prominent Quaker family on Long Island. Lydia’s decision to marry outside the Society of Friends led to her being read out of meeting, a customary disciplinary measure imposed when a Friend married a non-Quaker. Despite the loss of formal membership, Lydia remained closely connected to her birth family and retained the gentle manners and moderated style associated with her upbringing.
 
 They had four children: Edith, Joseph, Margaret, and [Mary Trimble Lawrence](/lawrence-mary-trimble-1869-1945/). The youngest daughter was given the middle name Trimble in honor of Merritt Trimble, the husband of Lydia’s sister, Mary Underhill.
 
@@ -29,4 +29,4 @@ Henry died in 1890 at his residence known as “[Cliffside](/cliffside/).” His
 
 **Assessment**
 
-Henry [Effingham Lawrence](/lawrence-effingham-1760-1800/) lived a life typical of many well-connected New York gentlemen of his era: educated within a network of influential families, introduced into an established mercantile house, and settled in a comfortable style near the city’s social and ecclesiastical centers. While not a public figure, he stands as a representative of the mid-19th-century Lawrence generation that maintained the family’s social position and continued the patterns of interrelated kinship that shaped New York’s mercantile elite.
+Henry Effingham Lawrence lived a life typical of many well-connected New York gentlemen of his era: educated within a network of influential families, introduced into an established mercantile house, and settled in a comfortable style near the city’s social and ecclesiastical centers. While not a public figure, he stands as a representative of the mid-19th-century Lawrence generation that maintained the family’s social position and continued the patterns of interrelated kinship that shaped New York’s mercantile elite.

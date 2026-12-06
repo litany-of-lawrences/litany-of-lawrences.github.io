@@ -4,7 +4,7 @@
 
 **Spouse:** Louisa Ann Lawrence (1817-1870).
 
-**Children:** Lucy Ann Johnson (1837-), William Martin Johnson (1839-1875), Margaret Lawrence Johnson (1841-1884), George Washington Johnson (1843-1883), Louisa Johnson (1846-1901), Sarah Rice Johnson (1847-1920), Bradish Johnson Jr. (1851-1918), Helena Johnson (1855-1927), Henry Meyer Johnson (1855-1907), and [Effingham Lawrence](/lawrence-effingham-1760-1800/) Johnson (1860-1897).
+**Children:** Lucy Ann Johnson (1837-), William Martin Johnson (1839-1875), Margaret Lawrence Johnson (1841-1884), George Washington Johnson (1843-1883), Louisa Johnson (1846-1901), Sarah Rice Johnson (1847-1920), Bradish Johnson Jr. (1851-1918), Helena Johnson (1855-1927), Henry Meyer Johnson (1855-1907), and Effingham Lawrence Johnson (1860-1897).
 
 **Kinship:** Husband of sixth cousin four times removed of the post-World War II Smith generation.
 

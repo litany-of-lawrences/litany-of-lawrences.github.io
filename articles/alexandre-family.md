@@ -2,7 +2,7 @@
 
 **Origins and Early History**
 
-The Alexandre family originated in the Channel Islands, where they were prosperous farmers. Although their names were French, they were Anglicans by religion—typical of Channel Islanders whose culture blended English and Norman elements. Descendants are often surprised to discover that they have a substantial share of Scandinavian genes. The family’s rise to prominence began with [Frederick Francis Alexandre (1809–1889)](/alexandre-frederick-francis-1809-1889/), who became the first member to emigrate to North America.
+The Alexandre family [originated](google.com) in the Channel Islands, where they were prosperous farmers. Although their names were French, they were Anglicans by religion—typical of Channel Islanders whose culture blended English and Norman elements. Descendants are often surprised to discover that they have a substantial share of Scandinavian genes. The family’s rise to prominence began with [Frederick Francis Alexandre (1809–1889)](/alexandre-frederick-francis-1809-1889/), who became the first member to emigrate to North America.
 
 [**Frederick Francis Alexandre**](/alexandre-frederick-francis-1809-1889/) **and the [Alexandre Line](/alexandre-line/)**
 
@@ -22,9 +22,7 @@ As the family moved from making money to spending it, their culture became synon
 
 **Decline and Transition**
 
-By the turn of the twentieth century, the [Alexandre Line](/alexandre-line/) had been sold, and the family capital began to dissipate through division among heirs and the maintenance of lavish estates such as Shore Acres (Staten Island), Nirvana (Stamford), and Spring Lawn ([Lenox](/lenox/)) (see Houses and Estates Appendix). The family trajectory followed a classic pattern: the first generation built the fortune, the second and third consolidated social status through leisure and alliances.
-
-0
+By the turn of the twentieth century, the [Alexandre Line](/alexandre-line/) had been sold, and the family capital began to dissipate through division among heirs and the maintenance of lavish estates such as [Shore Acres](/shore-acres/) (Staten Island), Nirvana (Stamford), and Spring Lawn ([Lenox](/lenox/)) (see Houses and Estates Appendix). The family trajectory followed a classic pattern: the first generation built the fortune, the second and third consolidated social status through leisure and alliances.
 
 The alliance between the Alexandre and Lawrence families was established when [James Henry Alexandre (1848–1912)](/alexandre-james-henry-1848-1912/), son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1809-1889/), married Elizabeth Boyce Lawrence (1862–1906). She raised his children by his earlier marriage to [Gertrude Jerome](/jerome-gertrude-1853-1883/), linking the Alexandres with one of New York’s historic Quaker-descended families, and perpetuating the family’s social prominence into the next generation.
 

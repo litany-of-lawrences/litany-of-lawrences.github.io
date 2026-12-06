@@ -10,7 +10,7 @@
 
 **Early Life**
 
-James Henry Alexandre was born in 1848, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1809-1889/), founder of the [Alexandre Line](/alexandre-line/), and Marie Cipriant. He grew up in New York City and Staten Island, where he developed an early interest in horses and yachting. As a boy, he rode on the track at Jerome Park, the center of New York’s Gilded Age racing world.
+James Henry Alexandre was born in 1848, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1894-1968/), founder of the [Alexandre Line](/alexandre-line/), and Marie Cipriant. He grew up in New York City and Staten Island, where he developed an early interest in horses and yachting. As a boy, he rode on the track at Jerome Park, the center of New York’s Gilded Age racing world.
 
 **Career and Sporting Life**
 
@@ -18,7 +18,7 @@ Alexandre continued the family tradition of entrepreneurship and public prominen
 
 **Residences and Lifestyle**
 
-In 1903, he purchased the townhouse at 35 East 67th Street in Manhattan (see Houses and Estates), a fashionable address among the city’s prominent merchant families. He also maintained a large estate, Shore Acres, on Staten Island, where the family hosted elaborate gatherings, including the 1909 wedding of his daughter [Gertrude Jerome Alexandre](/alexandre-gertrude-jerome-1879-1940/).
+In 1903, he purchased the townhouse at 35 East 67th Street in Manhattan (see Houses and Estates), a fashionable address among the city’s prominent merchant families. He also maintained a large estate, [Shore Acres](/shore-acres/), on Staten Island, where the family hosted elaborate gatherings, including the 1909 wedding of his daughter [Gertrude Jerome Alexandre](/alexandre-gertrude-jerome-1879-1940/).
 
 He was an avid yachtsman, and his yacht, the Sappho, frequently carried him between Staten Island and Manhattan. A newspaper account in July 1902 described an incident in which the Sappho rescued a man who had fallen overboard from the liner Lucania while passing through the Narrows.
 

@@ -7,12 +7,21 @@ with markdown links.
 
 Name conversion: "Last, First Middle (dates)" → "First Middle Last (dates)"
 Non-person articles (no comma): searched by exact title.
+
+Names already inside a link or image are never re-linked. A name form shared
+by several articles (e.g. "Effingham Lawrence") is linked to whichever of them
+was most recently identified earlier in the same article, by a dated mention
+or a link; if none was, the mention is left unlinked.
 """
 
 import re
+from collections import defaultdict
 from pathlib import Path
 
 ARTICLES_DIR = Path("articles")
+
+# Existing markdown links and images, e.g. "[text](/slug/)" or "![alt](/images/x.png)"
+EXISTING_LINK_RE = re.compile(r'!?\[[^\]]*\]\([^)]*\)')
 
 
 def get_title(md_path: Path) -> str | None:
@@ -75,10 +84,33 @@ def get_search_variants(title: str) -> list[str]:
     return variants
 
 
-def replace_bare(text: str, search: str, link_target: str) -> tuple[str, int]:
+def resolve_shared_name(before: str, candidates: dict[str, list[str]]) -> str | None:
+    """
+    Decide which article a shared name form refers to, given the text that
+    precedes the mention. `candidates` maps each possible slug to the strings
+    that identify it unambiguously (its dated name forms and a link to it).
+    The candidate identified closest before the mention wins; returns None
+    when no candidate is identified at all.
+    """
+    best_slug = None
+    best_pos = -1
+    for slug, markers in candidates.items():
+        for marker in markers:
+            pos = before.rfind(marker)
+            if pos > best_pos:
+                best_slug = slug
+                best_pos = pos
+    return best_slug
+
+
+def replace_bare(text: str, search: str, link_target: str, should_link=None) -> tuple[str, int]:
     """
     Replace bare (not already linked) occurrences of `search` in `text`
     with a markdown link. Returns (new_text, replacement_count).
+
+    Occurrences inside an existing link or image are left alone. If
+    `should_link` is given, it is called with the text before each occurrence
+    and the occurrence is linked only when it returns True.
 
     If `search` has no trailing date, refuse to match when followed by a
     "(YYYY…)" date expression — that mention belongs to a differently-dated
@@ -93,7 +125,20 @@ def replace_bare(text: str, search: str, link_target: str) -> tuple[str, int]:
     tail = r'(?!\])' if has_trailing_date else r'(?!\])(?!\s*\(\d{4})'
     pattern = r'(?<!\[)' + escaped + tail
     replacement = f"[{search}]({link_target})"
-    new_text, count = re.subn(pattern, replacement, text)
+    link_spans = [m.span() for m in EXISTING_LINK_RE.finditer(text)]
+    count = 0
+
+    def substitute(match: re.Match) -> str:
+        nonlocal count
+        start = match.start()
+        if any(span_start <= start < span_end for span_start, span_end in link_spans):
+            return match.group(0)
+        if should_link and not should_link(text[:start]):
+            return match.group(0)
+        count += 1
+        return replacement
+
+    new_text = re.sub(pattern, substitute, text)
     return new_text, count
 
 
@@ -108,34 +153,58 @@ def main():
             variants = get_search_variants(title)
             articles.append((path, title, variants))
 
+    # Which articles each name form could refer to
+    owners: dict[str, list[str]] = defaultdict(list)
+    for path, _, variants in articles:
+        for variant in variants:
+            owners[variant].append(path.stem)
+
+    # Strings that identify each article unambiguously: its unshared name
+    # forms (in practice the dated ones) and any link to it
+    markers: dict[str, list[str]] = {}
+    for path, _, variants in articles:
+        unshared = [v for v in variants if len(owners[v]) == 1]
+        markers[path.stem] = unshared + [f"](/{path.stem}/)"]
+
+    # Every (name form, article) pair across all articles, longest name first,
+    # so a full name like "John Lawrence Lawrence" is linked before a shorter
+    # one like "John Lawrence" can match inside it
+    searches = sorted(
+        ((variant, path, title) for path, title, variants in articles for variant in variants),
+        key=lambda search: len(search[0]),
+        reverse=True,
+    )
+
     total_links = 0
 
-    for target_path, target_title, variants in articles:
-        # Scan every OTHER article for mentions of this article's name
-        for other_path, _, other_variants in articles:
-            if other_path == target_path:
+    for other_path, _, other_variants in articles:
+        text = other_path.read_text(encoding="utf-8")
+
+        # Split off the title line so we never inject links into headings
+        first_newline = text.index("\n") if "\n" in text else len(text)
+        title_line = text[:first_newline]
+        body = text[first_newline:]
+        linked_titles = []
+
+        for variant, target_path, target_title in searches:
+            if target_path == other_path:
                 continue
-
-            text = other_path.read_text(encoding="utf-8")
-            changed = False
+            # Don't link a name that also describes the article being scanned
+            if variant in other_variants:
+                continue
+            should_link = None
+            if len(owners[variant]) > 1:
+                candidates = {slug: markers[slug] for slug in owners[variant]}
+                should_link = lambda before, c=candidates, t=target_path.stem: resolve_shared_name(before, c) == t
             link_target = "/" + target_path.stem + "/"  # e.g. "/alexandre-james-henry-1848-1912/"
+            body, count = replace_bare(body, variant, link_target, should_link)
+            if count:
+                total_links += count
+                linked_titles.append(target_title)
 
-            # Split off the title line so we never inject links into headings
-            first_newline = text.index("\n") if "\n" in text else len(text)
-            title_line = text[:first_newline]
-            body = text[first_newline:]
-
-            for variant in variants:
-                # Don't link a name that also describes the article being scanned
-                if variant in other_variants:
-                    continue
-                body, count = replace_bare(body, variant, link_target)
-                if count:
-                    total_links += count
-                    changed = True
-
-            if changed:
-                other_path.write_text(title_line + body, encoding="utf-8")
+        if linked_titles:
+            other_path.write_text(title_line + body, encoding="utf-8")
+            for target_title in dict.fromkeys(linked_titles):
                 print(f"  Linked '{target_title}' in {other_path.name}")
 
     print(f"\nDone. {total_links} link(s) added across {len(md_files)} articles.")

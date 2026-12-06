@@ -1,16 +1,18 @@
 # Bernard, Joan Justice (1948– )
 
-![bernard-joan-justice-1948](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbernard-joan-justice-1948-1.png)**Parents:** John T. Bernard (c.1914– ) and Katherine Louise Hamann (1919– 1991).
+![bernard-joan-justice-1948](/images/bernard-joan-justice-1948-1.png)
 
-**Spouse:** (1) George Alexandre Zara (1949– ), married September 1970; (2) Stephen Lakin Sharpe (1946–2015); (3) Dave Moskowitz. 
+**Parents:** John T. Bernard (c.1914– ) and Katherine Louise Hamann (1919– 1991).
 
-**Children:** With George Zara: Katherine Cameron Zara (1976–1995), Elizabeth Alexandre Zara (1980– ), and Michael Thomas Zara (1980– ).
+**Spouse:** (1) [George Alexandre Zara (1949– )](/zara-george-alexandre-1949/), married September 1970; (2) Stephen Lakin Sharpe (1946–2015); (3) Dave Moskowitz. 
 
-**Kinship:** Wife of George Alexandre Zara, the second cousin once removed of the post–World War II Smith generation.
+**Children:** With George Zara: [Katherine Cameron Zara (1976–1995)](/zara-katherine-cameron-1976-1995/), Elizabeth Alexandre Zara (1980– ), and Michael Thomas Zara (1980– ).
+
+**Kinship:** Wife of [George Alexandre Zara](/zara-george-alexandre-1949/), the second cousin once removed of the post–World War II Smith generation.
 
 **Early Life and Education**
 
-Joan Justice Bernard was born in 1948, the daughter of John T. Bernard and his wife Katherine. She attended Marjorie Webster Junior College in Washington, D.C. and later the University of Denver, where she studied in the theater arts department and met her first husband, George Alexandre Zara.
+Joan Justice Bernard was born in 1948, the daughter of John T. Bernard and his wife Katherine. She attended Marjorie Webster Junior College in Washington, D.C. and later the University of Denver, where she studied in the theater arts department and met her first husband, [George Alexandre Zara](/zara-george-alexandre-1949/).
 
 **Early Career in Special Education**
 
@@ -18,7 +20,7 @@ Before attending the University of Denver, Joan worked as an aide with special n
 
 **Personal Tragedy and Resilience**
 
-The death of her daughter, Katherine Cameron Zara, in an automobile accident, followed years later by the death of her husband Stephen Lakin Sharpe, were profound personal losses. Yet Joan found healing in her continued work with special education students, often remarking that they helped her more than she helped them.
+The death of her daughter, [Katherine Cameron Zara](/zara-katherine-cameron-1976-1995/), in an automobile accident, followed years later by the death of her husband Stephen Lakin Sharpe, were profound personal losses. Yet Joan found healing in her continued work with special education students, often remarking that they helped her more than she helped them.
 
 **Literary Career as Jody Sharpe**
 

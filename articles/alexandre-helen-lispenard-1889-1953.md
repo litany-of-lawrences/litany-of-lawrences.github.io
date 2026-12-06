@@ -8,7 +8,7 @@
 
 **Early Life** 
 
-Helen Lispenard Alexandre was born in 1889, the daughter of John Ernest Alexandre, a prominent New York shipping executive, and Helen Lispenard Webb, granddaughter of General Alexander S. Webb. She was raised in New York and [Lenox](/lenox/), Massachusetts, among the circle of families linked by both commerce and social position.
+Helen Lispenard Alexandre was born in 1889, the daughter of John Ernest Alexandre, a prominent New York shipping executive, and [Helen Lispenard Webb](/webb-helen-lispenard-1859-1929/), granddaughter of General Alexander S. Webb. She was raised in New York and [Lenox](/lenox/), Massachusetts, among the circle of families linked by both commerce and social position.
 
 **Marriage and Residences** 
 

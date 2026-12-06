@@ -2,7 +2,7 @@
 
 **Ben Venue Laboratories** was a pharmaceutical manufacturing company based in [Bedford](/bedford/), Ohio (a suburb of Cleveland), specializing in sterile injectable drugs and contract manufacturing.
 
-Raymond Templeton Smith was the executive  vice-president of Pittsburgh Coal; he reported to Andrew Mellon. Smith wanted to have his own business. When his father-in law’s (Julian Kenendy) will was finally settled and the bequests disbursed, he had capital to finance a new venture.
+[Raymond Templeton Smith](/smith-raymond-templeton-1888-1967/) was the executive  vice-president of Pittsburgh Coal; he reported to Andrew Mellon. Smith wanted to have his own business. When his father-in law’s (Julian Kenendy) will was finally settled and the bequests disbursed, he had capital to finance a new venture.
 
 One person approached him with the idea of extracting vitamins from alfalfa. Smith considered that, but a doctor from Cleveland Clinic approached him and said that it would be far more lucrative to produce pharmaceuticals. Smith chose to pursue that line. That the doctor was at the Cleveland Clinic explains why the company was established in 1938 in Cleveland, rather than Pittsburgh, where Smith lived.
 
@@ -10,7 +10,7 @@ Ben Venue pursued various lines of manufacture. It used the freeze-drying techni
 
 Ben Venue also specialized in processing human growth hormones. At that time, the source of such hormones was the urine of pregnant mares. Smith sister, Helen, helped by sewing diapers for mares. Once a company employee was driving a tanker filled with mare’s urine when the police stopped him. The police asked what was in the tank; when the driver told him, he arrested the driver. A call to the company was necessary to straighten out the matter.
 
-When Kennedy Smith took over management, Ben Venue continued to specialize in small batches of hard to manufacture drugs, including experimental oncological drugs for the NIH. As Kennedy Smith’s health deteriorated, his son Edward C. Smith took over management. The company was known in the pharmaceutical industry for its devotion to quality and sterility.
+When [Kennedy Smith](/smith-kennedy-1922-1996/) took over management, Ben Venue continued to specialize in small batches of hard to manufacture drugs, including experimental oncological drugs for the NIH. As [Kennedy Smith](/smith-kennedy-1922-1996/)’s health deteriorated, his son Edward C. Smith took over management. The company was known in the pharmaceutical industry for its devotion to quality and sterility.
 
 In 1997, Ben Venue was purchased by the German pharmaceutical company Boehringer Ingelheim, becoming a key part of their operations for generic injectables and contract manufacturing services. The price was in the mid-nine figures.
 

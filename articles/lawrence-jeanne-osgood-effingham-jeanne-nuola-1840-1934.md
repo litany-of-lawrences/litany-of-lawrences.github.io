@@ -9,7 +9,7 @@
 
 **Early Life and Education**
 
-Jeanne Osgood [Effingham Lawrence](/lawrence-effingham-1760-1800/) was born into the Louisiana branch of the Lawrence family and spent her early years at Magnolia Plantation, the family seat on the Mississippi River. Showing early promise in music, she was sent by her father to a convent school in France. There her vocal gifts were recognized and encouraged, and she came under the musical influence of Charles Gounod, who admired her voice and supported her training.
+Jeanne Osgood [Effingham Lawrence](/lawrence-effingham-1820-1878/) was born into the Louisiana branch of the Lawrence family and spent her early years at Magnolia Plantation, the family seat on the Mississippi River. Showing early promise in music, she was sent by her father to a convent school in France. There her vocal gifts were recognized and encouraged, and she came under the musical influence of Charles Gounod, who admired her voice and supported her training.
 
 **Stage Career**
 

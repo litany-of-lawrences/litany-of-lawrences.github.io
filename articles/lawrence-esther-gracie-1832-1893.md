@@ -1,6 +1,6 @@
 # Lawrence, Esther Gracie (1832–1893)
 
-**Parents:** [William Beach Lawrence](/lawrence-william-beach-1800-1881/) I (1800–1881) and Esther Rogers Gracie (1801–1857). 
+**Parents:** William Beach Lawrence I (1800–1881) and Esther Rogers Gracie (1801–1857). 
 
 **Spouse:** Dr. William Lamont Wheeler (1834–1887). 
 
@@ -8,9 +8,9 @@
 
 **Kinship:** Sixth cousin four times removed of the post–World War II Smith generation.
 
-**Early Life and Family Background**Esther Gracie Lawrence was born into a family distinguished for its social, intellectual, and political connections. Her father, Judge [William Beach Lawrence](/lawrence-william-beach-1800-1881/), was a noted jurist and diplomat, and the owner of Ochre Point in Newport, Rhode Island. It was he who transformed that stretch of coastline into one of the most fashionable enclaves of the Gilded Age, selling parcels of the property to leading families who would shape Newport society. He placed the property in trust, and the terms of that trust later proved a source of disagreement among his heirs. Esther’s mother, Esther Rogers Gracie, belonged to the prominent Gracie family of New York. One of Esther’s sisters, Cornelia, became the Baroness von Klenck.
+**Early Life and Family Background**Esther Gracie Lawrence was born into a family distinguished for its social, intellectual, and political connections. Her father, Judge William Beach Lawrence, was a noted jurist and diplomat, and the owner of Ochre Point in Newport, Rhode Island. It was he who transformed that stretch of coastline into one of the most fashionable enclaves of the Gilded Age, selling parcels of the property to leading families who would shape Newport society. He placed the property in trust, and the terms of that trust later proved a source of disagreement among his heirs. Esther’s mother, Esther Rogers Gracie, belonged to the prominent Gracie family of New York. One of Esther’s sisters, Cornelia, became the Baroness von Klenck.
 
-**Marriage and Personal Life**In 1881, at an age when many women of her social circle had long since established households of their own, Esther married Dr. William Lamont Wheeler. The marriage proved difficult and ended tragically with Dr. Wheeler’s suicide in 1887. Esther thereafter devoted herself to literary pursuits and to preserving her husband’s memory; she eventually erected a memorial chapel in Manville, New York, where they are both interred.
+**Marriage and Personal Life**In 1881, at an age when many women of her social circle had long since established households of their own, Esther married Dr. [William Lamont Wheeler](/wheeler-william-lamont-1830-1887/). The marriage proved difficult and ended tragically with Dr. Wheeler’s suicide in 1887. Esther thereafter devoted herself to literary pursuits and to preserving her husband’s memory; she eventually erected a memorial chapel in Manville, New York, where they are both interred.
 
 **Literary Career**Writing under the name Mrs. Lamont Wheeler, Esther gained recognition for her books and dramatic sketches that captured the manners, atmosphere, and social nuances of her time. Her works include Stray Leaves from Newport and A Washington Symphony, the latter offering a vivid portrayal of the social and political world of Washington during the late nineteenth century. She also wrote for the stage, including Cupid’s Little Game: A Play of Newport Society, a light comedy set amid the resort world with which she was intimately familiar, and A Cup of Tea Drawn from 1773, a short dramatic sketch evoking pre-Revolutionary social life.
 

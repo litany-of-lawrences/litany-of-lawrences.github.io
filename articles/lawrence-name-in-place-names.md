@@ -12,7 +12,7 @@ The Lawrence Park Historic District in Bronxville was developed by [William Van 
 Sarah Lawrence College was named for Sarah Bates Lawrence, wife of [William Van Duzer Lawrence](/lawrence-william-van-duzer-1842-1927/), who founded the institution. Established initially as a women’s college emphasizing the arts and individualized education, it later became coeducational and remains one of the leading liberal arts colleges in the United States. The naming reflects the philanthropic spirit and educational interests of this branch of the Lawrence family.
 
 **Lawrence Rocks, Victoria, Australia**
-The Lawrence Rocks are two small rocky islets with an adjacent reef off the coast of Portland, in the state of Victoria, Australia. They are remnants of an extinct volcano composed of basalt and tuff. The islets were sighted on 5 December 1800 by Lieutenant James Grant aboard HMS Lady Nelson and were named for Captain [Effingham Lawrence](/lawrence-effingham-1760-1800/), a member of the Lawrence family and one of the Elder Brethren of Trinity House, the English maritime authority.
+The Lawrence Rocks are two small rocky islets with an adjacent reef off the coast of Portland, in the state of Victoria, Australia. They are remnants of an extinct volcano composed of basalt and tuff. The islets were sighted on 5 December 1800 by Lieutenant James Grant aboard HMS Lady Nelson and were named for Captain Effingham Lawrence, a member of the Lawrence family and one of the Elder Brethren of Trinity House, the English maritime authority.
 
 **Places Named After Captain James Lawrence (Connection to This Family Uncertain)**
 

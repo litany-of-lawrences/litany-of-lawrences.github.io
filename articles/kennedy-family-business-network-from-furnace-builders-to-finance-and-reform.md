@@ -12,7 +12,7 @@ The network was built by three brothers who established the family’s technical
 
 John Reid Kennedy (1821–1869): Father of several industrial and legal cousins.
 
-**[David Stewart Kennedy](/kennedy-david-stewart-1834-1898/)** (1834–1898): United Presbyterian minister. His sons later returned to the iron and steel industry.
+**David Stewart Kennedy** (1834–1898): United Presbyterian minister. His sons later returned to the iron and steel industry.
 
 **[Thomas Walker Kennedy](/kennedy-thomas-walker-1824-1906/)’s Legacy** By moving from farming to ironmaking, Thomas placed the family at the forefront of the Western Reserve’s industrial growth. His sons combined hands-on furnace experience with technical education (often at Geneva College), creating a distinctive “Kennedy school” of furnace managers and engineers.
 
@@ -40,13 +40,13 @@ John Reid Kennedy (1821–1869): Father of several industrial and legal cousins.
 
 **[Reid Kennedy](/kennedy-reid-1864-1953/)** (1864–1953): Steelworker and union leader (served on the 1892 Homestead Strike Advisory Committee). Later became Burgess of Homestead, founding president of Monongahela Trust Company, and treasurer of Orient Coke Company (with [Julian Kennedy](/kennedy-julian-1852-1932/) as president).
 
-**[David Stewart Kennedy](/kennedy-david-stewart-1834-1898/)** (1861–1919): Superintendent of structural mills at Carnegie’s Homestead. Later Burgess of Munhall and member of the Pennsylvania House of Representatives.
+**David Stewart Kennedy** (1861–1919): Superintendent of structural mills at Carnegie’s Homestead. Later Burgess of Munhall and member of the Pennsylvania House of Representatives.
 
 **[Harry David Kennedy](/kennedy-harry-david-1863-1925/)** (1863–1925): Blast-furnace superintendent for Carnegie, Donner Steel, and the Nikopol-Mariupol Mining & Metallurgical Company in Ukraine’s Donbas region.
 
 **B. Coal, Capital, and the Mellon–Frick Connection** The family strengthened its industrial position through strategic marriages into the fuel sector:
 
-**Raymond Templeton Smith** (husband of Eliza Kennedy Smith): Executive Vice President of Pittsburgh Coal Company (tied to Mellon–Frick interests). This connection secured coal supplies for the furnaces the Kennedys designed and managed.
+**[Raymond Templeton Smith](/smith-raymond-templeton-1888-1967/)** (husband of Eliza [Kennedy Smith](/smith-kennedy-1922-1996/)): Executive Vice President of Pittsburgh Coal Company (tied to Mellon–Frick interests). This connection secured coal supplies for the furnaces the Kennedys designed and managed.
 
 Orient Coke Company: Joint venture with [Reid Kennedy](/kennedy-reid-1864-1953/) as treasurer and [Julian Kennedy](/kennedy-julian-1852-1932/) as president. Gave the family a direct role in the coke supply chain feeding Pittsburgh’s steel mills.
 
@@ -60,7 +60,7 @@ Other family members, including [Samuel A. Kennedy](/kennedy-samuel-a-1867-1953/
 
 The Kennedy network uniquely combined industrial power with Progressive reform:
 
-**Engineering in Government**: [Julian Kennedy](/kennedy-julian-1852-1932/)’s daughters, Lucy Kennedy Miller and Eliza Kennedy Smith, applied their father’s engineering principles (maximizing efficiency and minimizing waste) to municipal government.
+**Engineering in Government**: [Julian Kennedy](/kennedy-julian-1852-1932/)’s daughters, Lucy Kennedy Miller and Eliza [Kennedy Smith](/smith-kennedy-1922-1996/), applied their father’s engineering principles (maximizing efficiency and minimizing waste) to municipal government.
 
 **Suffrage and Anti-Corruption**: They were leaders in Pennsylvania’s suffrage movement (Lucy led the Equal Franchise Federation) and campaigned against political corruption and vice, helping lead to the indictment of Pittsburgh Mayor Charles H. Kline in the 1930s.
 

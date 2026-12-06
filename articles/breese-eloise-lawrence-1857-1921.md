@@ -1,6 +1,8 @@
 # Breese, Eloise Lawrence (1857–1921)
 
-![breese-eloise-lawrence-1857-1921](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreese-eloise-lawrence-1857-1921-1.png)**Parents:** Josiah Salisbury Breese (1812–1865) and Augusta Eloise Lawrence (1828–1907). 
+![breese-eloise-lawrence-1857-1921](/images/breese-eloise-lawrence-1857-1921-1.png)
+
+**Parents:** Josiah Salisbury Breese (1812–1865) and Augusta Eloise Lawrence (1828–1907). 
 
 **Spouse:** Adam Gordon Norrie (1862–1927), married November 1906.
 
@@ -22,7 +24,7 @@ The former Grannis home no longer survives, but Eloise’s adjoining carriage ho
 
 Eloise Breese was celebrated for her independence and unconventional tastes. She was the only female member of the New York Yacht Club, owning the steam yacht Elsa, whose swan-shaped prow recalled Wagner’s Lohengrin. A devoted opera enthusiast, she used the yacht to attend society events such as the 1901 Newport Harbor fête honoring Admiral Higginson’s North Atlantic Squadron.
 
-Long known as a bachelorette, Eloise married late in life, in 1907 at the age of fifty, to Adam Girdin Norrie, a widower. She maintained her strong connections with New York’s cultural institutions; her box at the old Metropolitan Opera was Number 45. When her nephew [William Lawrence](/lawrence-william-1776-1848/) Breese was killed in battle in 1915, she donated an ambulance in his memory.
+Long known as a bachelorette, Eloise married late in life, in 1907 at the age of fifty, to Adam Girdin Norrie, a widower. She maintained her strong connections with New York’s cultural institutions; her box at the old Metropolitan Opera was Number 45. When her nephew William Lawrence Breese was killed in battle in 1915, she donated an ambulance in his memory.
 
 **Patronage and Legacy**
 

@@ -825,5 +825,270 @@
         "slug": "lawrence-augustine-hicks-1770-1828"
       }
     ]
+  },
+  {
+    "address": "123 Pearl Street",
+    "lat": 40.7050075,
+    "lng": -74.0084231,
+    "articles": [
+      {
+        "title": "Schieffelin, Henry Hamilton (1783–1865)",
+        "slug": "schieffelin-henry-hamilton-1783-1865"
+      }
+    ]
+  },
+  {
+    "address": "5 East 66th Street",
+    "lat": 40.768557,
+    "lng": -73.968933,
+    "articles": [
+      {
+        "title": "Schieffelin House at 5 East 66th Street",
+        "slug": "schieffelin-house-at-5-east-66th-street"
+      }
+    ]
+  },
+  {
+    "address": "7 East 66th Street",
+    "lat": 40.7685783,
+    "lng": -73.9694407,
+    "articles": [
+      {
+        "title": "Schieffelin House at 5 East 66th Street",
+        "slug": "schieffelin-house-at-5-east-66th-street"
+      }
+    ]
+  },
+  {
+    "address": "620 Park Avenue",
+    "lat": 40.766975,
+    "lng": -73.9672258,
+    "articles": [
+      {
+        "title": "Schieffelin House at 5 East 66th Street",
+        "slug": "schieffelin-house-at-5-east-66th-street"
+      },
+      {
+        "title": "Schieffelin, William Jay (1866–1955)",
+        "slug": "schieffelin-william-jay-1866-1955"
+      }
+    ]
+  },
+  {
+    "address": "18 East 22nd Street",
+    "lat": 40.7400243,
+    "lng": -73.988568,
+    "articles": [
+      {
+        "title": "Schieffelin, Richard Lawrence (1801–1889)",
+        "slug": "schieffelin-richard-lawrence-1801-1889"
+      }
+    ]
+  },
+  {
+    "address": "12 East 48th Street",
+    "lat": 40.7567385,
+    "lng": -73.9773267,
+    "articles": [
+      {
+        "title": "Schieffelin, Richard Lawrence (1801–1889)",
+        "slug": "schieffelin-richard-lawrence-1801-1889"
+      }
+    ]
+  },
+  {
+    "address": "958 Madison Avenue",
+    "lat": 40.7740762,
+    "lng": -73.964124,
+    "articles": [
+      {
+        "title": "Schieffelin, Samuel Bradhurst (1811–1900)",
+        "slug": "schieffelin-samuel-bradhurst-1811-1900"
+      }
+    ]
+  },
+  {
+    "address": "173 Fifth Avenue",
+    "lat": 40.740732,
+    "lng": -73.990054,
+    "articles": [
+      {
+        "title": "Schieffelin, Schuyler (1866–1935)",
+        "slug": "schieffelin-schuyler-1866-1935"
+      },
+      {
+        "title": "Schieffelin, Sidney Augustus (1818–1894)",
+        "slug": "schieffelin-sidney-augustus-1818-1894"
+      }
+    ]
+  },
+  {
+    "address": "242 East 15th Street",
+    "lat": 40.7330379,
+    "lng": -73.9849741,
+    "articles": [
+      {
+        "title": "Schieffelin, William Henry (1836–1895)",
+        "slug": "schieffelin-william-henry-1836-1895"
+      }
+    ]
+  },
+  {
+    "address": "10 West 32nd Street",
+    "lat": 40.747327,
+    "lng": -73.9864516,
+    "articles": [
+      {
+        "title": "Shore Acres",
+        "slug": "shore-acres"
+      }
+    ]
+  },
+  {
+    "address": "5834 Walnut Street",
+    "lat": 40.4530365,
+    "lng": -79.9273778,
+    "articles": [
+      {
+        "title": "Smith, Kennedy (1922-1996)",
+        "slug": "smith-kennedy-1922-1996"
+      }
+    ]
+  },
+  {
+    "address": "54 Chatham Street",
+    "lat": 40.4403952,
+    "lng": -79.9934429,
+    "articles": [
+      {
+        "title": "Smith, Robert J. (1810–1870)",
+        "slug": "smith-robert-j-1810-1870"
+      }
+    ]
+  },
+  {
+    "address": "10 Kemble Street",
+    "lat": 42.3537129,
+    "lng": -73.2827345,
+    "articles": [
+      {
+        "title": "Spring Lawn, also Schermeer, later Schermerhorn Hall",
+        "slug": "spring-lawn-also-schermeer-later-schermerhorn-hall"
+      }
+    ]
+  },
+  {
+    "address": "19 222nd Street",
+    "lat": null,
+    "lng": null,
+    "articles": [
+      {
+        "title": "Stone House",
+        "slug": "stone-house"
+      }
+    ]
+  },
+  {
+    "address": "15 Brisbane St",
+    "lat": null,
+    "lng": null,
+    "articles": [
+      {
+        "title": "Sunnybank",
+        "slug": "sunnybank"
+      }
+    ]
+  },
+  {
+    "address": "11 Beekman Street",
+    "lat": 40.7112918,
+    "lng": -74.006683,
+    "articles": [
+      {
+        "title": "The Thébaud Family",
+        "slug": "the-thébaud-family"
+      },
+      {
+        "title": "Thébaud, Joseph (1772–1811)",
+        "slug": "thébaud-joseph-1772-1811"
+      }
+    ]
+  },
+  {
+    "address": "121 Beekman Street",
+    "lat": 40.7074799,
+    "lng": -74.0028286,
+    "articles": [
+      {
+        "title": "Thébaud, Joseph (1772–1811)",
+        "slug": "thébaud-joseph-1772-1811"
+      }
+    ]
+  },
+  {
+    "address": "136 East 40th Street, New York City",
+    "lat": 40.7499761,
+    "lng": -73.9767797,
+    "articles": [
+      {
+        "title": "Tonetti, Anne Elizabeth (1903–1990)",
+        "slug": "tonetti-anne-elizabeth-1903-1990"
+      }
+    ]
+  },
+  {
+    "address": "45 West 21st Street",
+    "lat": 40.7414407,
+    "lng": -73.9927585,
+    "articles": [
+      {
+        "title": "Tonetti, Joseph Lawrence Jr. (1936– )",
+        "slug": "tonetti-joseph-lawrence-jr-1936"
+      }
+    ]
+  },
+  {
+    "address": "714 Main Street, Greenport",
+    "lat": 41.1087766,
+    "lng": -72.3619588,
+    "articles": [
+      {
+        "title": "Townsend Manor Inn",
+        "slug": "townsend-manor-inn"
+      }
+    ]
+  },
+  {
+    "address": "1002 Capitol Street, Richmond",
+    "lat": 37.5397387,
+    "lng": -77.4333152,
+    "articles": [
+      {
+        "title": "Tupper, Henry Allen (1828–1902)",
+        "slug": "tupper-henry-allen-1828-1902"
+      }
+    ]
+  },
+  {
+    "address": "57 East Twenty-fifth Street",
+    "lat": 40.741839,
+    "lng": -73.9860946,
+    "articles": [
+      {
+        "title": "Underhill, Lydia Greene (1830–1913)",
+        "slug": "underhill-lydia-greene-1830-1913"
+      }
+    ]
+  },
+  {
+    "address": "59 East 25th Street",
+    "lat": 40.7418277,
+    "lng": -73.9860672,
+    "articles": [
+      {
+        "title": "Underhill, Lydia Greene (1830–1913)",
+        "slug": "underhill-lydia-greene-1830-1913"
+      }
+    ]
   }
 ]

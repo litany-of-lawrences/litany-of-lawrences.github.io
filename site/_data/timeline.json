@@ -294,6 +294,12 @@
     "slug": null
   },
   {
+    "year": 1626,
+    "type": "birth",
+    "text": "Henry Townsend born",
+    "slug": "townsend-henry-1626-1695"
+  },
+  {
     "year": 1628,
     "type": "event",
     "text": "Massachusetts Bay Colony founded.",
@@ -607,6 +613,12 @@
   },
   {
     "year": 1679,
+    "type": "birth",
+    "text": "Mary Whittingham born",
+    "slug": "whittingham-mary-1679-1730"
+  },
+  {
+    "year": 1679,
     "type": "event",
     "text": "War between the Westo and colonial South Carolina results in the destruction of the Westo. The Province of New Hampshire is created out of the Massachusetts Bay Colony by royal decree from King Charles II.",
     "slug": null
@@ -804,6 +816,12 @@
     "slug": "burling-ebenezer-1717-1758"
   },
   {
+    "year": 1717,
+    "type": "birth",
+    "text": "Samuel Townsend born",
+    "slug": "townsend-samuel-1717-1790"
+  },
+  {
     "year": 1718,
     "type": "event",
     "text": "Mission San Antonio de Valero (The Alamo) built as the first Spanish mission along the San Antonio River. New Orleans founded by the French. Blackbeard is killed in battle by lieutenant Robert Maynard in the waters off the Province of North Carolina.",
@@ -864,6 +882,12 @@
     "slug": null
   },
   {
+    "year": 1736,
+    "type": "birth",
+    "text": "Peter Sr. Townsend born",
+    "slug": "townsend-peter-sr-1736-1787"
+  },
+  {
     "year": 1737,
     "type": "birth",
     "text": "David Lawrence born",
@@ -920,6 +944,12 @@
   {
     "year": 1746,
     "type": "birth",
+    "text": "Solomon Townsend born",
+    "slug": "townsend-solomon-1746-1811"
+  },
+  {
+    "year": 1746,
+    "type": "birth",
     "text": "Thomas Burling born",
     "slug": "burling-thomas-1746-1831"
   },
@@ -960,10 +990,28 @@
     "slug": null
   },
   {
+    "year": 1753,
+    "type": "birth",
+    "text": "Robert Townsend born",
+    "slug": "townsend-robert-1753-1837"
+  },
+  {
     "year": 1754,
     "type": "event",
     "text": "French and Indian War begins, which was a theater of the Seven Years' War; first engagement at the Battle of Jumonville Glen. Albany Congress, in which a \"Union of Colonies\" is proposed. Columbia University founded as King's College by George II Royal Charter.",
     "slug": null
+  },
+  {
+    "year": 1757,
+    "type": "birth",
+    "text": "Hannah Townsend born",
+    "slug": "townsend-hannah-1757-1797"
+  },
+  {
+    "year": 1757,
+    "type": "birth",
+    "text": "Jacob Schieffelin born",
+    "slug": "schieffelin-jacob-1757-1835"
   },
   {
     "year": 1757,
@@ -1002,6 +1050,18 @@
     "slug": "lawrence-effingham-1760-1800"
   },
   {
+    "year": 1760,
+    "type": "birth",
+    "text": "Sarah (\u201cSally\u201d) Townsend born",
+    "slug": "townsend-sarah-sally-1760-1842"
+  },
+  {
+    "year": 1761,
+    "type": "birth",
+    "text": "Anne Hawkhurst Townsend born",
+    "slug": "townsend-anne-hawkhurst-1761-1823"
+  },
+  {
     "year": 1767,
     "type": "birth",
     "text": "Samuel Lawrence born",
@@ -1024,6 +1084,12 @@
     "type": "birth",
     "text": "Walter I Bowne born",
     "slug": "bowne-walter-i-1770-1846"
+  },
+  {
+    "year": 1772,
+    "type": "birth",
+    "text": "Joseph Th\u00e9baud born",
+    "slug": "th\u00e9baud-joseph-1772-1811"
   },
   {
     "year": 1774,
@@ -1058,6 +1124,12 @@
   {
     "year": 1777,
     "type": "birth",
+    "text": "Isaiah Sr. Townsend born",
+    "slug": "townsend-isaiah-sr-1777-1833"
+  },
+  {
+    "year": 1777,
+    "type": "birth",
     "text": "William Slocum Burling born",
     "slug": "burling-william-slocum-1777-1863"
   },
@@ -1088,6 +1160,18 @@
   {
     "year": 1783,
     "type": "birth",
+    "text": "Henry Hamilton Schieffelin born",
+    "slug": "schieffelin-henry-hamilton-1783-1865"
+  },
+  {
+    "year": 1783,
+    "type": "birth",
+    "text": "John Townsend born",
+    "slug": "townsend-john-1783-1854"
+  },
+  {
+    "year": 1783,
+    "type": "birth",
     "text": "Joseph Lawrence born",
     "slug": "lawrence-joseph-1783-1817"
   },
@@ -1096,6 +1180,12 @@
     "type": "birth",
     "text": "Sir John Thomas, 1st Baronet Jones born",
     "slug": "jones-sir-john-thomas-1st-baronet-1783-1843"
+  },
+  {
+    "year": 1784,
+    "type": "birth",
+    "text": "Hannah Townsend born",
+    "slug": "townsend-hannah-1784-1854"
   },
   {
     "year": 1785,
@@ -1135,6 +1225,12 @@
   },
   {
     "year": 1791,
+    "type": "birth",
+    "text": "Richard William Shields born",
+    "slug": "shields-richard-william-1791-1824"
+  },
+  {
+    "year": 1791,
     "type": "event",
     "text": "First Bank of the United States chartered",
     "slug": null
@@ -1162,6 +1258,12 @@
     "type": "event",
     "text": "U.S. presidential election, 1792: George Washington reelected president, John Adams reelected vice president",
     "slug": null
+  },
+  {
+    "year": 1793,
+    "type": "birth",
+    "text": "Jacob M.D. Schieffelin born",
+    "slug": "schieffelin-jacob-md-1793-1880"
   },
   {
     "year": 1793,
@@ -1219,6 +1321,12 @@
   },
   {
     "year": 1795,
+    "type": "birth",
+    "text": "Peter Solomon Townsend born",
+    "slug": "townsend-peter-solomon-1795-1849"
+  },
+  {
+    "year": 1795,
     "type": "event",
     "text": "11th Amendment \"ratified by 12 of the then 15 states\"",
     "slug": null
@@ -1264,6 +1372,12 @@
     "type": "event",
     "text": "John Adams becomes the second president, in Philadelphia; Thomas Jefferson becomes the second vice president",
     "slug": null
+  },
+  {
+    "year": 1798,
+    "type": "birth",
+    "text": "Edward Theodore Th\u00e9baud born",
+    "slug": "th\u00e9baud-edward-theodore-1798-1883"
   },
   {
     "year": 1798,
@@ -1342,6 +1456,12 @@
     "type": "event",
     "text": "U.S. presidential election, 1800: Thomas Jefferson and Aaron Burr tie in the Electoral College.",
     "slug": null
+  },
+  {
+    "year": 1801,
+    "type": "birth",
+    "text": "Richard Lawrence Schieffelin born",
+    "slug": "schieffelin-richard-lawrence-1801-1889"
   },
   {
     "year": 1801,
@@ -1472,6 +1592,12 @@
   {
     "year": 1809,
     "type": "birth",
+    "text": "Henry Maunsell Schieffelin born",
+    "slug": "schieffelin-henry-maunsell-1809-1890"
+  },
+  {
+    "year": 1809,
+    "type": "birth",
     "text": "Newbold Lawrence born",
     "slug": "lawrence-newbold-1809-1885"
   },
@@ -1495,6 +1621,12 @@
   },
   {
     "year": 1810,
+    "type": "birth",
+    "text": "Robert J. Smith born",
+    "slug": "smith-robert-j-1810-1870"
+  },
+  {
+    "year": 1810,
     "type": "event",
     "text": "Fletcher v. Peck (10 US 87 1810) marks first time U.S. Supreme Court invalidates a state legislative act",
     "slug": null
@@ -1510,6 +1642,12 @@
     "type": "birth",
     "text": "Lydia Ann Lawrence born",
     "slug": "lawrence-lydia-ann-1811-1879"
+  },
+  {
+    "year": 1811,
+    "type": "birth",
+    "text": "Samuel Bradhurst Schieffelin born",
+    "slug": "schieffelin-samuel-bradhurst-1811-1900"
   },
   {
     "year": 1811,
@@ -1604,6 +1742,18 @@
   {
     "year": 1816,
     "type": "birth",
+    "text": "Edouard (Edward) Saportas born",
+    "slug": "saportas-edouard-edward-1816-1885"
+  },
+  {
+    "year": 1816,
+    "type": "birth",
+    "text": "Edward Ferguson Shields born",
+    "slug": "shields-edward-ferguson-1816-1872"
+  },
+  {
+    "year": 1816,
+    "type": "birth",
     "text": "Margaret Abrams born",
     "slug": "abrams-margaret-1816-1848"
   },
@@ -1693,6 +1843,12 @@
   },
   {
     "year": 1818,
+    "type": "birth",
+    "text": "Sidney Augustus Schieffelin born",
+    "slug": "schieffelin-sidney-augustus-1818-1894"
+  },
+  {
+    "year": 1818,
     "type": "event",
     "text": "Cumberland Road opened",
     "slug": null
@@ -1708,6 +1864,12 @@
     "type": "event",
     "text": "Jackson Purchase in Kentucky",
     "slug": null
+  },
+  {
+    "year": 1819,
+    "type": "birth",
+    "text": "Robert Townsend born",
+    "slug": "townsend-robert-1819-1866"
   },
   {
     "year": 1819,
@@ -1772,6 +1934,12 @@
   {
     "year": 1821,
     "type": "birth",
+    "text": "Franklin Sr. Townsend born",
+    "slug": "townsend-franklin-sr-1821-1898"
+  },
+  {
+    "year": 1821,
+    "type": "birth",
     "text": "William Shakespeare Caldwell born",
     "slug": "caldwell-william-shakespeare-1821-1874"
   },
@@ -1794,6 +1962,24 @@
     "slug": null
   },
   {
+    "year": 1822,
+    "type": "birth",
+    "text": "Ammiel Jenkins Willard born",
+    "slug": "willard-ammiel-jenkins-1822-1900"
+  },
+  {
+    "year": 1823,
+    "type": "birth",
+    "text": "Clinton Emanuel Del Pela Schieffelin born",
+    "slug": "schieffelin-clinton-emanuel-del-pela-1823-1884"
+  },
+  {
+    "year": 1823,
+    "type": "birth",
+    "text": "Howard Townsend born",
+    "slug": "townsend-howard-1823-1867"
+  },
+  {
     "year": 1823,
     "type": "birth",
     "text": "Nathaniel Dyer Higgins born",
@@ -1814,8 +2000,20 @@
   {
     "year": 1824,
     "type": "birth",
+    "text": "Bradhurst Schieffelin born",
+    "slug": "schieffelin-bradhurst-1824-1909"
+  },
+  {
+    "year": 1824,
+    "type": "birth",
     "text": "Caroline Effingham Elizabeth Lawrence born",
     "slug": "lawrence-caroline-effingham-elizabeth-1824-1889"
+  },
+  {
+    "year": 1824,
+    "type": "birth",
+    "text": "Edward Vincent Thebaud born",
+    "slug": "thebaud-edward-vincent-1824-1900"
   },
   {
     "year": 1824,
@@ -1840,6 +2038,12 @@
     "type": "event",
     "text": "U.S. presidential election, 1824: Presidential results inconclusive. John C. Calhoun elected vice president.",
     "slug": null
+  },
+  {
+    "year": 1825,
+    "type": "birth",
+    "text": "Frederick Townsend born",
+    "slug": "townsend-frederick-1825-1897"
   },
   {
     "year": 1825,
@@ -1880,6 +2084,12 @@
   {
     "year": 1827,
     "type": "birth",
+    "text": "Eugene Schieffelin born",
+    "slug": "schieffelin-eugene-1827-1906"
+  },
+  {
+    "year": 1827,
+    "type": "birth",
     "text": "Francis Effingham, Rev. Lawrence born",
     "slug": "lawrence-francis-effingham-rev-1827-1879"
   },
@@ -1904,8 +2114,20 @@
   {
     "year": 1828,
     "type": "birth",
+    "text": "Henry Allen Tupper born",
+    "slug": "tupper-henry-allen-1828-1902"
+  },
+  {
+    "year": 1828,
+    "type": "birth",
     "text": "Isaac Lawrence born",
     "slug": "lawrence-isaac-1828-1919"
+  },
+  {
+    "year": 1828,
+    "type": "birth",
+    "text": "Mary (\u201cMolly\u201d) Townsend born",
+    "slug": "townsend-mary-molly-1828-1868"
   },
   {
     "year": 1828,
@@ -1934,8 +2156,20 @@
   {
     "year": 1830,
     "type": "birth",
+    "text": "Lydia Greene Underhill born",
+    "slug": "underhill-lydia-greene-1830-1913"
+  },
+  {
+    "year": 1830,
+    "type": "birth",
     "text": "Mary Bowne Lawrence born",
     "slug": "lawrence-mary-bowne-1830-1898"
+  },
+  {
+    "year": 1830,
+    "type": "birth",
+    "text": "William Lamont Wheeler born",
+    "slug": "wheeler-william-lamont-1830-1887"
   },
   {
     "year": 1830,
@@ -2101,6 +2335,12 @@
   },
   {
     "year": 1835,
+    "type": "birth",
+    "text": "Alexander Stewart Webb born",
+    "slug": "webb-alexander-stewart-1835-1911"
+  },
+  {
+    "year": 1835,
     "type": "event",
     "text": "Alexis de Tocqueville's Democracy in America published.",
     "slug": null
@@ -2116,6 +2356,24 @@
     "type": "birth",
     "text": "Albert Gallatin Lawrence born",
     "slug": "lawrence-albert-gallatin-1836-1887"
+  },
+  {
+    "year": 1836,
+    "type": "birth",
+    "text": "Edward Girard Schieffelin born",
+    "slug": "schieffelin-edward-girard-1836-1922"
+  },
+  {
+    "year": 1836,
+    "type": "birth",
+    "text": "George Richard Schieffelin born",
+    "slug": "schieffelin-george-richard-1836-1910"
+  },
+  {
+    "year": 1836,
+    "type": "birth",
+    "text": "William Henry Schieffelin born",
+    "slug": "schieffelin-william-henry-1836-1895"
   },
   {
     "year": 1836,
@@ -2152,6 +2410,12 @@
     "type": "event",
     "text": "U.S. presidential election, 1836: Martin Van Buren elected president, no one is elected vice president.",
     "slug": null
+  },
+  {
+    "year": 1837,
+    "type": "birth",
+    "text": "Baron Rudolph de Wardener born",
+    "slug": "de-wardener-baron-rudolph-1837-1901"
   },
   {
     "year": 1837,
@@ -2260,6 +2524,12 @@
     "type": "birth",
     "text": "Mary Elizabeth Van Sinderen Lawrence born",
     "slug": "lawrence-mary-elizabeth-van-sinderen-1840-1933"
+  },
+  {
+    "year": 1840,
+    "type": "birth",
+    "text": "William Effingham Townsend born",
+    "slug": "townsend-william-effingham-1840-1917"
   },
   {
     "year": 1840,
@@ -2402,6 +2672,12 @@
   {
     "year": 1846,
     "type": "birth",
+    "text": "Caroline Amelia Shields born",
+    "slug": "shields-caroline-amelia-1846-1934"
+  },
+  {
+    "year": 1846,
+    "type": "birth",
     "text": "Isabella Lawrence born",
     "slug": "lawrence-isabella-1846-1914"
   },
@@ -2455,6 +2731,12 @@
   },
   {
     "year": 1847,
+    "type": "birth",
+    "text": "Edward Lawrence Schieffelin born",
+    "slug": "schieffelin-edward-lawrence-1847-1897"
+  },
+  {
+    "year": 1847,
     "type": "event",
     "text": "Abraham Lincoln introduces himself to the world by his introduction of the Spot Resolutions in the House.",
     "slug": null
@@ -2476,6 +2758,12 @@
     "type": "birth",
     "text": "James Henry Alexandre born",
     "slug": "alexandre-james-henry-1848-1912"
+  },
+  {
+    "year": 1848,
+    "type": "birth",
+    "text": "John  Frederic(k) Schenck born",
+    "slug": "schenck-john-frederick-1848-1905"
   },
   {
     "year": 1848,
@@ -2512,6 +2800,12 @@
     "type": "event",
     "text": "Taylor becomes the 12th president; Fillmore becomes the 12th vice president",
     "slug": null
+  },
+  {
+    "year": 1850,
+    "type": "birth",
+    "text": "Edouard W. Saportas born",
+    "slug": "saportas-edouard-w-1850-1898"
   },
   {
     "year": 1850,
@@ -2554,6 +2848,12 @@
     "type": "birth",
     "text": "Julian Kennedy born",
     "slug": "kennedy-julian-1852-1932"
+  },
+  {
+    "year": 1852,
+    "type": "birth",
+    "text": "Moritz Kurt von Zedtwitz born",
+    "slug": "zedtwitz-moritz-kurt-von-1852-1896"
   },
   {
     "year": 1852,
@@ -2696,6 +2996,12 @@
   {
     "year": 1856,
     "type": "birth",
+    "text": "Henry Allen Jr., Rev. Tupper born",
+    "slug": "tupper-henry-allen-jr-rev-1856-1927"
+  },
+  {
+    "year": 1856,
+    "type": "birth",
     "text": "Hugh Kennedy born",
     "slug": "kennedy-hugh-1856-1929"
   },
@@ -2786,6 +3092,18 @@
   {
     "year": 1858,
     "type": "birth",
+    "text": "Effingham \u201cEff\u201d Lawrence Schieffelin born",
+    "slug": "schieffelin-effingham-eff-lawrence-1858-1929"
+  },
+  {
+    "year": 1858,
+    "type": "birth",
+    "text": "Gabrielle Saportas born",
+    "slug": "saportas-gabrielle-1858-1921"
+  },
+  {
+    "year": 1858,
+    "type": "birth",
     "text": "George Edings I Chisholm born",
     "slug": "chisholm-george-edings-i-1858-1938"
   },
@@ -2812,6 +3130,18 @@
     "type": "event",
     "text": "U.S. is party to Treaty of Tientsin",
     "slug": null
+  },
+  {
+    "year": 1859,
+    "type": "birth",
+    "text": "Helen Lispenard Webb born",
+    "slug": "webb-helen-lispenard-1859-1929"
+  },
+  {
+    "year": 1859,
+    "type": "birth",
+    "text": "Louis Andrew Th\u00e9baud born",
+    "slug": "th\u00e9baud-louis-andrew-1859-1939"
   },
   {
     "year": 1859,
@@ -2845,6 +3175,12 @@
   },
   {
     "year": 1860,
+    "type": "birth",
+    "text": "Robert Sample Smith born",
+    "slug": "smith-robert-sample-1860-1917"
+  },
+  {
+    "year": 1860,
     "type": "event",
     "text": "Pony Express begins from St. Joseph, Missouri to Sacramento, California.",
     "slug": null
@@ -2860,6 +3196,12 @@
     "type": "birth",
     "text": "Herbert Edward Jones born",
     "slug": "jones-herbert-edward-1861-1920"
+  },
+  {
+    "year": 1861,
+    "type": "birth",
+    "text": "John Richard Townsend born",
+    "slug": "townsend-john-richard-1861-1923"
   },
   {
     "year": 1861,
@@ -2908,6 +3250,12 @@
     "type": "birth",
     "text": "James Byrd Kennedy born",
     "slug": "kennedy-james-byrd-1862-1950"
+  },
+  {
+    "year": 1862,
+    "type": "birth",
+    "text": "Sir Edgar Speyer born",
+    "slug": "speyer-sir-edgar-1862-1932"
   },
   {
     "year": 1862,
@@ -3004,6 +3352,12 @@
     "type": "event",
     "text": "The Siege of Vicksburg ends",
     "slug": null
+  },
+  {
+    "year": 1864,
+    "type": "birth",
+    "text": "Fran\u00e7ois Michel Louis Tonetti born",
+    "slug": "tonetti-fran\u00e7ois-michel-louis-1864-1920"
   },
   {
     "year": 1864,
@@ -3134,8 +3488,26 @@
   {
     "year": 1866,
     "type": "birth",
+    "text": "Paul Gibert, Sr. Th\u00e9baud born",
+    "slug": "th\u00e9baud-paul-gibert-sr-1866-1925"
+  },
+  {
+    "year": 1866,
+    "type": "birth",
     "text": "Ruth Woodhull Lawrence born",
     "slug": "lawrence-ruth-woodhull-1866-1956"
+  },
+  {
+    "year": 1866,
+    "type": "birth",
+    "text": "Schuyler Schieffelin born",
+    "slug": "schieffelin-schuyler-1866-1935"
+  },
+  {
+    "year": 1866,
+    "type": "birth",
+    "text": "William Jay Schieffelin born",
+    "slug": "schieffelin-william-jay-1866-1955"
   },
   {
     "year": 1866,
@@ -3248,6 +3620,12 @@
   {
     "year": 1869,
     "type": "birth",
+    "text": "Julia Florence Schieffelin born",
+    "slug": "schieffelin-julia-florence-1869-1963"
+  },
+  {
+    "year": 1869,
+    "type": "birth",
     "text": "Mary Trimble Lawrence born",
     "slug": "lawrence-mary-trimble-1869-1945"
   },
@@ -3274,6 +3652,12 @@
     "type": "event",
     "text": "The First transcontinental railroad is completed at Promontory Summit, Utah Territory.",
     "slug": null
+  },
+  {
+    "year": 1870,
+    "type": "birth",
+    "text": "George Arthur Saportas born",
+    "slug": "saportas-george-arthur-1870-1934"
   },
   {
     "year": 1870,
@@ -3316,6 +3700,12 @@
     "type": "birth",
     "text": "Townsend Bowne Lawrence born",
     "slug": "lawrence-townsend-bowne-1871-1951"
+  },
+  {
+    "year": 1871,
+    "type": "birth",
+    "text": "William Francis Saportas born",
+    "slug": "saportas-william-francis-1871-1941"
   },
   {
     "year": 1871,
@@ -3523,6 +3913,12 @@
   },
   {
     "year": 1877,
+    "type": "birth",
+    "text": "Gertrude Tredwell Townsend born",
+    "slug": "townsend-gertrude-tredwell-1877-1964"
+  },
+  {
+    "year": 1877,
     "type": "event",
     "text": "After only two days as president-elect and vice president-elect, Hayes becomes the 19th president and Wheeler becomes the 19th vice president",
     "slug": null
@@ -3698,8 +4094,20 @@
   {
     "year": 1882,
     "type": "birth",
+    "text": "Allene Pender Tupper born",
+    "slug": "tupper-allene-pender-1882-1958"
+  },
+  {
+    "year": 1882,
+    "type": "birth",
     "text": "Eloise Lawrence Breese born",
     "slug": "breese-eloise-lawrence-1882-1953"
+  },
+  {
+    "year": 1882,
+    "type": "birth",
+    "text": "Katherine Boyce Tupper born",
+    "slug": "tupper-katherine-boyce-1882-1978"
   },
   {
     "year": 1882,
@@ -3860,6 +4268,12 @@
   {
     "year": 1887,
     "type": "birth",
+    "text": "Frederic Schenck born",
+    "slug": "schenck-frederic-1887-1919"
+  },
+  {
+    "year": 1887,
+    "type": "birth",
     "text": "Robert Potter Breese born",
     "slug": "breese-robert-potter-1887-1958"
   },
@@ -3884,8 +4298,20 @@
   {
     "year": 1888,
     "type": "birth",
+    "text": "Baron Edouard de Wardener born",
+    "slug": "de-wardener-baron-edouard-1888-1952"
+  },
+  {
+    "year": 1888,
+    "type": "birth",
     "text": "Lawrence Effingham Dandridge born",
     "slug": "dandridge-lawrence-effingham-1888-1920"
+  },
+  {
+    "year": 1888,
+    "type": "birth",
+    "text": "Raymond Templeton Smith born",
+    "slug": "smith-raymond-templeton-1888-1967"
   },
   {
     "year": 1888,
@@ -3992,8 +4418,20 @@
   {
     "year": 1890,
     "type": "birth",
+    "text": "Leo Hewlett Th\u00e9baud born",
+    "slug": "th\u00e9baud-leo-hewlett-1890-1980"
+  },
+  {
+    "year": 1890,
+    "type": "birth",
     "text": "Leonie Alexandre born",
     "slug": "alexandre-leonie-1890-1992"
+  },
+  {
+    "year": 1890,
+    "type": "birth",
+    "text": "Paul Gibert Jr. Th\u00e9baud born",
+    "slug": "th\u00e9baud-paul-gibert-jr-1890-1983"
   },
   {
     "year": 1890,
@@ -4060,6 +4498,12 @@
     "type": "birth",
     "text": "Marie Civilise Alexandre born",
     "slug": "alexandre-marie-civilise-1891-1967"
+  },
+  {
+    "year": 1891,
+    "type": "birth",
+    "text": "William Jay II Schieffelin born",
+    "slug": "schieffelin-william-jay-ii-1891-1985"
   },
   {
     "year": 1891,
@@ -4142,6 +4586,12 @@
   {
     "year": 1894,
     "type": "birth",
+    "text": "Baron Maxwell Reud de Wardener born",
+    "slug": "de-wardener-baron-maxwell-reud-1894-1956"
+  },
+  {
+    "year": 1894,
+    "type": "birth",
     "text": "Edward Osgood Bogert born",
     "slug": "bogert-edward-osgood-1894-1956"
   },
@@ -4195,6 +4645,12 @@
   },
   {
     "year": 1895,
+    "type": "birth",
+    "text": "Reynal de St. Michel Th\u00e9baud born",
+    "slug": "th\u00e9baud-reynal-de-st-michel-1895-1977"
+  },
+  {
+    "year": 1895,
     "type": "event",
     "text": "Lee Shelton shoots Billy Lyons, spawning countless ballads.",
     "slug": null
@@ -4210,6 +4666,18 @@
     "type": "event",
     "text": "William Randolph Hearst purchases the New York Morning Journal",
     "slug": null
+  },
+  {
+    "year": 1896,
+    "type": "birth",
+    "text": "Martin Brown Saportas born",
+    "slug": "saportas-martin-brown-1896-1970"
+  },
+  {
+    "year": 1896,
+    "type": "birth",
+    "text": "Waldemar Conrad von Zedtwitz born",
+    "slug": "zedtwitz-waldemar-conrad-von-1896-1984"
   },
   {
     "year": 1896,
@@ -4255,6 +4723,12 @@
   },
   {
     "year": 1897,
+    "type": "birth",
+    "text": "John Jay Schieffelin born",
+    "slug": "schieffelin-john-jay-1897-1987"
+  },
+  {
+    "year": 1897,
     "type": "event",
     "text": "Boston subway completed",
     "slug": null
@@ -4276,6 +4750,18 @@
     "type": "birth",
     "text": "Marguerite \u201cMargery\u201d Josephine Caldwell born",
     "slug": "caldwell-marguerite-margery-josephine-1898-1959"
+  },
+  {
+    "year": 1898,
+    "type": "birth",
+    "text": "Mathilde Saportas born",
+    "slug": "saportas-mathilde-1898-1956"
+  },
+  {
+    "year": 1898,
+    "type": "birth",
+    "text": "Regina Mathilde \u201cBonnie\u201d Saportas born",
+    "slug": "saportas-regina-mathilde-bonnie-1898-1957"
   },
   {
     "year": 1898,
@@ -4429,6 +4915,18 @@
   },
   {
     "year": 1903,
+    "type": "birth",
+    "text": "Anne Elizabeth Tonetti born",
+    "slug": "tonetti-anne-elizabeth-1903-1990"
+  },
+  {
+    "year": 1903,
+    "type": "birth",
+    "text": "Bayard Hawes Schieffelin born",
+    "slug": "schieffelin-bayard-hawes-1903-1989"
+  },
+  {
+    "year": 1903,
     "type": "event",
     "text": "Big stick ideology",
     "slug": null
@@ -4489,6 +4987,18 @@
   },
   {
     "year": 1904,
+    "type": "birth",
+    "text": "George Arthur Jr. Saportas born",
+    "slug": "saportas-george-arthur-jr-1904-1956"
+  },
+  {
+    "year": 1904,
+    "type": "birth",
+    "text": "Lydia Lawrence Tonetti born",
+    "slug": "tonetti-lydia-lawrence-1904-1943"
+  },
+  {
+    "year": 1904,
     "type": "event",
     "text": "Louisiana Purchase Exposition, St. Louis",
     "slug": null
@@ -4516,6 +5026,18 @@
     "type": "birth",
     "text": "Elizabeth Lawrence Gilman born",
     "slug": "gilman-elizabeth-lawrence-1905-2006"
+  },
+  {
+    "year": 1905,
+    "type": "birth",
+    "text": "Elliott Shepard Schieffelin born",
+    "slug": "schieffelin-elliott-shepard-1905-1988"
+  },
+  {
+    "year": 1905,
+    "type": "birth",
+    "text": "Joseph Lawrence Tonetti born",
+    "slug": "tonetti-joseph-lawrence-1905-1963"
   },
   {
     "year": 1905,
@@ -4576,6 +5098,18 @@
     "type": "event",
     "text": "Theodore Roosevelt negotiates Treaty of Portsmouth, receives Nobel Peace Prize",
     "slug": null
+  },
+  {
+    "year": 1907,
+    "type": "birth",
+    "text": "James Julius Winn born",
+    "slug": "winn-james-julius-1907-1990"
+  },
+  {
+    "year": 1907,
+    "type": "birth",
+    "text": "Vivian Claire Speyer born",
+    "slug": "speyer-vivian-claire-1907-2001"
   },
   {
     "year": 1907,
@@ -4678,6 +5212,12 @@
     "type": "event",
     "text": "The U.S. penny is changed to the Abraham Lincoln design",
     "slug": null
+  },
+  {
+    "year": 1910,
+    "type": "birth",
+    "text": "Cooper Schuyler Schieffelin born",
+    "slug": "schieffelin-cooper-schuyler-1910-1974"
   },
   {
     "year": 1910,
@@ -4852,6 +5392,12 @@
     "type": "birth",
     "text": "Effingham Nicoll  Jr. Lawrence born",
     "slug": "lawrence-effingham-nicoll-jr-1915-1991"
+  },
+  {
+    "year": 1915,
+    "type": "birth",
+    "text": "Hugh Edward de Wardener born",
+    "slug": "de-wardener-hugh-edward-1915-2013"
   },
   {
     "year": 1915,
@@ -5041,6 +5587,30 @@
   },
   {
     "year": 1919,
+    "type": "birth",
+    "text": "Anna (Anne, \u201cNancy\u201d) Remsen Schenck born",
+    "slug": "schenck-anna-anne-nancy-remsen-1919-1993"
+  },
+  {
+    "year": 1919,
+    "type": "birth",
+    "text": "Michael Zara born",
+    "slug": "zara-michael-1919-2006"
+  },
+  {
+    "year": 1919,
+    "type": "birth",
+    "text": "Oscar Shefler born",
+    "slug": "shefler-oscar-1919-2004"
+  },
+  {
+    "year": 1919,
+    "type": "birth",
+    "text": "Raymond Templeton \u201cTemp\u201d Smith born",
+    "slug": "smith-raymond-templeton-temp-1919-2007"
+  },
+  {
+    "year": 1919,
     "type": "event",
     "text": "18th Amendment, establishing Prohibition",
     "slug": null
@@ -5080,6 +5650,12 @@
     "type": "event",
     "text": "United States Senate rejects Treaty of Versailles and League of Nations",
     "slug": null
+  },
+  {
+    "year": 1920,
+    "type": "birth",
+    "text": "Caroline Tarbell Tupper born",
+    "slug": "tupper-caroline-tarbell-1920"
   },
   {
     "year": 1920,
@@ -5192,8 +5768,20 @@
   {
     "year": 1922,
     "type": "birth",
+    "text": "Kennedy Smith born",
+    "slug": "smith-kennedy-1922-1996"
+  },
+  {
+    "year": 1922,
+    "type": "birth",
     "text": "Sydney Salisbury Jr. Breese born",
     "slug": "breese-sydney-salisbury-jr-1922-2006"
+  },
+  {
+    "year": 1922,
+    "type": "birth",
+    "text": "William Jay III Schieffelin born",
+    "slug": "schieffelin-william-jay-iii-1922-1989"
   },
   {
     "year": 1922,
@@ -5212,6 +5800,12 @@
     "type": "event",
     "text": "The Nine Power Treaty",
     "slug": null
+  },
+  {
+    "year": 1923,
+    "type": "birth",
+    "text": "Anne Marie Saportas born",
+    "slug": "saportas-anne-marie-1923-2016"
   },
   {
     "year": 1923,
@@ -5329,6 +5923,12 @@
   },
   {
     "year": 1926,
+    "type": "birth",
+    "text": "Tristram \u201cLee\u201d Jr. Tupper born",
+    "slug": "tupper-tristram-lee-jr-1926-1999"
+  },
+  {
+    "year": 1926,
     "type": "event",
     "text": "NBC founded as the U.S.'s first major broadcast network",
     "slug": null
@@ -5350,6 +5950,12 @@
     "type": "event",
     "text": "United States intervenes in Nicaragua",
     "slug": null
+  },
+  {
+    "year": 1927,
+    "type": "birth",
+    "text": "Joseph Beggs Schieffelin born",
+    "slug": "schieffelin-joseph-beggs-1927-2016"
   },
   {
     "year": 1927,
@@ -5581,6 +6187,18 @@
   },
   {
     "year": 1933,
+    "type": "birth",
+    "text": "Mary Lawrence Tonetti born",
+    "slug": "tonetti-mary-lawrence-1933"
+  },
+  {
+    "year": 1933,
+    "type": "birth",
+    "text": "Reynal de St. Michel (\u201cMike\u201d) Th\u00e9baud born",
+    "slug": "th\u00e9baud-reynal-de-st-michel-mike-1933-2012"
+  },
+  {
+    "year": 1933,
     "type": "event",
     "text": "20th Amendment, establishing the beginning and ending of the terms of the elected federal offices.",
     "slug": null
@@ -5797,6 +6415,12 @@
   },
   {
     "year": 1936,
+    "type": "birth",
+    "text": "Joseph Lawrence Jr. Tonetti born",
+    "slug": "tonetti-joseph-lawrence-jr-1936"
+  },
+  {
+    "year": 1936,
     "type": "event",
     "text": "1936 Tupelo\u2013Gainesville tornado outbreak",
     "slug": null
@@ -5851,6 +6475,12 @@
   },
   {
     "year": 1937,
+    "type": "birth",
+    "text": "Robert Hyde Tonetti born",
+    "slug": "tonetti-robert-hyde-1937-2023"
+  },
+  {
+    "year": 1937,
     "type": "event",
     "text": "Golden Gate Bridge completed in San Francisco",
     "slug": null
@@ -5884,6 +6514,12 @@
     "type": "event",
     "text": "President Roosevelt and Vice President Garner begin second terms.",
     "slug": null
+  },
+  {
+    "year": 1938,
+    "type": "birth",
+    "text": "Kenneth Murchison de Wardener born",
+    "slug": "de-wardener-kenneth-murchison-1938-2008"
   },
   {
     "year": 1938,
@@ -5996,6 +6632,12 @@
   {
     "year": 1941,
     "type": "birth",
+    "text": "James Julius Winn born",
+    "slug": "winn-james-julius-1941"
+  },
+  {
+    "year": 1941,
+    "type": "birth",
     "text": "Lawrence Breese Kilham born",
     "slug": "kilham-lawrence-breese-1941"
   },
@@ -6040,6 +6682,12 @@
     "type": "birth",
     "text": "James Henry IV Alexandre born",
     "slug": "alexandre-james-henry-iv-1942-1976"
+  },
+  {
+    "year": 1942,
+    "type": "birth",
+    "text": "Olivia Langdon Schieffelin born",
+    "slug": "schieffelin-olivia-langdon-1942-1996"
   },
   {
     "year": 1942,
@@ -6170,8 +6818,20 @@
   {
     "year": 1944,
     "type": "birth",
+    "text": "Anthony de Wardener born",
+    "slug": "wardener-anthony-de-1944-2008"
+  },
+  {
+    "year": 1944,
+    "type": "birth",
     "text": "Cynthia Lenox Banks Alexandre born",
     "slug": "alexandre-cynthia-lenox-banks-1944"
+  },
+  {
+    "year": 1944,
+    "type": "birth",
+    "text": "Katherine \u201cKitty\u201d Winn born",
+    "slug": "winn-katherine-kitty-1944"
   },
   {
     "year": 1944,
@@ -6458,6 +7118,12 @@
   {
     "year": 1948,
     "type": "birth",
+    "text": "Ellene Westmoreland Winn born",
+    "slug": "winn-ellene-westmoreland-1948"
+  },
+  {
+    "year": 1948,
+    "type": "birth",
     "text": "Joan Justice Bernard born",
     "slug": "bernard-joan-justice-1948"
   },
@@ -6508,6 +7174,12 @@
     "type": "birth",
     "text": "Dewitt Loomis II Alexandre born",
     "slug": "alexandre-dewitt-loomis-ii-1949"
+  },
+  {
+    "year": 1949,
+    "type": "birth",
+    "text": "George Alexandre Zara born",
+    "slug": "zara-george-alexandre-1949"
   },
   {
     "year": 1949,
@@ -6592,6 +7264,24 @@
     "type": "event",
     "text": "The comic strip Peanuts, by Charles M. Schulz, is first published",
     "slug": null
+  },
+  {
+    "year": 1951,
+    "type": "birth",
+    "text": "James Ross Schieffelin born",
+    "slug": "schieffelin-james-ross-1951-1975"
+  },
+  {
+    "year": 1951,
+    "type": "birth",
+    "text": "Peter Jay Schieffelin born",
+    "slug": "schieffelin-peter-jay-1951-1981"
+  },
+  {
+    "year": 1951,
+    "type": "birth",
+    "text": "Thomas Dewees Zara born",
+    "slug": "zara-thomas-dewees-1951"
   },
   {
     "year": 1951,
@@ -6682,6 +7372,12 @@
     "type": "birth",
     "text": "Gretchen Elizabeth Breese born",
     "slug": "breese-gretchen-elizabeth-1954-2016"
+  },
+  {
+    "year": 1954,
+    "type": "birth",
+    "text": "Timothy Proctor Schieffelin born",
+    "slug": "schieffelin-timothy-proctor-1954"
   },
   {
     "year": 1954,
@@ -6832,6 +7528,12 @@
     "type": "event",
     "text": "Warsaw Pact, which establishes a mutual defense treaty subscribed to by eight communist states in Eastern Europe (including the USSR)",
     "slug": null
+  },
+  {
+    "year": 1956,
+    "type": "birth",
+    "text": "Andrew Lawrence Schieffelin born",
+    "slug": "schieffelin-andrew-lawrence-1956"
   },
   {
     "year": 1956,
@@ -7159,6 +7861,12 @@
   },
   {
     "year": 1963,
+    "type": "birth",
+    "text": "Cynthia McCulley Th\u00e9baud born",
+    "slug": "th\u00e9baud-cynthia-mcculley-1963"
+  },
+  {
+    "year": 1963,
     "type": "event",
     "text": "Atomic Test Ban Treaty",
     "slug": null
@@ -7210,6 +7918,12 @@
     "type": "event",
     "text": "The man accused of assassinating President Kennedy, Lee Harvey Oswald, is shot and killed by Dallas nightclub owner Jack Ruby. The assassination marks the first 24-hour coverage of a major news event by the major networks.",
     "slug": null
+  },
+  {
+    "year": 1964,
+    "type": "birth",
+    "text": "Susan Dillon Tonetti born",
+    "slug": "tonetti-susan-dillon-1964"
   },
   {
     "year": 1964,
@@ -7669,6 +8383,12 @@
   },
   {
     "year": 1972,
+    "type": "birth",
+    "text": "Max de Wardener born",
+    "slug": "de-wardener-max-1972"
+  },
+  {
+    "year": 1972,
     "type": "event",
     "text": "Apollo 17 flies and lands to the Moon, and becomes the last crewed mission there (as of May 2025)(Artemis III will launch in mid-2027 with the next crewed landing on the Moon).",
     "slug": null
@@ -7879,6 +8599,12 @@
   },
   {
     "year": 1976,
+    "type": "birth",
+    "text": "Katherine Cameron Zara born",
+    "slug": "zara-katherine-cameron-1976-1995"
+  },
+  {
+    "year": 1976,
     "type": "event",
     "text": "Americans celebrate the Bicentennial of the United States.",
     "slug": null
@@ -8002,6 +8728,12 @@
     "type": "event",
     "text": "The Three Mile Island nuclear accident occurs, America's most catastrophic nuclear power plant accident in its history.",
     "slug": null
+  },
+  {
+    "year": 1980,
+    "type": "birth",
+    "text": "Michael Taylor Zara born",
+    "slug": "zara-michael-taylor-1980"
   },
   {
     "year": 1980,
@@ -8194,6 +8926,12 @@
     "type": "birth",
     "text": "James Andrew Alexandre born",
     "slug": "alexandre-james-andrew-1986"
+  },
+  {
+    "year": 1986,
+    "type": "birth",
+    "text": "James Julius Winn born",
+    "slug": "winn-james-julius-1986"
   },
   {
     "year": 1986,

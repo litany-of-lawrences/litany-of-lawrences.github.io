@@ -1,6 +1,8 @@
 # Alexandre, Anthony “Tony” Joseph (1926–2021)
 
-![alexandre-anthony-tony-joseph-1926-2021](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Falexandre-anthony-tony-joseph-1926-2021-1.png)**Parents:** [Frederick Francis Alexandre (1894–1968)](/alexandre-frederick-francis-1894-1968/) and Regina Mathilde Saportas (1898–1957).
+![alexandre-anthony-tony-joseph-1926-2021](/images/alexandre-anthony-tony-joseph-1926-2021-1.png)
+
+**Parents:** [Frederick Francis Alexandre (1894–1968)](/alexandre-frederick-francis-1894-1968/) and Regina Mathilde Saportas (1898–1957).
 
 **Spouse:** Louisa Gilbert (1937–2019.
 
@@ -10,7 +12,7 @@ Kinship: First cousin once removed of the post–World War II Smith generation.
 
 **Early Life and Education**
 
-Anthony “Tony” Joseph Alexandre was born in 1926, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1809-1889/) and Regina Mathilde Saportas. He grew up on Long Island, where he formed friendships that lasted throughout his life. He attended the Canterbury School in Connecticut before enrolling at Princeton University, where he earned his degree.
+Anthony “Tony” Joseph Alexandre was born in 1926, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1894-1968/) and Regina [Mathilde Saportas](/saportas-mathilde-1898-1956/). He grew up on Long Island, where he formed friendships that lasted throughout his life. He attended the Canterbury School in Connecticut before enrolling at Princeton University, where he earned his degree.
 
 **Military Service**
 

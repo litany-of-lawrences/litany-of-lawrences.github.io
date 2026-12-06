@@ -10,7 +10,7 @@
 
 **Early Life**
 
-Edward Shields Caldwell was born in 1867, the son of Edward Holland Caldwell and Caroline Amelia Shields of Mobile, Alabama.
+Edward Shields Caldwell was born in 1867, the son of Edward Holland Caldwell and [Caroline Amelia Shields](/shields-caroline-amelia-1846-1934/) of Mobile, Alabama.
 
 **Career and Residences**
 

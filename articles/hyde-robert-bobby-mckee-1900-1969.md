@@ -4,11 +4,11 @@
 
 **Parents:** Robert Wilson Hyde (1875–1951), and Susan Lydia McKee (1873–1956).
 
-**Spouses:** **(**1) Dorothy Borden Hamilton (1902–1924) (2) Lydia Lawrence Tonetti (1904–1943) (3) Florence “Floppy” Tuckerman (1904–1980) .
+**Spouses:** **(**1) Dorothy Borden Hamilton (1902–1924) (2) [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/) (3) Florence “Floppy” Tuckerman (1904–1980) .
 
 **Children:** With Dorothy Hamilton: [Susan “Susy” Borden Hyde (1924–2016)](/hyde-susan-susy-borden-1924-2016/); with Lydia Tonetti: [Anne Gale “Angy” Hyde (1926–2015)](/hyde-anne-gale-angy-1926-2015/), [Joseph Lawrence Hyde (1927–2007)](/hyde-joseph-lawrence-1927-2007/), [François Tonetti Hyde (1932–2012)](/hyde-françois-tonetti-1932-2012/); with Florence “Floppy” Tuckerman (1904–1980): Gavin Hyde (1930–2019).
 
-**Kinship:** Husband of Lydia Lawrence Tonetti, the fourth cousin twice removed of the post–WWII Smith generation.
+**Kinship:** Husband of [Lydia Lawrence Tonetti](/tonetti-lydia-lawrence-1904-1943/), the fourth cousin twice removed of the post–WWII Smith generation.
 
 **Early Life**
 
@@ -16,7 +16,7 @@ Robert “Bobby” Hyde was born in Chicago in 1900. His father, Robert Wilson H
 
 **Family and Domestic Life**
 
-Bobby’s first marriage to Dorothy Borden Hamilton ended tragically when she died soon after the birth of their daughter, Susy. His second marriage, to Lydia Lawrence Tonetti, tied the Hydes into the Lawrence and Tonetti families of Snedens Landing, where the couple lived and raised their three children, Angy, Joe, and Francy. Summers were often spent on Martha’s Vineyard, where Bobby built a family camp on Lake Tashmoo in 1931.
+Bobby’s first marriage to Dorothy Borden Hamilton ended tragically when she died soon after the birth of their daughter, Susy. His second marriage, to [Lydia Lawrence Tonetti](/tonetti-lydia-lawrence-1904-1943/), tied the Hydes into the Lawrence and Tonetti families of Snedens Landing, where the couple lived and raised their three children, Angy, Joe, and Francy. Summers were often spent on Martha’s Vineyard, where Bobby built a family camp on Lake Tashmoo in 1931.
 
 In 1932, after Lydia’s untimely death, Bobby reunited with his youthful love, Florence “Floppy” Tuckerman, whom he had first known in Santa Barbara, and returned to California with her. They married and later had a son, Gavin Hyde (1930-2019).
 
