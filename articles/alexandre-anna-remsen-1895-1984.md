@@ -22,7 +22,7 @@ On January 20, 1920, Anna took part in a fashion show in Manhattan to benefit th
 
 **Interests and Family Life**
 
-Anna inherited approximately $600,000 (about $11 million in 2025 dollars) from her mother in 1930. In [Lenox](/lenox/), she lived at Spring Lawn when she was young, and later at The Gables (Gusty Gabled) and the Strawberry House (9 her hobbies included painting, flower arranging, golf, and bookbinding. During World War II, she headed the British War Relief effort in [Lenox](/lenox/).
+Anna inherited approximately $600,000 (about $11 million in 2025 dollars) from her mother in 1930. In [Lenox](/lenox/), she lived at Spring Lawn when she was young, and later at The Gables (Gusty Gables) and the Strawberry House (9 Cliffwood St.). Her hobbies included painting, flower arranging, golf, and bookbinding. During World War II, she headed the British War Relief effort in [Lenox](/lenox/).
 
 In the 1920s, Anna lived a a duplex apartment-penthouse at Fifth Avenue and 96th St. Anna had a long-time companion, Elsie G. Wulff (1893–1983), who was more like a protective sister that a servant and was known, like many servants, to be somewhat domineering. She would instruct her employer not to go out to Mass because it was too icy. Anna was generous to her extended family and often invited younger relatives to luncheons at her East 72nd Street apartment. When her cousin, Mary Elisabeth Alexandre Smith (1951–), was a graduate student at Columbia University, Anna regularly hosted her and her Huxley cousins, providing meals to what she affectionately viewed as “starving graduate students.” Anna's niece, Anna Remsen Schenck (1919–1993), was named after her aunt, whom she called Tatiana.
 
