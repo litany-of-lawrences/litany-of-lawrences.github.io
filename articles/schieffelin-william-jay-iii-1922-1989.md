@@ -1,10 +1,12 @@
 # Schieffelin, William Jay III (1922–1989)
 
-**Parents:** [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) II (1891–1985) and Annette Markoe (1897–1987). 
+**Parents:** [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) II (1891–1985) and Annette Markoe (1897–1987).
 
-**Married:** Joy Williams Proctor (1923–2001). 
+**Married:** Joy Williams Proctor (1923–2001).
 
-**Children:** Hope Williams Schieffelin (1951– ); James Rose Schieffelin (1951–1975); [Timothy Proctor Schieffelin (1954– )](/schieffelin-timothy-proctor-1954/); [Andrew Lawrence Schieffelin (1956– )](/schieffelin-andrew-lawrence-1956/); Peter Jay Schieffelin (1961–1981); Michael Markoe Schieffelin (1963– ). **Kinship:** Sixth cousin of the post–World War II Smith generation.
+**Children:** Hope Williams Schieffelin (1951– ); James Rose Schieffelin (1951–1975); [Timothy Proctor Schieffelin (1954– )](/schieffelin-timothy-proctor-1954/); [Andrew Lawrence Schieffelin (1956– )](/schieffelin-andrew-lawrence-1956/); Peter Jay Schieffelin (1961–1981); Michael Markoe Schieffelin (1963– ). 
+
+**Kinship:** Sixth cousin of the post–World War II Smith generation.
 
 **Early Life and Education**
 
