@@ -2,7 +2,9 @@
 
 **Parents:** [William Jay Schieffelin (1866–1955)](/schieffelin-william-jay-1866-1955/) and Maria Louisa Shepard (1870–1948). 
 
-**Married:** Annette Markoe (1897–1987). **Children:** Ann Louise Schieffelin (1919–1983); [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) III (1922–1989). 
+**Married:** Annette Markoe (1897–1987). 
+
+**Children:** Ann Louise Schieffelin (1919–1983); [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) III (1922–1989). 
 
 **Kinship:** Fifth cousin once removed of the post–World War II Smith generation.
 
