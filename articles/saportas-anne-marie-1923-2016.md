@@ -4,29 +4,23 @@
 
 **Married:** Extremely complicated, see below.
 
-**Children:** With undisclosed father, Thomas Saportas (Leahy).
-**Kinship:** Niece of  Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post-World War II Smith generation.
+**Children:** With undisclosed father, Thomas Saportas (Leahy). 
+
+**Kinship:** Niece of Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post-World War II Smith generation.
 
 **A Mess of Marriages**
 
-Anne Marie’s life unfolded like a novel—part An American Tragedy, part Hollywood Babylon.
-At fifteen she eloped with a janitor’s son, Gordon Watson Gillam, to Elkton, Maryland; her furious mother forced an annulment. Later came a string of dramatic marriages and scandals: a Marine flyer, a sergeant, a society playboy, and finally Joseph Chamberlain, her last husband in Nevada.
+Anne Marie’s life unfolded like a novel—part An American Tragedy, part Hollywood Babylon. At fifteen she eloped with a janitor’s son, Gordon Watson Gillam, to Elkton, Maryland; her furious mother forced an annulment. Later came a string of dramatic marriages and scandals: a Marine flyer, a sergeant, a society playboy, and finally Joseph Chamberlain, her last husband in Nevada.
 
 Her wartime marriage to Lt. Allen Thomas Sturges entangled her in a double-bigamy scandal that filled newspaper pages. After years of turmoil, she settled in California and Nevada. One son, Thomas Saportas (later Leahy), sought her out late in life. She died in 2016 in Pahrump, Nevada—still a figure of fascination in family legend.
 
 Whenever a newspaper gives a full page to one’s marital affairs, it is a bad sign. Ann Marie managed to get two full-page stories and mentioned in a tragic story. The newspapers were always interested in the American version of morganatic marriages, the unions of Society women and working-class men
 
-![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-1.png)
-
-Anne Marie In Bermuda
+![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-1.png)Anne Marie In Bermuda
 
 **The Course of True Love**
 
-![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-2.png)
-
-![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-3.png)
-
-**Early Life and Education**
+![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-2.png)![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-3.png)**Early Life and Education**
 
 Anne Marie was the daughter of stockbroker [Martin Brown Saportas](/saportas-martin-brown-1896-1970/) and Marion Tiffany. After her divorce from Martin, Marion set up housekeeping for herself and put Anne Marie, fifteen years old, in her own hotel apartment, and enrolled her in a business school to learn typing (perhaps the alimony was not all Marion had hoped for). This was a mistake. There Ann Marie fell for the twenty-year-old Gordon Watson Gillam (1917-1946), the son of a Scottish stationary engineer (i. e., janitor).
 
@@ -50,13 +44,13 @@ But Marion came across one of Anne Marie’s letters to her new husband and was 
 
 “It won’t be very pleasant for you if I have to go to law about it, which I shall do if you don’t do what I demand. You know you have broken the Mann Act, as any lawyer will tell you.
 
-Marion rusticated Anne Marie to her aunt’s in Lawrenceville, Long Island. There Anne Marie wrote to Gordon: “Now, we have to sometime so why not now discussing the practicle [sic] side of things. We have to live someplace, don’t forget.
+Marion rusticated Anne Marie to her aunt’s in Lawrenceville, Long Island. There Anne Marie wrote to Gordon: “Now, we have to sometime so why not now discussing the practicle \[sic\] side of things. We have to live someplace, don’t forget.
 
 Ann Marie continued to be inconsolable. In January 1940 she wrote:
 
 “I love you so, Gordon, more than anything else in the world. You should be mine, all mine, and I should be yours. If you asked me to run away again, I’d do it. The other night, I wanted you so badly, I wanted to die.
 
-“I sit by the bed with a razor blade in my hand, waiting to slash my wrists,  yet not finding the courage to do so. I always keep your picture by my bed and take it out of the frame and read what’s on the back –‘To my darling wife, from a devoted husband.’ I wash we could always be that to each other.
+“I sit by the bed with a razor blade in my hand, waiting to slash my wrists, yet not finding the courage to do so. I always keep your picture by my bed and take it out of the frame and read what’s on the back –‘To my darling wife, from a devoted husband.’ I wash we could always be that to each other.
 
 “Oh Gordon, I don’t care anything about pride, about anything but you. Please take me back.”
 
@@ -72,9 +66,7 @@ However, Gordon changed his mind and tried to contest the annulment, describing 
 
 **The War Hero**
 
-![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-4.png)
-
-2nd Lt. Gordon Gillam
+![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-4.png)2nd Lt. Gordon Gillam
 
 “Luck smiled on Second Lieutenant Gordon W. Gillam of Astoria when the Joseph Hewes went down off North Africa and he smiled right back, Gillam made shore safely, stopped at a bar In Casa Blanca for a drink and met a shipmate who carried word home to the army officer’s parents, Mr. and Mrs. Alexander Gillam of 27-72 12th street, that their son was safe.”
 
@@ -82,11 +74,7 @@ Gordon was promoted to Captain and received the Bronze Star and the Italian Orde
 
 **Double Trouble**
 
-![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-5.png)
-
-![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-6.png)
-
-Wartime often produces matrimonial muddles (as was shown in the very touching movie The Miracle at Morgan’s Creek). Anne Marie got involved in an interesting one.
+![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-5.png)![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-6.png)Wartime often produces matrimonial muddles (as was shown in the very touching movie The Miracle at Morgan’s Creek). Anne Marie got involved in an interesting one.
 
 Ann Marie secretly married Marine Corps flying officer Lieutenant Allen Thomas Sturges (1923-2002) in Vermont in July 1941. Sturges was a “playboy, ” a “socialite,” a member of what my late mother-in-law called Café Society; they were not respectable.
 
@@ -110,9 +98,7 @@ He survived, but the bullet lodged in his brain. To his surgeon’s astonishment
 
 He had left three suicide notes in his pocket, one with identifying information, one to Miss Yturria: “I want to thank you for your help. You are the best friend a man could want – if I had known you longer I would have loved you – But, you are too good a woman for a person like me – Just say a prayer for me once in a while.”
 
-![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-7.png)
-
-And one to his mother: “My last will and testament: To my mother I will everything, insurance, etc. My body must be cremated. Mother, I love you.”
+![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-7.png)And one to his mother: “My last will and testament: To my mother I will everything, insurance, etc. My body must be cremated. Mother, I love you.”
 
 His mother expressed doubts that Allen had shot himself, despite the three suicide notes, and she admitted that he was suffering from a “war neurosis.” Four hours before the shooting, a New York paper had received an anonymous tip that Sturges had killed himself, but there were no long distance calls from Houston to that newspaper. Mrs. Taveniere said she had gotten a telephone call that gamblers had pursued her son to Houston and shot him. But the allegations were never resolved.
 
@@ -122,6 +108,6 @@ Sturges, “unemployed mechanical engineer” in 1955 was sent to Bellevue for o
 
 **More Marriages**
 
-In 1948 Anne Marie married (?) William S. Vanbuskirk in Nevada. She married Wayne W. Dickinson in October 1959 in California. She married Paul R. White (?-?) in 1963 in California. She then married  Joseph Chamberlain who was Ann Marie’s (third? fourth? fifth?), in any case, last husband. They got hitched in Nevada in 1970.
+In 1948 Anne Marie married (?) William S. Vanbuskirk in Nevada. She married Wayne W. Dickinson in October 1959 in California. She married Paul R. White (?-?) in 1963 in California. She then married Joseph Chamberlain who was Ann Marie’s (third? fourth? fifth?), in any case, last husband. They got hitched in Nevada in 1970.
 
 One of these unions produced a son, Thomas Saportas (father’s name not listed on birth certificate), who was adopted as Thomas Michael Leahy. He contacted his birth mother in 1984 when she was living in Sherman Oaks, California. He also visited her in Pahrump, Nevada in 2014, and believes she died in 2016.
