@@ -4,11 +4,13 @@
 
 **Spouse**: None recorded.
 
-**Children:** None recorded.
+**Children:** None recorded. 
+
 **Kinship:** Third cousin three times removed of the post–World War II Smith generation.
 
-**Biography:**
-[John Watson Lawrence](/lawrence-john-watson-1800-1888/) was born in 1868. He graduated from Harvard College in 1891, and afterward worked in the family firm of W. B. Lawrence & Co. In the winter of 1893–1894 he suffered a severe attack of influenza (“the grippe”), from which he never fully recovered. His physician recommended a warmer climate, and it was decided that a period abroad might restore his health. His younger brother, Townsend Bowne Lawrence (1871–1951), was sent with him as companion and caretaker.
+**Biography**
+
+John Watson Lawrence was born in 1868. He graduated from Harvard College in 1891, and afterward worked in the family firm of W. B. Lawrence & Co. In the winter of 1893–1894 he suffered a severe attack of influenza (“the grippe”), from which he never fully recovered. His physician recommended a warmer climate, and it was decided that a period abroad might restore his health. His younger brother, Townsend Bowne Lawrence (1871–1951), was sent with him as companion and caretaker.
 
 In April 1895 the two brothers sailed for Europe on the Berlin and landed at Southampton. They began a bicycle tour through the southern English counties, but John Watson, still weakened, suffered a serious sunstroke and fell unconscious from his bicycle. Although he revived, he remained unwell, dazed, and complained of severe headaches. A Paris physician advised complete rest. Townsend decided to abandon the tour and bring his brother home at once. They reached Le Havre only minutes before the departure of the steamship La Bourgogne and boarded so hastily that their names were not recorded on the passenger list.
 
@@ -19,4 +21,5 @@ The circumstances of his fall led to speculation. His father rejected any sugges
 [John Watson Lawrence](/lawrence-john-watson-1800-1888/) was 27.
 
 **Editorial Note**
-The death of [John Watson Lawrence](/lawrence-john-watson-1800-1888/) was widely reported in American and European newspapers, and a brief inquiry was held by the steamship line. The testimony of the two steerage passengers was accepted, and the incident was formally ruled an accident. Some press accounts speculated on suicide due to his prolonged illness, but the family firmly rejected this interpretation and contemporary reports emphasized his impaired health and state of exhaustion rather than intent.
+
+The death of John Watson Lawrence was widely reported in American and European newspapers, and a brief inquiry was held by the steamship line. The testimony of the two steerage passengers was accepted, and the incident was formally ruled an accident. Some press accounts speculated on suicide due to his prolonged illness, but the family firmly rejected this interpretation and contemporary reports emphasized his impaired health and state of exhaustion rather than intent.
