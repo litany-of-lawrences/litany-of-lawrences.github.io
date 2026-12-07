@@ -2,8 +2,9 @@
 
 **Parents:** Jacob Schieffelin (1732–1810) and Regina Margaretha Ritschauer (1731–1816).
 
-**Spouse:** [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/).
-**Children:** Edward Lawrence Schieffelin (1781–1850), [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/), Effingham Schieffelin (1785), Anna Maria (or Anna Marie) Schieffelin (1788–1843),  Effingham Lawrence Schieffelin (1791–1868), Jacob Schieffelin (1793–1880), John Lawrence Schieffelin (1796–1856), Cornelia Schieffelin  (1798–1800), and [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1889).
+**Spouse:** [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/). 
+
+**Children:** Edward Lawrence Schieffelin (1781–1850), [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/), Effingham Schieffelin (1785), Anna Maria (or Anna Marie) Schieffelin (1788–1843), Effingham Lawrence Schieffelin (1791–1868), Jacob Schieffelin (1793–1880), John Lawrence Schieffelin (1796–1856), Cornelia Schieffelin (1798–1800), and [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1889).
 
 **Kinship:** The husband of [Hannah Lawrence](/lawrence-hannah-1758-1838/), the fourth great-grandaunt of the post- World War II Smith generation.
 
