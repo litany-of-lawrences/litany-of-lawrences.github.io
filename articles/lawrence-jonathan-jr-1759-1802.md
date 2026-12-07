@@ -1,18 +1,18 @@
 # Lawrence, Jonathan Jr. (1759–1802)
 
-**Captain**
+*Captain*
 
-**Parents:** **Jonathan Lawrence (1695–1775) and Elisabet Van Klocek (1729**–**1816).**
+**Parents:** Jonathan Lawrence (1695–1775) and Elisabet Van Klocek (1729–1816).
 
 **Spouse:** (1) Jeanette Neale (1767–1790);(2) Mary Mann (1763–1835)
 
-**Children:** With Jeanette Neale: Charles Lawrence (1786\*\*–1854), Herbert Lawrence (1788–1882), Eleanor N. Lawrence);\*\* **with Mary Mann\*\***: [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) III (1795–1883), Jennet Lawrence (1797–1870), George M. Lawrence (1799–1872).\*\*
+**Children:** With Jeanette Neale: Charles Lawrence (1786\*\*–1854), Herbert Lawrence (1788–1882), Eleanor N. Lawrence); **with Mary Mann**: [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) III (1795–1883), Jennet Lawrence (1797–1870), George M. Lawrence (1799–1872).\*\*
 
 **Kinship**: Third cousin seven times removed of post-World War II Smith generation.
 
-There were numerous men named [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/), all related, many of them contemporaries, and several of whom served in Revolutionary forces. The following account concerns [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) Jr. (1759–1802) and appears to be the most reliable reconstruction of his life and service.
+There were numerous men named Jonathan Lawrence, all related, many of them contemporaries, and several of whom served in Revolutionary forces. The following account concerns Jonathan Lawrence  Jr. (1759–1802) and appears to be the most reliable reconstruction of his life and service.
 
-[Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) Jr. was born in 1759, the son of [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) Sr., a New York City businessman. His grandfather, [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) the Elder Senior, had purchased the house later known as the Big House on what is now Route 9W in 1747 from Henry Ludlow, who had constructed it circa 1736.
+Jonathan Lawrencem, Jr. was born in 1759, the son of [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) Sr., a New York City businessman. His grandfather, [Jonathan Lawrence](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) the Elder Senior, had purchased the house later known as the Big House on what is now Route 9W in 1747 from Henry Ludlow, who had constructed it circa 1736.
 
 In 1775, Jonathan’s father was appointed one of three commissioners charged with overseeing construction of a new Hudson River fortification, Fort Constitution (later West Point). Jonathan Jr. and his parents were present there in May 1776, when his mother was accused of selling tea at an illegal price. Later that year, Jonathan Jr. was living at the Big House with his grandfather and helping to guard the Hudson River, which was threatened by British warships advancing north from New York City. By December 1776, although only seventeen years old, he was serving at Fort Constitution as a “clerk of the cheque.”
 
