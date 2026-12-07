@@ -30,7 +30,7 @@ His status at court alternated between privilege and captivity. On inspection to
 
 **Later Career and Writings**
 
-After returning from China, Kennedy resumed his work as a consulting engineer for steel firms in the United States and Canada. He explored the feasibility of establishing steel mills in San Diego and Utah and authored “A Century of Blast Furnace Practice” for The Industrial World (1901). His experience in China led him, in 1912, to warn American manufacturers of the potential rise of Chinese industrial capacity. Citing the country’s immense resources and extremely low labor costs, he predicted that China would eventually become a formidable competitor and argued that high tariffs were the only protection for American industry.
+After returning from China, Kennedy resumed his work as a consulting engineer for steel firms in the United States and Canada. He explored the feasibility of establishing steel mills in San Diego and Utah and authored “A Century of Blast Furnace Practice” for *The Industrial World* (1901). His experience in China led him, in 1912, to warn American manufacturers of the potential rise of Chinese industrial capacity. Citing the country’s immense resources and extremely low labor costs, he predicted that China would eventually become a formidable competitor and argued that high tariffs were the only protection for American industry.
 
 **Personal Life**
 
