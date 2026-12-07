@@ -1,12 +1,12 @@
 # Kennedy, Joseph Walker (1884–1950)
 
-**Consulting Engineer**
+*Consulting Engineer*
 
-**Parents:** Julian Kennedy (1852–1932) and Jane Eliza Brenneman (1852–1930). 
+**Parents:** Julian Kennedy (1852–1932) and Jane Eliza Brenneman (1852–1930).
 
-**Married:** Katherine Browne Worcester (1885–1972). 
+**Married:** Katherine Browne Worcester (1885–1972).
 
-**Children:** Joseph Walker Kennedy Jr. (1912–1993); Jane Kennedy (1914–2003); Worcester Kennedy (1915–1916); Winthrop Sargeant Kennedy (1918–1998); Katherine Worcester Kennedy (1921–1988); Abigail Kennedy (b. 1923). 
+**Children:** Joseph Walker Kennedy Jr. (1912–1993); Jane Kennedy (1914–2003); Worcester Kennedy (1915–1916); Winthrop Sargeant Kennedy (1918–1998); Katherine Worcester Kennedy (1921–1988); Abigail Kennedy (b. 1923).
 
 **Kinship:** Granduncle of the post–World War II Smith generation.
 
@@ -22,7 +22,7 @@ Following [Julian Kennedy](/kennedy-julian-1852-1932/)’s death in 1932, disagr
 
 **Religious and Civic Life**
 
-oseph Kennedy was an active member of the First United Presbyterian Church of Oakland and a long-standing member of the Duquesne Club of Pittsburgh, reflecting his family’s social and professional prominence in early twentieth-century Pennsylvania.
+Joseph Kennedy was an active member of the First United Presbyterian Church of Oakland and a long-standing member of the Duquesne Club of Pittsburgh, reflecting his family’s social and professional prominence in early twentieth-century Pennsylvania.
 
 **Death**
 
