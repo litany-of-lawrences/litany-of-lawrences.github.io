@@ -1,8 +1,11 @@
 # Zedtwitz, Moritz Kurt von (1852–1896)
 
-**Parents:** Ernst Theodor Freiherr von Zedtwitz and Charlotte Wilhelmine Sturm (1810–1893).
-**Spouse:** Maria Eliza Breckenridge Caldwell (1865–1910).
-**Child:** [Waldemar Conrad von Zedtwitz (1896–1984)](/zedtwitz-waldemar-conrad-von-1896-1984/).
+**Parents:** Ernst Theodor Freiherr von Zedtwitz and Charlotte Wilhelmine Sturm (1810–1893). 
+
+**Spouse:** Maria Eliza Breckenridge Caldwell (1865–1910). 
+
+**Child:** [Waldemar Conrad von Zedtwitz (1896–1984)](/zedtwitz-waldemar-conrad-von-1896-1984/). 
+
 **Kinship:** Husband of Maria Eliza Breckenridge Caldwell, the first cousin three times removed of the post–World War II Smith generation.
 
 Baron Moritz Kurt von Zedtwitz, a diplomat and yachtsman of the Saxon nobility, represented the cosmopolitan blend of European aristocracy and Anglo-American society characteristic of the late nineteenth century. His marriage to Maria Caldwell—an American heiress of distinguished Kentucky lineage—cemented the connection between the von Zedtwitz and Lawrence–Caldwell families.

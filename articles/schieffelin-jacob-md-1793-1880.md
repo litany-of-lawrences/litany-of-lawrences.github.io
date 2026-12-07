@@ -1,8 +1,11 @@
 # Schieffelin, Jacob M.D. (1793–1880)
 
-**Parents:** [Jacob Schieffelin (1757–1835)](/schieffelin-jacob-1757-1835/) and [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/).
-**Spouse:** Elizabeth Black Board (1797–1881).
-**Children:** [Clinton Emanuel Del Pela Schieffelin (1823–1884)](/schieffelin-clinton-emanuel-del-pela-1823-1884/), Alfred Schieffelin (1827–1913), Elizabeth Schieffelin (1829–1901), Laura Schieffelin (1831–1866), Cornelia M. Schieffelin (1834–1910), [Edward Girard Schieffelin (1836–1922)](/schieffelin-edward-girard-1836-1922/), [Hannah Lawrence](/lawrence-hannah-1758-1838/) Schieffelin (1840–1935), and Jacob B. Schieffelin IV (dates unknown).
+**Parents:** [Jacob Schieffelin (1757–1835)](/schieffelin-jacob-1757-1835/) and [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/). 
+
+**Spouse:** Elizabeth Black Board (1797–1881). 
+
+**Children:** [Clinton Emanuel Del Pela Schieffelin (1823–1884)](/schieffelin-clinton-emanuel-del-pela-1823-1884/), Alfred Schieffelin (1827–1913), Elizabeth Schieffelin (1829–1901), Laura Schieffelin (1831–1866), Cornelia M. Schieffelin (1834–1910), [Edward Girard Schieffelin (1836–1922)](/schieffelin-edward-girard-1836-1922/), [Hannah Lawrence](/lawrence-hannah-1758-1838/) Schieffelin (1840–1935), and Jacob B. Schieffelin IV (dates unknown). 
+
 **Kinship:** First cousin five times removed of the post–World War II Smith generation.
 
 **Early Life**

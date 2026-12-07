@@ -4,7 +4,8 @@
 
 **Marriage:** None recorded.
 
-**Children:** None recorded.
+**Children:** None recorded. 
+
 **Kinship:** Second cousin twice removed of the post–World War II Smith generation.
 
 Waldemar von Zedtwitz was born in Berlin only months before his father’s fatal accident. Educated in Berlin and Bern, he served briefly in the German cavalry during the First World War before emigrating to the United States, where he became a naturalized citizen and made his mark as a linguist, lexicographer, and internationally renowned contract bridge player.
