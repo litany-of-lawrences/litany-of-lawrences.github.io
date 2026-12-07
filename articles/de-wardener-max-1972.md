@@ -1,8 +1,7 @@
 # de Wardener, Max (1972– )
 
-![de-wardener-max-1972](/images/de-wardener-max-1972-1.jpeg)
+![de-wardener-max-1972](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fde-wardener-max-1972-1.jpeg)**Parents:** Sir [Hugh Edward de Wardener (1915–2013)](/de-wardener-hugh-edward-1915-2013/) and Josephine Margaret Storey (1935–). 
 
-**Parents:** Sir [Hugh Edward de Wardener (1915–2013)](/de-wardener-hugh-edward-1915-2013/) and Josephine Margaret Storey (1935–).
 **Kinship:** First cousin twice removed [Gabrielle Saportas](/saportas-gabrielle-1858-1921/), the aunt of Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post–WW II Smith generation.
 
 **Early Life and Education**
