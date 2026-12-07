@@ -2,12 +2,12 @@
 
 **World’s Foremost Metallurgical Engineer**
 
-![kennedy-julian-1852-1932](/images/kennedy-julian-1852-1932-1.jpeg)
+![kennedy-julian-1852-1932](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-julian-1852-1932-1.jpeg)**Parents:** [Thomas Walker Kennedy](/kennedy-thomas-walker-1824-1906/) (1824-1896) and Margaret Truesdale (1824-1907).
 
-**Parents:** **[Thomas Walker Kennedy](/kennedy-thomas-walker-1824-1906/)** **(1824-1896) and Margaret Truesdale (1824-1907).**
+**Married:** Jane Eliza Brenneman (1852-1930)
 
-**Married:** **Jane Eliza Brenneman (1852-1930)**
-**Children:** Lucy Belle Kennedy (1880-1962); Joseph Walker Kenendy (1884-1950); Julian Kennedy (1886-1955); Hugh Truesdale Kennedy (1888-1889); Eliza Jane Kennedy (1889-1964); Thomas Walker Kennedy (1894-1922).
+**Children:** Lucy Belle Kennedy (1880-1962); Joseph Walker Kenendy (1884-1950); Julian Kennedy (1886-1955); Hugh Truesdale Kennedy (1888-1889); Eliza Jane Kennedy (1889-1964); Thomas Walker Kennedy (1894-1922). 
+
 **Kinship:** Great-grandfather of the post-World War II Smith genration.
 
 **Early Life and Formation**
@@ -26,9 +26,7 @@ Kennedy married Jane Eliza (“Jennie”) Brenneman in 1878, with whom he had da
 
 Kennedy’s first significant appointments were in bridge and steel works in the 1870s. By 1879 he was superintendent at Morse Bridge Works in Youngstown, Ohio, where he gained experience in heavy fabrication. In 1883 he moved to Pittsburgh, where he entered the Carnegie system at a moment of rapid consolidation and modernization.
 
-![kennedy-julian-1852-1932](/images/kennedy-julian-1852-1932-2.png)
-
-From 1885 to 1888, Kennedy served as general superintendent at the Homestead Works, then the centerpiece of Andrew Carnegie’s empire. At Homestead he participated in the planning and design of new open-hearth and armor-plate mills. As historians of the Carnegie company note, “Julian Kennedy drew up plans for an armor plate mill” during this period, work that directly fed into the United States’ naval rearmament program of the late 1880s and 1890s. Instead of making steel ingots and bars, which had to be sold as mere raw material, the Homestead works began to produce beams, girders, and all manner of structural shapes. At that start there was no strong demand for such things, but then America began building skyscrapers, and vast wealth flowed into Carnegie’s pockets. His role placed him among the select group of Carnegie “lieutenants” who bridged process knowledge and strategic industrial expansion.
+![kennedy-julian-1852-1932](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-julian-1852-1932-2.png)From 1885 to 1888, Kennedy served as general superintendent at the Homestead Works, then the centerpiece of Andrew Carnegie’s empire. At Homestead he participated in the planning and design of new open-hearth and armor-plate mills. As historians of the Carnegie company note, “Julian Kennedy drew up plans for an armor plate mill” during this period, work that directly fed into the United States’ naval rearmament program of the late 1880s and 1890s. Instead of making steel ingots and bars, which had to be sold as mere raw material, the Homestead works began to produce beams, girders, and all manner of structural shapes. At that start there was no strong demand for such things, but then America began building skyscrapers, and vast wealth flowed into Carnegie’s pockets. His role placed him among the select group of Carnegie “lieutenants” who bridged process knowledge and strategic industrial expansion.
 
 **Consulting Engineer**
 
@@ -78,9 +76,7 @@ In 1893 Russian princes visited Pittsburgh to meet Julian, and in 1896 Julian we
 
 India and the Tata Steel Works
 
-![kennedy-julian-1852-1932](/images/kennedy-julian-1852-1932-3.png)
-
-Kennedy’s most consequential foreign work came through his connection with Jamsetji Nusserwanji Tata, the Indian industrialist who envisioned a modern steel industry in India. During Tata’s 1902 visit to the United States, he consulted Kennedy in Pittsburgh about his plans. Kennedy advised Tata to begin with a thorough geological and market survey and recommended Charles Page Perin, a New York consulting engineer, to lead the investigations.
+![kennedy-julian-1852-1932](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-julian-1852-1932-3.png)Kennedy’s most consequential foreign work came through his connection with Jamsetji Nusserwanji Tata, the Indian industrialist who envisioned a modern steel industry in India. During Tata’s 1902 visit to the United States, he consulted Kennedy in Pittsburgh about his plans. Kennedy advised Tata to begin with a thorough geological and market survey and recommended Charles Page Perin, a New York consulting engineer, to lead the investigations.
 
 By 1907, Kennedy’s firm, in partnership with the Swedish-born engineer Axel Sahlin, was appointed construction engineer for the new Tata Iron and Steel Company (TISCO) at Jamshedpur. Sahlin had supervised the steel mill at Sparrows Point in Maryand. But Julian also went to India, and came back with trunks of Indian tsochkes, which have circulated in the family for over a century.
 
@@ -92,15 +88,15 @@ TISCO’s success made Jamshedpur the industrial heart of modern India. Kennedy�
 
 **Family and Civic Context**
 
-Having made an international reputation and a great deal of money, Julian moved from the family house on Forbes Ave, to  mansion he built at 5400  Forbes Ave.. He also supported his wife Eliza and her sister Lucy in their campaign for women’s suffrage and civic reform.
+Having made an international reputation and a great deal of money, Julian moved from the family house on Forbes Ave, to mansion he built at 5400 Forbes Ave.. He also supported his wife Eliza and her sister Lucy in their campaign for women’s suffrage and civic reform.
 
 He criticized the police court system in Pittsburgh: “He charged that foreigners and people without funds who come before the police magistrates received little or no consideration and that the police court records show that an average of one minute is all that is allocated to each case.”
 
-In 1908 Kennedy joined H.J. Heinz in the political reform movement to break the political machine of Major William  Magee, exposing graft, bribes, and payoffs. In 1910 he gave an address in Exposition Hall on “The Spread of Vice in Pittsburgh” (mainly prostitution, gambling, and saloons).  He ridiculed the light sentences given to those engaged in “the white slave trade.” He denounced “ worthless politicians who never made an honest living  and never could make a success of any decent occupation “ nut “fattened off the degradation of the poor women.”
+In 1908 Kennedy joined H.J. Heinz in the political reform movement to break the political machine of Major William Magee, exposing graft, bribes, and payoffs. In 1910 he gave an address in Exposition Hall on “The Spread of Vice in Pittsburgh” (mainly prostitution, gambling, and saloons). He ridiculed the light sentences given to those engaged in “the white slave trade.” He denounced “ worthless politicians who never made an honest living and never could make a success of any decent occupation “ nut “fattened off the degradation of the poor women.”
 
 In 1911 U.S. Senators were still elected by state legislatures. Reform Republicans and Democrats formed a Keystone Party and put forward Kennedy’s name. But the machine Republican won: George T. Oliver (Republican, incumbent) – 181 votes, Julian Kennedy (listed in the official tally as Democratic but supported by Keystone/independent Republicans) – 25 votes.
 
-His reform movement was connected to his advocacy of women’s suffrage (Compare Josiah van Orsdel). Kennedy told campaigners for women’s suffrage that “Pennsylvania is the tailender in  civic virtues” and “that if women were given the vote workhouses, penitentiaries,  asylums and poor houses will be but a memory on a few years.”
+His reform movement was connected to his advocacy of women’s suffrage (Compare Josiah van Orsdel). Kennedy told campaigners for women’s suffrage that “Pennsylvania is the tailender in civic virtues” and “that if women were given the vote workhouses, penitentiaries, asylums and poor houses will be but a memory on a few years.”
 
 Engineers designed the mills that produced armaments. During the First World War Kennedy addressed a group of them and reminded them that “this flourishing business is due to the misery of our brethren across the seas. And while business is stimulated by the war in Europe, I don’t believe that there is a gentleman here who would not cause the war to stop this minute if he could, regardless of any possible profits on the business in which he is interested.”
 
