@@ -6,14 +6,11 @@
 
 **Architect**: Robert Henderson Robertson.
 
-![breeses-the](/images/breeses-the-1.jpeg)
-
-**Architect**
+![breeses-the](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreeses-the-1.jpeg)**Architect**
 
 Robert Henderson Robertson (April 29, 1849 – June 3, 1919) was a prominent American architect based in New York City, celebrated for his versatile designs spanning Gilded Age residences, churches, institutional buildings, and pioneering early steel-frame skyscrapers. Born in Philadelphia to Scottish parents, he was educated partly in Scotland before graduating from Rutgers College in 1869. After early partnerships (including with William Appleton Potter), he established his own practice and became known for robust, often Romanesque-inspired brownstone work in the 1880s, as well as later contributions to tall commercial structures in Manhattan. Among his notable commissions was The Breezes (1887), the Tudor Revival mansion in Tuxedo Park for [James Lawrence Breese](/breese-james-lawrence-1854-1934/), showcasing his skill in elegant country estates amid the era's elite enclaves.
 
-**Architectural Description**
-The Breezes is a large Tudor Revival mansion commanding one of the most dramatic sites in Tuxedo Park. The house features steeply pitched gables, varied rooflines, prominent chimneys, and richly textured exterior surfaces characteristic of the style. The building encompasses approximately 10,687 square feet and historically included nine bedrooms and numerous public rooms arranged to maximize views of Tuxedo Lake. The property boasts more than 600 feet of lake frontage, among the longest in the community. Interior features traditionally associated with the house include multiple fireplaces, elaborate period millwork, Tiffany windows, and crystal chandeliers, many of which have been carefully preserved or restored.
+**Architectural Description**The Breezes is a large Tudor Revival mansion commanding one of the most dramatic sites in Tuxedo Park. The house features steeply pitched gables, varied rooflines, prominent chimneys, and richly textured exterior surfaces characteristic of the style. The building encompasses approximately 10,687 square feet and historically included nine bedrooms and numerous public rooms arranged to maximize views of Tuxedo Lake. The property boasts more than 600 feet of lake frontage, among the longest in the community. Interior features traditionally associated with the house include multiple fireplaces, elaborate period millwork, Tiffany windows, and crystal chandeliers, many of which have been carefully preserved or restored.
 
 **Interior Description**
 
@@ -32,10 +29,9 @@ Several more intimate sitting rooms and libraries exhibit lighter finishes or pa
 Throughout the interior, the emphasis is on craftsmanship rather than ostentation: hand-carved woodwork, carefully proportioned rooms, and a coherent stylistic program. Although the movable contents have changed over time, the surviving architectural elements convey the original intent of The Breezes as a sophisticated country house—at once theatrical, masculine, and socially performative—designed to reflect both the personality of [James Lawrence Breese](/breese-james-lawrence-1854-1934/) and the elite, image-conscious culture of early Tuxedo Park.
 
 **History**
+
 The Breezes was constructed during the formative years of Tuxedo Park, the exclusive gated community founded in the 1880s by Pierre Lorillard as a rural retreat for New York’s social and financial elite. Houses in the enclave were commissioned from leading architects and reflected both wealth and social ambition. The Breezes stands among the earliest and most prominent of these Gilded Age country houses. Eloise Lawrence Breese also maintained a presence in Tuxedo Park, where she owned Nundao, a nearby cottage designed by McKim, Mead & White.
 
-**[James Lawrence Breese](/breese-james-lawrence-1854-1934/)** was a civil engineer trained at Rensselaer Polytechnic Institute, a stockbroker who co-founded the firm of Breese & Smith, and a well-known social figure. He was also an amateur photographer and a close associate of architect Stanford White of McKim, Mead & White. Breese developed a reputation for flamboyant behavior and high-living antics that eventually clashed with the conservative social norms of Tuxedo Park society. By about 1900, he left the community and relocated to Southampton, Long Island, where he established The Orchard, a grand Colonial Revival summer estate designed and expanded by McKim, Mead & White.
+[James Lawrence Breese](/breese-james-lawrence-1854-1934/) was a civil engineer trained at Rensselaer Polytechnic Institute, a stockbroker who co-founded the firm of Breese & Smith, and a well-known social figure. He was also an amateur photographer and a close associate of architect Stanford White of McKim, Mead & White. Breese developed a reputation for flamboyant behavior and high-living antics that eventually clashed with the conservative social norms of Tuxedo Park society. By about 1900, he left the community and relocated to Southampton, Long Island, where he established The Orchard, a grand Colonial Revival summer estate designed and expanded by McKim, Mead & White.
 
 After Breese’s departure, The Breezes passed through a succession of owners, including Charles Frederick Hoffman Jr. in the early twentieth century and, by about 1910, members of the Foster family. Unlike many large Gilded Age estates elsewhere, the house has remained standing and in use as a private residence. In recent years it has appeared periodically on the market, often described in listings as one of the architectural masterworks of Tuxedo Park, prized for its scale, craftsmanship, and unparalleled lakefront setting.
-
-Top of Form
