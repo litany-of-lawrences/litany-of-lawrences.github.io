@@ -1,4 +1,4 @@
-# Kennedy, Lucy Belle (1880–1962)
+![](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2FLucy%20Belle%20Kennedy%201.png)# Kennedy, Lucy Belle (1880–1962)
 
 **Parents:** Julian Kennedy (1852–1932) and Jane Eliza Brenneman (1852–1930). 
 
