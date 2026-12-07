@@ -1,11 +1,13 @@
 # Jerome Family
 
 **Origins and Early Generations**
+
 The Jerome family, known today largely through its connection to Sir Winston Churchill, traces its American origins to Timothy Jerome, a French Huguenot who settled in Connecticut late in the seventeenth century. His descendants spread through Connecticut and into upstate New York, forming several substantial branches. By the early nineteenth century, the family had diversified into agricultural, mercantile, legal, and professional occupations, and had woven itself into the regional networks of the Atwater, Murray, Hall, and Ball families. The Jeromes of this period were not uniformly prominent, but they formed the social foundation from which later generations would rise.
 
 **The Isaac Jerome Line**
 
 **Parents:** Aaron Jerome (1744–1802) and Elizabeth Ball (1747–1831).
+
 **Principal descendant:** Isaac Jerome (1786–1866), who married Aurora Murray (1786–1867).
 
 Isaac Jerome represents the common ancestor linking both the Churchill line and the Alexandre–Rutter–Smith line. Born in Connecticut and part of the post-Revolutionary westward movement, he lived in the region around Pompey, Rochester, and Syracuse before relocating to New York City later in life. His marriage to Aurora Murray connected him to a family with notable New York political and mercantile ties. Their household produced several children who became the founders of important nineteenth-century Jerome branches.
@@ -30,8 +32,7 @@ Because both Thomas Atwater Jerome and [Leonard Walter Jerome](/jerome-leonard-w
 
 This relationship links the Alexandre–Rutter–Smith line to one of the most historically significant Anglo-American family networks of the nineteenth and twentieth centuries. Winston Churchill is the first cousin once removed of wife of great-grandfather of the post-World War II Smith generation.
 
-Winston Leonard Spencer Churchill 1874-1965
-1st cousin 1x removed of wife of great-grandfather of wife
+Winston Leonard Spencer Churchill 1874-1965 1st cousin 1x removed of wife of great-grandfather of wife
 
 Mother of Winston Leonard Spencer Churchill
 
