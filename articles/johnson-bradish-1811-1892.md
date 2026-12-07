@@ -23,7 +23,7 @@ Bradish Johnson was named after his father’s business partner, George Bradish.
 
 Johnson started out as a partner in the distilling company William Johnson and Sons. After his father's death, he went into business for decades with a man named Moses Lazarus, the father of poet Emma Lazarus, as Johnson and Lazarus. Upon the retirement of Lazarus, the firm was renamed Bradish Johnson and Sons. The Johnsons owned several properties. The largest facility occupied two city blocks near the Hudson River, from Ninth Avenue to Eleventh Avenue between 15th and 16th Streets. The distillery was east of Tenth Avenue, while the cow barns and dairy were located west of Tenth.
 
-**Swill milk Scandal**
+![](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2FSwill%20milk.png)**Swill milk Scandal**
 
 The swill milk scandal was a major adulterated food scandal in the state of New York in the 1850s. The New York Times reported an estimate that in one year, 8,000 infants died from swill milk.
 
