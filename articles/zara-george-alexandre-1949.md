@@ -1,8 +1,11 @@
 # Zara, George Alexandre (1949– )
 
-**Parents:** [Michael Zara (1919–2006)](/zara-michael-1919-2006/) and Mathilde Marie Alexandre (1921–2009).
-**Spouses:** (1) [Joan Justice Bernard (1948– )](/bernard-joan-justice-1948/), (2) Patricia A. Teeter (1951– ).
-**Children:** Katherine Cameron (1976–1995), twins Elizabeth Alexandre (1980– ) and Michael Taylor (1980– ).
+**Parents:** [Michael Zara (1919–2006)](/zara-michael-1919-2006/) and Mathilde Marie Alexandre (1921–2009). 
+
+**Spouses:** (1) [Joan Justice Bernard (1948– )](/bernard-joan-justice-1948/), (2) Patricia A. Teeter (1951– ). 
+
+**Children:** Katherine Cameron (1976–1995), twins Elizabeth Alexandre (1980– ) and Michael Taylor (1980– ). 
+
 **Kinship:** Second cousin of the post–World War II Smith generation.
 
 George Alexandre Zara was born in New York and educated at Millbrook School (Class of 1967) and the University of Denver, where he earned a B.A. in Theater Arts. His career, however, was in healthcare leadership.
