@@ -1,8 +1,11 @@
 # Winn, Katherine “Kitty” (1944– )
 
-**Parents:** [James Julius Winn (1907–1990)](/winn-james-julius-1907-1990/) and [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/).
-**Married:** Morton Manuel Winston (1930– ).
-**Children:** Livia Winston.
+**Parents:** [James Julius Winn (1907–1990)](/winn-james-julius-1907-1990/) and [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/). 
+
+**Married:** Morton Manuel Winston (1930– ). 
+
+**Children:** Livia Winston. 
+
 **Kinship:** Fourth cousin of the post–World War II Smith generation.
 
 **Early Life and Education**
