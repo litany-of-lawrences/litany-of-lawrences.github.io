@@ -1,10 +1,13 @@
 # Lawrence, John (1618–1699)
 
-Mayor of New York City
+*Mayor of New York City*
 
-**Parents:** William [Thomas Lawrence](/lawrence-thomas-1733-1817/) (d. 1625) and Joane Antrobus (later married John Tuttle)
-**Spouse:** Susanna Batchelor (traditionally said to have been born c.1624; her parentage is sometimes given as connected to the Rev. Stephen Bachiler, but documentary proof is lacking)
-**Children:** John Lawrence (m. Sarah Cornell Willett), [Thomas Lawrence](/lawrence-thomas-1733-1817/), [Joseph Lawrence](/lawrence-joseph-1783-1817/), Susanna Lawrence (1654–1738) (m. first Mayor Gabriel Minvielle; second Alderman William Smith), Mary Lawrence (m. 1660 William Whittinghame), and other children including Jonathan, Samuel, Isaac, and Nathaniel
+**Parents:** William [Thomas Lawrence](/lawrence-thomas-1733-1817/) (d. 1625) and Joane Antrobus (later married John Tuttle) 
+
+**Spouse:** Susanna Batchelor (traditionally said to have been born c.1624; her parentage is sometimes given as connected to the Rev. Stephen Bachiler, but documentary proof is lacking) 
+
+**Children:** John Lawrence (m. Sarah Cornell Willett), [Thomas Lawrence](/lawrence-thomas-1733-1817/), [Joseph Lawrence](/lawrence-joseph-1783-1817/), Susanna Lawrence (1654–1738) (m. first Mayor Gabriel Minvielle; second Alderman William Smith), Mary Lawrence (m. 1660 William Whittinghame), and other children including Jonathan, Samuel, Isaac, and Nathaniel 
+
 **Kinship:** Eighth great-granduncle of the post–World War II Smith generation
 
 **Early Life and Migration**
