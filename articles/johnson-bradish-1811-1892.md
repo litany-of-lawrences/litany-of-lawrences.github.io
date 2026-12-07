@@ -1,4 +1,5 @@
-# Johnson, Bradish (1811-1892)
+
+![](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2FBradish%20Johnson%201.png)# Johnson, Bradish (1811-1892)
 
 **Parents:** William Martin Johnson (1778-1849) and Sarah Rice (1778-1855).
 
@@ -12,13 +13,13 @@ Bradish Johnson was the type of Southerner who gave slavery a bad name and the t
 
 **Background**
 
-Bradish Johnson’s father, William Martin Johnson, was a sea captain from Nova Scotia, He became a partner of the river pirate (in some versions, pilot)  and slaver Jean Lafite on the Mississippi. In 1795 he purchased land in Plaquemines Parish, Louisiana, along with a partner from Salem, Massachusetts named George Bradish. The partners built a sugar plantation there called Magnolia Plantation that was later owned by Effingham Lawence. In the 1830s, William Johnson moved his family to a new plantation four miles further up the Mississippi River, in Pointe à la Hache, Louisiana. He named his new plantation Woodland.
+Bradish Johnson’s father, William Martin Johnson, was a sea captain from Nova Scotia, He became a partner of the river pirate (in some versions, pilot) and slaver Jean Lafite on the Mississippi. In 1795 he purchased land in Plaquemines Parish, Louisiana, along with a partner from Salem, Massachusetts named George Bradish. The partners built a sugar plantation there called Magnolia Plantation that was later owned by Effingham Lawence. In the 1830s, William Johnson moved his family to a new plantation four miles further up the Mississippi River, in Pointe à la Hache, Louisiana. He named his new plantation Woodland.
 
 Johnson bought out his brother’s share of the Woodland Plantation before the Civil War and became its sole owner. He eventually purchased a number of other plantations in the area: Pointe Celeste, Bellevue, and the Orange Farm. He also acquired two plantations above New Orleans which he renamed after his married daughters: Whitney Plantation and Carroll Plantation. These plantations supplied the raw materials for his New York distilleries.
 
 **New York Connections**
 
-Bradish Johnson was named after his father’s business partner, George Bradish. By 1820,  Captain William Johnson had also begun purchasing property on the West Side of Manhattan and had gone into the distillery and sugar refining business in New York. Bradish Johnson, who was born in Louisiana, attended Columbia College in New York City, graduating in the class of 1831. He then studied law and was admitted to the bar. When his father became ill, he abandoned the legal profession to enter the family business.
+Bradish Johnson was named after his father’s business partner, George Bradish. By 1820, Captain William Johnson had also begun purchasing property on the West Side of Manhattan and had gone into the distillery and sugar refining business in New York. Bradish Johnson, who was born in Louisiana, attended Columbia College in New York City, graduating in the class of 1831. He then studied law and was admitted to the bar. When his father became ill, he abandoned the legal profession to enter the family business.
 
 Johnson started out as a partner in the distilling company William Johnson and Sons. After his father's death, he went into business for decades with a man named Moses Lazarus, the father of poet Emma Lazarus, as Johnson and Lazarus. Upon the retirement of Lazarus, the firm was renamed Bradish Johnson and Sons. The Johnsons owned several properties. The largest facility occupied two city blocks near the Hudson River, from Ninth Avenue to Eleventh Avenue between 15th and 16th Streets. The distillery was east of Tenth Avenue, while the cow barns and dairy were located west of Tenth.
 
