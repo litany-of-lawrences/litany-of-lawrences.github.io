@@ -1,12 +1,12 @@
 # Kennedy, Harry David (1863–1925)
 
-**Blast Furnace Specialist**
+*Blast Furnace Specialist*
 
-**Parents:** [David Stewart Kennedy (1834–1898)](/kennedy-david-stewart-1834-1898/) and Nancy Wills Kelly (1837–1921). 
+**Parents:** [David Stewart Kennedy (1834–1898)](/kennedy-david-stewart-1834-1898/) and Nancy Wills Kelly (1837–1921).
 
-**Married:** Mary M. Mayer (1875–1943). 
+**Married:** Mary M. Mayer (1875–1943).
 
-**Children:** Elizabeth Nan Kennedy (1907–1970); Harry Kennedy (1908–1996); Mary Eleanor Kennedy (1913–1988). 
+**Children:** Elizabeth Nan Kennedy (1907–1970); Harry Kennedy (1908–1996); Mary Eleanor Kennedy (1913–1988).
 
 **Kinship:** First cousin three times removed of the post–World War II Smith generation.
 
