@@ -1,17 +1,16 @@
 # Hyde, Howard Talbot Walden (1962–2007)
 
-**Parents:** [François Tonetti Hyde (1932–2012)](/hyde-françois-tonetti-1932-2012/) and Elizabeth Joyce Walden (1934–1992).
+**Parents:** [François Tonetti Hyde (1932–2012)](/hyde-fran%C3%A7ois-tonetti-1932-2012/) and Elizabeth Joyce Walden (1934–1992).
 
 **Married:** Karen Ellet (common law).
 
-Children: None recorded.
+**Children:** None recorded.
+
 **Kinship:** Sixth cousin of the post–World War II Smith generation.
 
-**E****arly Life**
+**Early Life**
 
-Howard Talbot Walden Hyde was born in Halifax in 1962, the younger child of [François Tonetti Hyde](/hyde-françois-tonetti-1932-2012/) and Elizabeth Joyce Walden, and the younger brother of [Joanna Gilman Hyde](/hyde-joanna-gilman-1961/). He grew up musically gifted, playing clarinet and saxophone, and is remembered by family as a gentle, affectionate, and imaginative child. His sister later noted that he was born during the Cuban Missile Crisis and believed that the atmosphere of tension and fear at that time somehow marked him from the beginning.
-
--
+Howard Talbot Walden Hyde was born in Halifax in 1962, the younger child of [François Tonetti Hyde](/hyde-fran%C3%A7ois-tonetti-1932-2012/) and Elizabeth Joyce Walden, and the younger brother of [Joanna Gilman Hyde](/hyde-joanna-gilman-1961/). He grew up musically gifted, playing clarinet and saxophone, and is remembered by family as a gentle, affectionate, and imaginative child. His sister later noted that he was born during the Cuban Missile Crisis and believed that the atmosphere of tension and fear at that time somehow marked him from the beginning.
 
 **Onset of Mental Illness**
 
