@@ -1,14 +1,14 @@
 # Kennedy, John Harrison (1864–1945)
 
-**Blast Furnace Manager**
+*Blast Furnace Manager*
 
 **Parents:** Thomas Walker Kennedy (1824–1896) and Margaret Truesdale (1824–1907).
 
- **Married:** Edith Hahn (1868–1946). 
+**Married:** Edith Hahn (1868–1946).
 
 **Children:** Edith Barbara Kennedy (1895–1974); John Harrison Kennedy Jr. (1899–1974); Helen K. Kennedy (1905–1997).
 
- **Kinship:** Great-granduncle of the post–World War II Smith generation.
+**Kinship:** Great-granduncle of the post–World War II Smith generation.
 
 **Early Life and Education**
 
