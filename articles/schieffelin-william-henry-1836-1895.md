@@ -1,10 +1,11 @@
 # Schieffelin, William Henry (1836–1895)
 
-![schieffelin-william-henry-1836-1895](/images/schieffelin-william-henry-1836-1895-1.png)
+![schieffelin-william-henry-1836-1895](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-william-henry-1836-1895-1.png)**Parents:** [Samuel Bradhurst Schieffelin (1811–1900)](/schieffelin-samuel-bradhurst-1811-1900/) and Lucretia Hazard (1815–1847). 
 
-**Parents:** [Samuel Bradhurst Schieffelin (1811–1900)](/schieffelin-samuel-bradhurst-1811-1900/) and Lucretia Hazard (1815–1847).
-**Married:** Mary Jay (1845–1916), daughter of John Jay (1800–1858) and Eleanor Kingsland Field (1819–1872).
-**Children:** Eleanor Jay Schieffelin (1864–1959); [William Jay Schieffelin (1866–1955)](/schieffelin-william-jay-1866-1955/); Samuel Bradhurst Schieffelin (1868–1955); John Jay Schieffelin (1870–1908); Geoffrey Schieffelin (1873–1950).
+**Married:** Mary Jay (1845–1916), daughter of John Jay (1800–1858) and Eleanor Kingsland Field (1819–1872). 
+
+**Children:** Eleanor Jay Schieffelin (1864–1959); [William Jay Schieffelin (1866–1955)](/schieffelin-william-jay-1866-1955/); Samuel Bradhurst Schieffelin (1868–1955); John Jay Schieffelin (1870–1908); Geoffrey Schieffelin (1873–1950). 
+
 **Kinship:** Fourth cousin six times removed of the post–World War II Smith generation.
 
 **Early Life**
