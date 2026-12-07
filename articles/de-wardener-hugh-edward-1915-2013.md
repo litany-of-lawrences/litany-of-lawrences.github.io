@@ -1,11 +1,11 @@
 # de Wardener, Hugh Edward (1915–2013)
 
-![de-wardener-hugh-edward-1915-2013](/images/de-wardener-hugh-edward-1915-2013-1.jpeg)
+![de-wardener-hugh-edward-1915-2013](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fde-wardener-hugh-edward-1915-2013-1.jpeg)**Parents:** [Baron Edouard de Wardener (1888–1952)](/de-wardener-baron-edouard-1888-1952/) and Rebecca Pierce (1889–1972). 
 
-**Parents:** [Baron Edouard de Wardener (1888–1952)](/de-wardener-baron-edouard-1888-1952/) and Rebecca Pierce (1889–1972).
 **Married:** (1) Janet Lavina Bellis Simon; (2) Diana Crawshaw (1924– ). (3) Jill M. Foxworthy (1930– ); (4) Josephine Margaret Storey (1935–).
 
-**Children**: with Janet Lavina Bellis Simon; one son (born 1942);with Jill M. Foxworthy; Gabrielle de Wardener (1961– ); with Josephine Margaret Storey (1935– ): Rudolph James de Wardener (1970–) and Max de Wardener (1972–).
+**Children**: with Janet Lavina Bellis Simon; one son (born 1942);with Jill M. Foxworthy; Gabrielle de Wardener (1961– ); with Josephine Margaret Storey (1935– ): Rudolph James de Wardener (1970–) and Max de Wardener (1972–). 
+
 **Kinship:** First cousin once removed of [Gabrielle Saportas](/saportas-gabrielle-1858-1921/), the aunt of Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post–WW II Smith generation.
 
 **Early Life and Education**
@@ -24,7 +24,7 @@ Hugh studied medicine at St Thomas’s Hospital Medical School in London and qua
 
 De Wardener arrived in Singapore on the last ship before its fall to the Japanese in 1942 and spent three and a half years as a prisoner of war. He was first interned in Changi and then sent north to Siam (Thailand) to work on the Burma–Siam Railway.
 
-Even in captivity he pursued clinical observation and research. In Changi he identified and documented cases of Wernicke’s encephalopathy among malnourished POWs, showing that the disease resulted from vitamin B₁ deficiency rather than alcoholism. His findings were published in The Lancet (1947) as “Cerebral beriberi [Wernicke’s encephalopathy]: Review of 52 cases in a Singapore prisoner-of-war hospital.”
+Even in captivity he pursued clinical observation and research. In Changi he identified and documented cases of Wernicke’s encephalopathy among malnourished POWs, showing that the disease resulted from vitamin B₁ deficiency rather than alcoholism. His findings were published in The Lancet (1947) as “Cerebral beriberi \[Wernicke’s encephalopathy\]: Review of 52 cases in a Singapore prisoner-of-war hospital.”
 
 He also analyzed a cholera outbreak among POWs on the railway, producing another Lancet paper in 1946. His field notes—buried in a soldered biscuit tin under a grave at Chungkai Cemetery—survived the war. Other accounts describe his improvised inoculations for diphtheria using serum from recovered prisoners, a procedure credited with saving lives. For his courage and medical innovation under extreme hardship he was appointed MBE (Military) in 1946.
 
