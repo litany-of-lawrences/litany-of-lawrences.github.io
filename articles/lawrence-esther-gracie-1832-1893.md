@@ -26,7 +26,7 @@ Her writing was marked by a perceptive eye for character, custom, and setting, a
 
 In her later years, Esther divided her time between Newport, New York, and Boston, where she continued to write and remained active in literary and artistic circles. Her life came to a sudden end in 1893 when she was struck by a runaway horse in Boston, opposite the Public Library. She died from her injuries shortly thereafter.
 
- **Works,** (Published as “Mrs. Lamont Wheeler”):
+ **Works** (Published as “Mrs. Lamont Wheeler”):
 
 *Stray Leaves from Newport* (Newport, R.I., privately printed, 1881). A series of social sketches and reflective essays portraying the early society of Newport before its full emergence as the Gilded Age resort. With a tone that is observant, conversational, and occasionally nostalgic, Wheeler offers glimpses of local character, custom, and landscape. Contemporary readers valued it for its intimate knowledge of Newport life, and it has since served as a minor but useful primary source for early Newport social history.
 
