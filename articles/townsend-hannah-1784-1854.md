@@ -30,6 +30,8 @@ The Townsends’ seven children formed one of the most accomplished sibling grou
 
 [**Frederick Townsend (1825–1897)**](/townsend-frederick-1825-1897/), a distinguished Union officer and later Adjutant General of New York under Governor Alonzo B. Cornell. Their daughters, Ann and Mary Townsend, maintained strong family ties and social influence in Albany through marriage and civic activity.
 
-**Later Life and Legacy**Hannah Townsend lived to see her sons and daughters attain positions of prominence in state and national affairs. Her household on Albany’s North Pearl Street became a social and intellectual center during the mid-nineteenth century. She died in 1854, remembered for her refinement, her commitment to family unity, and the quiet authority she exercised within one of New York’s most notable families.
+**Later Life and Legacy**
+
+Hannah Townsend lived to see her sons and daughters attain positions of prominence in state and national affairs. Her household on Albany’s North Pearl Street became a social and intellectual center during the mid-nineteenth century. She died in 1854, remembered for her refinement, her commitment to family unity, and the quiet authority she exercised within one of New York’s most notable families.
 
 **Legacy**Through her marriage to Isaiah Townsend and the achievements of her children, Hannah Townsend helped establish the Albany Townsends as a central branch of the extended family network that linked Long Island’s colonial heritage to the civic and industrial rise of upstate New York.
