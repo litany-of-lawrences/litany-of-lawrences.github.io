@@ -1,9 +1,12 @@
 # de Wardener, Baron Rudolph (1837–1901)
 
-**Parents:** August Reud, Baron de Wardener (1785–1848) and Luise Czernik von Orvath (–1851)
-**Married:** [Gabrielle Saportas (1858–1921)](/saportas-gabrielle-1858-1921/).
+**Parents:** August Reud, Baron de Wardener (1785–1848) and Luise Czernik von Orvath (–1851) 
+
+**Married:** [Gabrielle Saportas (1858–1921)](/saportas-gabrielle-1858-1921/). 
+
 **Children:** Rudolph Theodore de Wardener (1887–1962), Edouard de Wardener (1888–1952), and Maxwell Reud de Wardener (1894–1956).
-**Kinship:** Husband of [Gabrielle Saportas](/saportas-gabrielle-1858-1921/), the aunt of Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post–WW II Smith generation.
+
+ **Kinship:** Husband of [Gabrielle Saportas](/saportas-gabrielle-1858-1921/), the aunt of Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post–WW II Smith generation.
 
 **Early Life in Transylvania**
 
