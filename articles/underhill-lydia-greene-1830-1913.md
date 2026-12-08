@@ -30,7 +30,7 @@ In 1905, the New York Times published a human interest story about Lydia:
 
 **HANDFUL OF SILVERFOR SNOW SHOVELERS**
 
-**Aged Mrs. Lawrence RewardsThem for Quick Work.**
+**Aged Mrs. Lawrence Rewards Them for Quick Work.**
 
 **DON’T MAKE A FUSS ABOUT IT**
 

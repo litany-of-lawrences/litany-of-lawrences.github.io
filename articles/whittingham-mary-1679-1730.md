@@ -1,7 +1,9 @@
 # Whittingham, Mary (1679–1730)
 
-**Parents:** William Whittingham (1645–1742) and [Mary Lawrence (1640–1704)](/lawrence-mary-1640-1704/), daughter of [John Lawrence (1618–1699)](/lawrence-john-1618-1699/) and Susanna (1622–1688).
-**Married:** Gordon Saltonstall (1666–1725), son of Nathaniel Saltonstall (1639–1707) and Elizabeth Ward (1647–1720).
+**Parents:** William Whittingham (1645–1742) and [Mary Lawrence (1640–1704)](/lawrence-mary-1640-1704/), daughter of [John Lawrence (1618–1699)](/lawrence-john-1618-1699/) and Susanna (1622–1688). 
+
+**Married:** Gordon Saltonstall (1666–1725), son of Nathaniel Saltonstall (1639–1707) and Elizabeth Ward (1647–1720). 
+
 **Kinship:** Second cousin eight times removed of the post–World War II Smith generation.
 
 **Family Background**
