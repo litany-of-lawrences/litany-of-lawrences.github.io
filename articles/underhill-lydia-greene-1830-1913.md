@@ -2,7 +2,7 @@
 
 **Parents:** Walter Underhill (1795–1866) and Mary Mitchell (1799–1885).
 
-**Spouse: Henry Effingham Lawrence** (1829–1890)
+**Spouse:** Henry Effingham Lawrence (1829–1890)
 
 **Children**: Edith Lawrence (1861–1934), Margaret Lawrence (1864–1931), born 15 February 1864, Joseph Lawrence (1866–1898), born 9 February 1866, [Mary Trimble Lawrence (1869–1945)](/lawrence-mary-trimble-1869-1945/), born December 1869
 
@@ -10,7 +10,7 @@ Lydia married Henry Effingham Lawrence 1860. The family began summering at a far
 
 The Palisades Library began in 1891 when Mrs. Lydia Lawrence donated a building, 663 books, and funds for a caretaker.  It was initially located in the old Watson House or [Ding Dong House](/ding-dong-house/). It was soon moved to The Big House. The house and library duties passed through the Lawrence family women until it moved in 1943 to the Old School, what is now the Palisades Community Center.
 
-The Lawrences apparently employed Peter Hudson at their house [Cliffside](/cliffside/) in Sneden’s Landing .In July 1899, newspapers reported,  Peter Hudson, butler to Mrs. H. C.[sic] Lawrence of Sneden’s Landing, crossed to Dobbs Ferry for an evening of drinking, spent freely, and later attempted—while intoxicated—to steal a boat to return home. Mistaken for a “river pirate,” he was arrested after a brief fight with village officials and fined $20. Hudson later claimed he had lost over $500, apparently dropped into the Hudson River during his arrest; an empty envelope washed ashore and bills were found scattered along the riverbank, with only about $100 recovered.
+The Lawrences apparently employed Peter Hudson at their house [Cliffside](/cliffside/) in Sneden’s Landing .In July 1899, newspapers reported, Peter Hudson, butler to Mrs. H. C.\[sic\] Lawrence of Sneden’s Landing, crossed to Dobbs Ferry for an evening of drinking, spent freely, and later attempted—while intoxicated—to steal a boat to return home. Mistaken for a “river pirate,” he was arrested after a brief fight with village officials and fined $20. Hudson later claimed he had lost over $500, apparently dropped into the Hudson River during his arrest; an empty envelope washed ashore and bills were found scattered along the riverbank, with only about $100 recovered.
 
 On November 17, 1902, the New York Tribune reported this curious incident that disturbed the refined surroundings of the Lawrence house at 57 East 25th Street.
 
@@ -24,21 +24,17 @@ On complaint of one of the servants the man was arrested and taken to the statio
 
 The servant said at the station that Hudson had been brought up by Mrs. Lawrence, received an education from her and then employed by her as a butler for twelve years. He left his benefactor’s employ about two years ago, the servant said, because he drank heavily and could not be trusted with the care of the house.”
 
-There is an unexplained backstory.  Peter Hudson had been taken in and educated by the couple; after her husband died in 1890, Lydia employed Peter as a butler, but he had a drinking problem. Peter comes from nowhere and disappears into nowhere.
+There is an unexplained backstory. Peter Hudson had been taken in and educated by the couple; after her husband died in 1890, Lydia employed Peter as a butler, but he had a drinking problem. Peter comes from nowhere and disappears into nowhere.
 
 In 1905, the New York Times published a human interest story about Lydia:
 
-**HANDFUL OF SILVER**
-**FOR SNOW SHOVELERS**
+**HANDFUL OF SILVERFOR SNOW SHOVELERS**
 
-**Aged Mrs. Lawrence Rewards**
-**Them for Quick Work.**
+**Aged Mrs. Lawrence RewardsThem for Quick Work.**
 
 **DON’T MAKE A FUSS ABOUT IT**
 
-**Says the Giver, Gray Haired and**
-**Cheery, After Distributing Coin**
-**from Her Front Stoop.**
+**Says the Giver, Gray Haired andCheery, After Distributing Coinfrom Her Front Stoop.**
 
 Just after the noon hour yesterday an old woman with her gray hair capped by a lace kerchief stepped out from her door to the stoop of 57 East Twenty-fifth Street. In her hand was a small, cylindrical package, which contained twenty half-dollar pieces. The old lady’s face, from which time has stolen none of its beauty, was aglow with pleasure as she held out her hand and motioned to a mud-splattered chap, out in the middle of the street.
 
