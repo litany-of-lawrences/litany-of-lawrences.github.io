@@ -1,8 +1,11 @@
 # Lawrence, James Gore King (1844–1895)
 
-**Parents: William Beach Lawrence** (1800–1881) and Esther Rogers Gracie (1801–1857)
-**Spouse:** Catherine Augusta LeRoy (1858–1932)
-**Children:** William Beach Lawrence (1881–1924), James Gore King Lawrence (1889–1936), and Eleanor LeRoy Lawrence (1894–1972)
+**Parents:** William Beach Lawrence (1800–1881) and Esther Rogers Gracie (1801–1857) 
+
+**Spouse:** Catherine Augusta LeRoy (1858–1932) 
+
+**Children:** William Beach Lawrence (1881–1924), James Gore King Lawrence (1889–1936), and Eleanor LeRoy Lawrence (1894–1972) 
+
 **Kinship:** Sixth cousin four times removed of the post–World War II Smith generation
 
 **Early Life and Education**
