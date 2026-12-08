@@ -2,9 +2,12 @@
 
 ![winn-james-julius-1907-1990](/images/winn-james-julius-1907-1990-1.jpeg)
 
-**Parents:** Guy Westmoreland Winn (1871–1937) and Ellene Glenn (1882–1969).
-**Married:** [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/).
-**Children:** James Julius Winn Jr. (1941– ); Katherine Winn (1944– ); and [Ellene Westmoreland Winn (1948– )](/winn-ellene-westmoreland-1948/).
+**Parents:** Guy Westmoreland Winn (1871–1937) and Ellene Glenn (1882–1969). 
+
+**Married:** [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/). 
+
+**Children:** James Julius Winn Jr. (1941– ); Katherine Winn (1944– ); and [Ellene Westmoreland Winn (1948– )](/winn-ellene-westmoreland-1948/). 
+
 **Kinship:** Husband of [Molly Pender Brown](/brown-molly-pender-1912-1997/), the third cousin once removed of the post–World War II Smith generation.
 
 **Early Life and Education**
