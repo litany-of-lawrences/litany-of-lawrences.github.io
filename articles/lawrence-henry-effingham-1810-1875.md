@@ -1,9 +1,12 @@
 # Lawrence, Henry Effingham (1810–1875)
 
-**Parents:** Effingham Nicholl Lawrence (1779–1850) and Anne Townsend (1782–1845)
-**Spouse:** Frances Emily Brashear (1819–1895) in 1844
-**Children:** Robert Brashear Lawrence (1847–1929), Walter Brashear Lawrence (1847–1882), Townsend Brashear Lawrence (1848–1908), Nancy Brashear Lawrence (1851–1882), Margaret Barr Lawrence (1858–1909), and Lydia Lee Lawrence (1858–1925)
-**Kinship:** Third great-granduncle of the post–World War II Smith generation
+**Parents:** Effingham Nicholl Lawrence (1779–1850) and Anne Townsend (1782–1845). 
+
+**Spouse:** Frances Emily Brashear (1819–1895) in 1844.
+
+**Children:** Robert Brashear Lawrence (1847–1929), Walter Brashear Lawrence (1847–1882), Townsend Brashear Lawrence (1848–1908), Nancy Brashear Lawrence (1851–1882), Margaret Barr Lawrence (1858–1909), and Lydia Lee Lawrence (1858–1925) .
+
+**Kinship:** Third great-granduncle of the post–World War II Smith generation.
 
 **Early Life and Background**
 
