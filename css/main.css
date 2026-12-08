@@ -626,41 +626,205 @@ a.underline {
   color: #2c1810;
 }
 
-.tree-wrap {
-  position: relative;
+.tree-page [hidden],
+.tree-popup-overlay[hidden] {
+  display: none;
 }
 
-.tree-zoom-controls {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 1000;
+.tree-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.tree-hint {
+  margin: -8px 0 16px;
+  color: #7b7b7b;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.tree-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 12px;
+  justify-items: center;
+  padding: 8px 0 16px;
+}
+
+.tree-node {
   display: flex;
   flex-direction: column;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
-}
-.tree-zoom-controls button {
-  background: #fff;
-  border: none;
-  border-bottom: 1px solid #e6e6e6;
-  width: 40px;
-  height: 40px;
-  font-size: 22px;
-  font-weight: 300;
-  font-family: system-ui, sans-serif;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 124px;
+  height: 124px;
+  padding: 14px;
+  border: 1.5px solid #c8b89a;
+  border-radius: 50%;
+  background: #ede8dc;
   color: #2c1810;
-  cursor: pointer;
-  line-height: 40px;
+  font-family: Baskerville, "Baskerville Old Face", "Libre Baskerville", Georgia, "Times New Roman", serif;
   text-align: center;
-  padding: 0;
+  overflow: hidden;
 }
-.tree-zoom-controls button:hover {
-  background: #f5f5f5;
+.tree-node.no-article {
+  background: #f5f0e8;
+  border-color: rgba(200, 184, 154, 0.6);
+  color: #7b7b7b;
 }
-.tree-zoom-controls button:last-child {
-  border-bottom: none;
+
+button.tree-node {
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+button.tree-node:hover, button.tree-node:focus-visible {
+  border-color: #c8a96e;
+  background: #fff;
+  outline: none;
+}
+
+.tree-node-name {
+  font-size: 13px;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tree-node-dates {
+  font-size: 11px;
+}
+
+body.tree-popup-open {
+  overflow: hidden;
+}
+
+.tree-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(44, 24, 16, 0.45);
+}
+
+.tree-popup {
+  position: relative;
+  display: flex;
+  width: min(960px, 100%);
+  max-height: 100%;
+  background: #f5f0e8;
+  border: 1px solid #c8b89a;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.tree-popup-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  z-index: 1;
+  border: none;
+  background: none;
+  color: #5a3e28;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.tree-popup-close:hover {
+  color: #2c1810;
+}
+
+.tree-popup-body {
+  flex: 1;
+  overflow: auto;
+  padding: 32px 24px 24px;
+}
+
+.tree-popup-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.tree-popup-lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+.tree-popup-lines path {
+  fill: none;
+  stroke: #c8b89a;
+  stroke-width: 1.5;
+}
+
+.tree-popup-row {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.tree-popup-row.children {
+  flex-direction: column-reverse;
+}
+
+.tree-popup-label {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c8a96e;
+}
+
+.tree-popup-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.tree-popup-empty {
+  color: #7b7b7b;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.tree-popup-focus {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.tree-popup-person {
+  width: 160px;
+  height: 160px;
+  background: #fff;
+  border: 2.5px solid #c8a96e;
+}
+.tree-popup-person.no-article {
+  background: #fff;
+  border-color: #c8a96e;
+}
+.tree-popup-person .tree-node-name {
+  font-size: 15px;
+}
+.tree-popup-person .tree-node-dates {
+  font-size: 12px;
+}
+
+.tree-popup-read {
+  font-size: 14px;
 }
 
 .map-empty-state {

@@ -8,7 +8,10 @@
 </ul>
 <p>Running <code>npx eleventy</code> without the correct <code>--config</code> flag will output files to the wrong directory and pollute the repo root.</p>
 <h2>Deployment</h2>
-<p>Deployment is automatic via GitHub Actions. Push to <code>main</code> and the workflow builds the site and deploys to the <code>gh-pages</code> branch, which serves at https://litany-of-lawrences.github.io/.</p>
+<p>Deployment is automatic via GitHub Actions. Push to <code>main</code> and the workflow builds the site and deploys to the <code>gh-pages</code> branch, which serves at https://litany-of-lawrences.com/ (custom domain set by <code>cname:</code> in the workflow).</p>
+<p>Never commit to, merge into, or push <code>gh-pages</code> by hand — it is build output owned by the deploy action.</p>
+<h2>Content pipeline</h2>
+<p>Do not run <code>run.sh</code> as-is: <code>parse_docx.py</code> deletes and regenerates all of <code>articles/</code> and <code>images/</code>, which reverts edits made in the desktop editor. Follow the safe import procedure in <code>docs/processes.md</code>. See <code>docs/history.md</code> for past incidents.</p>
 <h2>Project structure</h2>
 <ul>
 <li><code>articles/</code> — markdown source files for all articles</li>
