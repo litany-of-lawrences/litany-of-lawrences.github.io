@@ -1,8 +1,12 @@
 (function () {
+    // Shared by the Family Tree page (grouped by surname letter) and the
+    // Generations page (grouped by generation): data-group-by says which.
+    const pageEl = document.querySelector('.tree-page');
     const groupsEl = document.getElementById('tree-groups');
-    if (!groupsEl) return;
+    if (!pageEl || !groupsEl) return;
 
-    const lettersEl = document.getElementById('tree-letters');
+    const groupBy = pageEl.dataset.groupBy;
+    const navEl = document.getElementById('tree-nav');
     const filterEl = document.getElementById('tree-filter');
     const popupEl = document.getElementById('tree-popup');
     const popupBody = document.getElementById('tree-popup-body');
@@ -23,6 +27,8 @@
         addRelative(parentsOf, link.target, nodeById.get(link.source));
         addRelative(childrenOf, link.source, nodeById.get(link.target));
     }
+
+    const generations = groupBy === 'generation' ? computeGenerations() : null;
 
     // The grid button that opened the popup, to return focus to on close.
     let openedFrom = null;
@@ -60,6 +66,47 @@
         return /[A-Z]/.test(first) ? first : '#';
     }
 
+    function isConnected(node) {
+        return parentsOf.has(node.id) || childrenOf.has(node.id);
+    }
+
+    /**
+     * Generation of everyone with a parent or child on record, 0 for the
+     * earliest ancestors: one below the lowest of a person's parents.
+     */
+    function computeGenerations() {
+        const levels = new Map();
+        const visiting = new Set();
+
+        function levelOf(id) {
+            if (levels.has(id)) return levels.get(id);
+            // A loop in the parent data: break it here rather than recurse forever.
+            if (visiting.has(id)) return 0;
+            visiting.add(id);
+            const parents = parentsOf.get(id) || [];
+            const level = parents.length ? Math.max(...parents.map((parent) => levelOf(parent.id))) + 1 : 0;
+            visiting.delete(id);
+            levels.set(id, level);
+            return level;
+        }
+
+        for (const node of nodes) levelOf(node.id);
+
+        // Someone with no parents on record who married into the family sits
+        // with their partner, a generation above their children, rather than
+        // among the founders.
+        for (const node of nodes) {
+            if (parentsOf.has(node.id) || !childrenOf.has(node.id)) continue;
+            const childLevels = childrenOf.get(node.id).map((child) => levels.get(child.id));
+            levels.set(node.id, Math.min(...childLevels) - 1);
+        }
+        return levels;
+    }
+
+    function generationLabel(node) {
+        return `Generation ${generations.get(node.id) + 1}`;
+    }
+
     /** A person's circle: name and dates. */
     function buildNode(tag, node, className) {
         const element = makeElement(tag, `tree-node ${className}`);
@@ -78,23 +125,53 @@
 
     // ── Grid of everyone ─────────────────────────────────────────────────────
 
-    function renderGrid() {
+    function groupByLetter() {
         const groups = new Map();
         for (const node of [...nodes].sort(compareNames)) {
             const letter = letterFor(node);
-            if (!groups.has(letter)) groups.set(letter, []);
-            groups.get(letter).push(node);
+            if (!groups.has(letter)) {
+                groups.set(letter, {
+                    id: `tree-letter-${letter === '#' ? 'other' : letter}`,
+                    heading: letter,
+                    navLabel: letter,
+                    people: [],
+                });
+            }
+            groups.get(letter).people.push(node);
         }
+        return [...groups.values()];
+    }
 
-        for (const [letter, people] of groups) {
-            const groupId = `tree-letter-${letter === '#' ? 'other' : letter}`;
+    function groupByGeneration() {
+        const groups = new Map();
+        for (const node of [...nodes].sort(compareNames)) {
+            // People linked to no one go last, in a group of their own.
+            const level = isConnected(node) ? generations.get(node.id) : Infinity;
+            if (!groups.has(level)) {
+                const connected = level !== Infinity;
+                groups.set(level, {
+                    id: connected ? `tree-generation-${level + 1}` : 'tree-generation-none',
+                    heading: connected ? generationLabel(node) : 'Not yet linked to anyone',
+                    navLabel: connected ? String(level + 1) : 'Other',
+                    navTitle: connected ? generationLabel(node) : 'Not yet linked to anyone',
+                    people: [],
+                });
+            }
+            groups.get(level).people.push(node);
+        }
+        return [...groups.entries()].sort(([a], [b]) => a - b).map(([, group]) => group);
+    }
+
+    function renderGrid() {
+        const groups = groupBy === 'generation' ? groupByGeneration() : groupByLetter();
+        for (const group of groups) {
             const section = makeElement('section', 'tree-group');
-            const heading = makeElement('h2', 'index-letter-heading', letter);
-            heading.id = groupId;
+            const heading = makeElement('h2', 'index-letter-heading', group.heading);
+            heading.id = group.id;
             section.append(heading);
 
             const grid = makeElement('div', 'tree-grid');
-            for (const node of people) {
+            for (const node of group.people) {
                 const button = buildNodeButton(node, 'tree-grid-node');
                 button.dataset.search = fold(`${node.name} ${node.sortName}`);
                 grid.append(button);
@@ -102,10 +179,11 @@
             section.append(grid);
             groupsEl.append(section);
 
-            const letterLink = makeElement('a', 'index-letter-link', letter);
-            letterLink.href = `#${groupId}`;
-            letterLink.dataset.group = groupId;
-            lettersEl.append(letterLink);
+            const navLink = makeElement('a', 'index-letter-link', group.navLabel);
+            navLink.href = `#${group.id}`;
+            navLink.dataset.group = group.id;
+            if (group.navTitle) navLink.title = group.navTitle;
+            navEl.append(navLink);
         }
     }
 
@@ -120,7 +198,7 @@
             }
             section.hidden = visibleCount === 0;
             const headingId = section.querySelector('h2').id;
-            lettersEl.querySelector(`[data-group="${headingId}"]`).hidden = visibleCount === 0;
+            navEl.querySelector(`[data-group="${headingId}"]`).hidden = visibleCount === 0;
         }
     }
 
@@ -146,6 +224,9 @@
         const circle = buildNode('div', node, 'tree-popup-person');
         circle.querySelector('.tree-node-name').id = 'tree-popup-name';
         focus.append(circle);
+        if (generations && isConnected(node)) {
+            focus.append(makeElement('p', 'tree-popup-generation', generationLabel(node)));
+        }
         if (!node.hasArticle) return focus;
 
         const readLink = makeElement('a', 'tree-popup-read', 'Read article →');
@@ -287,8 +368,8 @@
         openPerson(button.dataset.id);
     });
 
-    // Letter links scroll without touching the hash, which holds the person.
-    lettersEl.addEventListener('click', (event) => {
+    // Group links scroll without touching the hash, which holds the person.
+    navEl.addEventListener('click', (event) => {
         const link = event.target.closest('.index-letter-link');
         if (!link) return;
         event.preventDefault();

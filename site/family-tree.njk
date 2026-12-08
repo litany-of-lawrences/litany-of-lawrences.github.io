@@ -10,13 +10,13 @@ permalink: /family-tree/
 
 {% block content %}
 <script type="application/json" id="familytree-data" data-pagefind-ignore>{{ familytree | dump | safe }}</script>
-<div class="tree-page" data-pagefind-ignore>
+<div class="tree-page" data-group-by="letter" data-pagefind-ignore>
   <div class="index-header">
     <h1 class="index-title">Family Tree</h1>
     <input type="text" id="tree-filter" placeholder="Filter names…" aria-label="Filter names" class="index-filter">
   </div>
   <p class="tree-hint">Choose a person to see their parents and children.</p>
-  <div class="index-letters" id="tree-letters"></div>
+  <nav class="index-letters" id="tree-nav" aria-label="Jump to letter"></nav>
   <div id="tree-groups"></div>
 </div>
 

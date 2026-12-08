@@ -33,6 +33,26 @@ describe("familytree.js helpers", () => {
       assert.equal(reverseNameOrder("Alexandre, James Henry III"), "James Henry Alexandre III");
     });
 
+    it("puts a comma-separated generation after the surname", () => {
+      const { reverseNameOrder } = require("../_data/familytree.js")._test;
+      assert.equal(reverseNameOrder("Caldwell, James Henry, Sr."), "James Henry Caldwell Sr.");
+    });
+
+    it("keeps a title such as 2nd Baronet after the full name", () => {
+      const { reverseNameOrder } = require("../_data/familytree.js")._test;
+      assert.equal(reverseNameOrder("Jones, Sir Lawrence, 2nd Baronet"), "Sir Lawrence Jones, 2nd Baronet");
+    });
+
+    it("moves Rev. in front of the given name", () => {
+      const { reverseNameOrder } = require("../_data/familytree.js")._test;
+      assert.equal(reverseNameOrder("Tupper, Henry Allen Jr, Rev."), "Rev. Henry Allen Tupper Jr");
+    });
+
+    it("ignores commas inside brackets", () => {
+      const { reverseNameOrder } = require("../_data/familytree.js")._test;
+      assert.equal(reverseNameOrder("Schenck, Anna (Anne, “Nancy”) Remsen"), "Anna (Anne, “Nancy”) Remsen Schenck");
+    });
+
     it("returns unchanged if no comma", () => {
       const { reverseNameOrder } = require("../_data/familytree.js")._test;
       assert.equal(reverseNameOrder("Marie Cipriant"), "Marie Cipriant");
@@ -169,7 +189,8 @@ describe("familytree.js full output", () => {
   it("node names are in natural order (Given Surname), not title order (Surname, Given)", () => {
     const { nodes } = require("../_data/familytree.js")();
     for (const n of nodes) {
-      assert.ok(!n.name.includes(","), `name should not contain comma: "${n.name}"`);
+      // "Jones, Sir Lawrence" is title order; "Sir Lawrence Jones, 2nd Baronet" is fine.
+      assert.ok(!/^[^\s,(]+,/.test(n.name), `name should not start with "Surname,": "${n.name}"`);
     }
   });
 

@@ -4,7 +4,6 @@ const path = require("path");
 const ARTICLES_DIR = path.join(__dirname, "../../articles");
 const DATES_RE = /\(\d{4}(?:[–\-]\d*)?\s*\)/;
 const PARENT_COUNT_WARNING_THRESHOLD = 3;
-const SUFFIX_RE_END = /\s+(Jr\.?|IV|III|II|V)$/i;
 const SUFFIX_RE_START = /^(Jr\.?|IV|III|II|V)\b/i;
 const SORT_SUFFIX_RE = /\s+(Jr\.?|Sr\.?|IV|III|II|V)$/i;
 const LINKED_RE = /\[([^\]]+)\]\(\/([^)/]+)\/\)/;
@@ -33,20 +32,49 @@ function normalizeJr(str) {
   return str.replace(/\bJr\./gi, "Jr");
 }
 
-function reverseNameOrder(titleAfterDatesStripped) {
-  // Input: "Surname, Given Name [Jr]" — output: "Given Name Surname [Jr]"
-  const commaIdx = titleAfterDatesStripped.indexOf(",");
-  if (commaIdx === -1) return titleAfterDatesStripped.trim();
-  const surname = titleAfterDatesStripped.slice(0, commaIdx).trim();
-  let given = titleAfterDatesStripped.slice(commaIdx + 1).trim();
-  // Extract trailing suffix (e.g. Jr, III) from the given part before reordering
-  const suffixMatch = given.match(SUFFIX_RE_END);
-  let suffix = "";
-  if (suffixMatch) {
-    suffix = " " + suffixMatch[1];
-    given = given.slice(0, suffixMatch.index).trim();
+// Honorifics that read before the given name: "Lawrence, Francis, Rev." → "Rev. Francis Lawrence".
+const PREFIX_TITLE_RE = /^(Rev|Dr|Hon|Capt|Col|Gen|Maj|Lt)\.?$/i;
+const GENERATION_RE = /^(Jr\.?|Sr\.?|IV|III|II|V)$/i;
+
+// Commas inside brackets belong to the name: "Schenck, Anna (Anne, “Nancy”) Remsen".
+function splitTopLevelCommas(text) {
+  const parts = [];
+  let depth = 0;
+  let start = 0;
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+    if (char === "(") depth++;
+    if (char === ")") depth = Math.max(0, depth - 1);
+    if (char !== "," || depth > 0) continue;
+    parts.push(text.slice(start, i).trim());
+    start = i + 1;
   }
-  return `${given} ${surname}${suffix}`;
+  parts.push(text.slice(start).trim());
+  return parts.filter(Boolean);
+}
+
+function reverseNameOrder(titleAfterDatesStripped) {
+  // "Surname, Given Name[ Jr][, Sr.][, Rev.][, 2nd Baronet]"
+  //   → "[Rev. ]Given Name Surname[ Jr][ Sr.][, 2nd Baronet]"
+  const [surname, given, ...extras] = splitTopLevelCommas(titleAfterDatesStripped);
+  if (!given) return titleAfterDatesStripped.trim();
+
+  const prefixes = [];
+  const suffixes = [];
+  const honours = [];
+  let core = given;
+  const suffixMatch = core.match(SORT_SUFFIX_RE);
+  if (suffixMatch) {
+    suffixes.push(suffixMatch[1]);
+    core = core.slice(0, suffixMatch.index).trim();
+  }
+  for (const extra of extras) {
+    if (PREFIX_TITLE_RE.test(extra)) prefixes.push(extra);
+    else if (GENERATION_RE.test(extra)) suffixes.push(extra);
+    else honours.push(extra);
+  }
+  const fullName = [...prefixes, core, surname, ...suffixes].join(" ");
+  return [fullName, ...honours].join(", ");
 }
 
 // "Given Name Surname [Jr]" → "Surname, Given Name [Jr]", for sorting people
