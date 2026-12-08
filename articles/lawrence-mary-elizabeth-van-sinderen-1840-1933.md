@@ -1,8 +1,11 @@
 # Lawrence, Mary Elizabeth Van Sinderen (1840–1933)
 
-**Parents:** Isaac Lawrence (1808–1862) and Julia A. M. Sturges (1811–1845).
-**Spouse:** George Gilchrist Martin (1832–1909).
-**Children:** Agnes Martin (1865–1900).
+**Parents:** Isaac Lawrence (1808–1862) and Julia A. M. Sturges (1811–1845). 
+
+**Spouse:** George Gilchrist Martin (1832–1909). 
+
+**Children:** Agnes Martin (1865–1900). 
+
 **Kinship:** Sixth cousin four times removed of the post–World War II Smith generation.
 
 Mary Elizabeth Van Sinderen Lawrence spent her early life in New York before settling in Washington, D.C., where she became known for her work in patriotic and lineage societies. She was a charter member of the National Society of the Daughters of Founders and Patriots of America, and was the founder and first Regent of the Emily Nelson Chapter of the Daughters of the American Revolution in Washington, D.C. She also served on various national committees of the D.A.R. during the society’s formative period, contributing to the development of its educational and historical initiatives.

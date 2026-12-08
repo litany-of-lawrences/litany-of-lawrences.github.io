@@ -2,13 +2,13 @@
 
 ![lawrence-mary-bowne-1830-1898](/images/lawrence-mary-bowne-1830-1898-1.jpeg)
 
-Mary Bowne Lawrence  (left), [Anna Louise Lawrence](/lawrence-anna-louise-1834-1908/) (right)
+*Mary Bowne Lawrence (left), [Anna Louise Lawrence](/lawrence-anna-louise-1834-1908/) (right)*
 
-**Parents: John Watson Lawrence (1800**–1888) and Mary King Lawrence Bowne (1808–1874).
+**Parents:** John Watson Lawrence (1800–1888) and Mary King Lawrence Bowne (1808–1874).
 
-**Spouse****:** **[Henry Augustine Bogert](/bogert-henry-augustine-1827-1905/)** **(1827**–1905).
+**Spouse**: [Henry Augustine Bogert](/bogert-henry-augustine-1827-1905/) (1827–1905).
 
-**Children:** **Mary “Minnie” Lawrence Bogert (1855**–1893), Henry Lawrence Bogert (1857–1933), John Lawrence Bogert (1857–1956), Emily Lawrence Bogert (1860–1864), Edward Ludlow Bogert (1862–1863), [Walter Lawrence](/lawrence-walter-1781-1872/) Bogert (1864–1959), James Lawrence Bogert (1867–1867), Marston Taylor Bogert (1868–1954), Francis Lawrence Bogert (1869–1869), Frances Lawrence Bogert (1870–1947), and Theodore Lawrence Bobert (1875–1947).
+**Children:** Mary “Minnie” Lawrence Bogert (1855–1893), Henry Lawrence Bogert (1857–1933), John Lawrence Bogert (1857–1956), Emily Lawrence Bogert (1860–1864), Edward Ludlow Bogert (1862–1863), [Walter Lawrence](/lawrence-walter-1781-1872/) Bogert (1864–1959), James Lawrence Bogert (1867–1867), Marston Taylor Bogert (1868–1954), Francis Lawrence Bogert (1869–1869), Frances Lawrence Bogert (1870–1947), and Theodore Lawrence Bobert (1875–1947).
 
 **Kinship:** Second cousin four times removed of the post-World War II Smith generation.
 

@@ -1,6 +1,6 @@
 # Lawrence, Thomas (1588/89–1624/25)
 
-**Parents:** — 
+**Parents:** unknown
 
 **Spouse:** Joane Antrobus (1592–1661)
 
