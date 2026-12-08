@@ -2,11 +2,13 @@
 
 ![zara-thomas-dewees-1951](/images/zara-thomas-dewees-1951-1.jpeg)
 
-**Parents:** [Michael Zara (1919–2006)](/zara-michael-1919-2006/) and Mathilde Marie Alexandre (1921–2009). **Twin Sister:** Mathilde Marie (“Tia”) Zara (1951– ).
+**Parents:** [Michael Zara (1919–2006)](/zara-michael-1919-2006/) and Mathilde Marie Alexandre (1921–2009). 
+
+**Twin Sister:** Mathilde Marie (“Tia”) Zara (1951– ).
 
 **Spouse:** Marie Washington Borie (1952- ).
 
-**Children**: Cameron Zara (1980- ), Eliza Stwart Zara (1983- ). 
+**Children**: Cameron Zara (1980- ), Eliza Stwart Zara (1983- ).
 
 **Kinship:** Second cousin of the post–World War II Smith generation.
 
