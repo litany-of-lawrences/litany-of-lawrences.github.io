@@ -1,11 +1,10 @@
 # Hyde, François Tonetti (1932–2012)
 
-![hyde-françois-tonetti-1932-2012](/images/hyde-françois-tonetti-1932-2012-1.png)
+![hyde-françois-tonetti-1932-2012](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fhyde-fran%C3%A7ois-tonetti-1932-2012-1.png)**Parents:** Robert McKee Hyde (1900–1969) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/).
 
-**Parents:** Robert McKee Hyde (1900–1969) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/).
-**Spouses:** **(1)** Elizabeth Joyce Walden (1934–1992; (2) Joyce Burnett  Kirkwood (1931–2021)
+ **Spouses: (1)** Elizabeth Joyce Walden (1934–1992; (2) Joyce Burnett Kirkwood (1931–2021)
 
-**Children:** With Elizabeth Joyce Walden: [Joanna Gilman Hyde (1961– )](/hyde-joanna-gilman-1961/), [Howard Talbot Walden Hyde (1962–2007)](/hyde-howard-talbot-walden-1962-2007/); with Joyce Burnett Lirkwood: Lydia Hyde (1970–  ).
+**Children:** With Elizabeth Joyce Walden: [Joanna Gilman Hyde (1961– )](/hyde-joanna-gilman-1961/), [Howard Talbot Walden Hyde (1962–2007)](/hyde-howard-talbot-walden-1962-2007/); with Joyce Burnett Lirkwood: Lydia Hyde (1970– ).
 
 **Kinship:** Fifth cousin once removed of the post–WWII Smith generation.
 
