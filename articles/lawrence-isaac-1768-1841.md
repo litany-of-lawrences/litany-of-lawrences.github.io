@@ -2,9 +2,12 @@
 
 ![lawrence-isaac-1768-1841](/images/lawrence-isaac-1768-1841-1.jpeg)
 
-**Parents:** William Lawrence (1729–1794) and Anne Brinkerhoff (1733–1770)
-**Spouse:** Cornelia Beach (1777–1857)
-**Children:** [William Beach Lawrence (1800–1881)](/lawrence-william-beach-1800-1881/), Cornelia Ann Lawrence (1802–1874), Harriet Lawrence (1804–1889), Isaphene Catherine Lawrence (1806–1868), Julia Beach Lawrence (1809–1870), and Hannah Eugenia Lawrence (1815–1844)
+**Parents:** William Lawrence (1729–1794) and Anne Brinkerhoff (1733–1770) 
+
+**Spouse:** Cornelia Beach (1777–1857) 
+
+**Children:** [William Beach Lawrence (1800–1881)](/lawrence-william-beach-1800-1881/), Cornelia Ann Lawrence (1802–1874), Harriet Lawrence (1804–1889), Isaphene Catherine Lawrence (1806–1868), Julia Beach Lawrence (1809–1870), and Hannah Eugenia Lawrence (1815–1844) 
+
 **Kinship:** fourth cousin six times removed of the post–World War II Smith generation
 
 **Early Life and Education**
