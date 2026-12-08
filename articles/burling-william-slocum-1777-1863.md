@@ -1,16 +1,12 @@
 # Burling, William Slocum (1777–1863)
 
-![burling-william-slocum-1777-1863](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fburling-william-slocum-1777-1863-1.png)**Parents:** Thomas Burling (1746–1841) and Susanna Carter (1749–1831).
+![burling-william-slocum-1777-1863](/images/burling-william-slocum-1777-1863-1.png)
 
-<<<<<<< HEAD
-**Spouse:** Elizabeth Earle (1778–1861). 
-=======
 **Parents:** Thomas Burling (1746–1841) and Susanna Carter (1749–1831).
-**Spouse:** Elizabeth Earle (1778–1861).
-**Children:** Mary Lawrence Burling (1801–1877), and Joseph Burling (1815–1857)
->>>>>>> 07cc33684518d923f70c73ea98aabcdc6ddae7a2
 
-**Children:** [Mary Lawrence](/lawrence-mary-1640-1704/) Burling (1801–1877), and Joseph Burling (1815–1857).
+**Spouse:** Elizabeth Earle (1778–1861). 
+
+**Children:** Mary Lawrence Burling (1801–1877), and Joseph Burling (1815–1857).
 
 **Kinship:** The sixth great-granduncle of the post–World War II Smith generation.
 

@@ -1,6 +1,8 @@
 # Schieffelin, George Richard (1836–1910)
 
-![schieffelin-george-richard-1836-1910](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-george-richard-1836-1910-1.jpeg)**Congressman**
+![schieffelin-george-richard-1836-1910](/images/schieffelin-george-richard-1836-1910-1.jpeg)
+
+**Congressman**
 
 **Parents:** [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1889) and Margaret Helen McKay (1813–1892).
 

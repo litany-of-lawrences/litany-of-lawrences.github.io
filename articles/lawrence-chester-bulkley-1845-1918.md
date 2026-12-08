@@ -1,6 +1,8 @@
 # Lawrence, Chester Bulkley (1845–1918)
 
-![lawrence-chester-bulkley-1845-1918](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-chester-bulkley-1845-1918-1.png)**Parents:** Effingham Nicoll Lawrence (1815–1892) and Margaret Clendenning Bulkley (1816–1897). 
+![lawrence-chester-bulkley-1845-1918](/images/lawrence-chester-bulkley-1845-1918-1.png)
+
+**Parents:** Effingham Nicoll Lawrence (1815–1892) and Margaret Clendenning Bulkley (1816–1897). 
 
 **Spouse:** Kate Covell Peters (1846–1922). 
 
@@ -12,7 +14,9 @@
 
 Chester Bulkley Lawrence was born in 1845 into the Lawrence family of New York. His father, [Effingham Nicoll Lawrence](/lawrence-effingham-nicoll-1887-1963/), established a substantial warehousing business in the city during a period of rapid commercial growth. Chester was raised in a family that combined both old New York lineage with active mercantile enterprise.
 
-![lawrence-chester-bulkley-1845-1918](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-chester-bulkley-1845-1918-2.png)**Career**
+![lawrence-chester-bulkley-1845-1918](/images/lawrence-chester-bulkley-1845-1918-2.png)
+
+**Career**
 
 Upon his father’s death, Chester became the senior partner of the family’s warehousing firm. The business served the expanding shipping and commercial needs of New York in the late nineteenth century, when warehousing and storage facilities played an increasingly important role in trade and logistics.
 

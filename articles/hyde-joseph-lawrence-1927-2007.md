@@ -1,6 +1,8 @@
 # Hyde, Joseph Lawrence (1927–2007)
 
-![hyde-joseph-lawrence-1927-2007](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fhyde-joseph-lawrence-1927-2007-1.jpeg)**Parents:** [Robert “Bobby” McKee Hyde (1900–1969)](/hyde-robert-bobby-mckee-1900-1969/) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/). 
+![hyde-joseph-lawrence-1927-2007](/images/hyde-joseph-lawrence-1927-2007-1.jpeg)
+
+**Parents:** [Robert “Bobby” McKee Hyde (1900–1969)](/hyde-robert-bobby-mckee-1900-1969/) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/). 
 
 **Spouse:** Abigail Wrenn (1936– ). 
 

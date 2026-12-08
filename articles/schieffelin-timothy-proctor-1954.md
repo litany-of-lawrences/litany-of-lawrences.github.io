@@ -1,6 +1,8 @@
 # Schieffelin, Timothy Proctor (1954– )
 
-![schieffelin-timothy-proctor-1954](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-timothy-proctor-1954-1.jpeg)**Parents:** [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) III (1922–1989) and Joy Williams Proctor (1923–2001). 
+![schieffelin-timothy-proctor-1954](/images/schieffelin-timothy-proctor-1954-1.jpeg)
+
+**Parents:** [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) III (1922–1989) and Joy Williams Proctor (1923–2001). 
 
 **Spouses:** (1) Kimberly Ann Thomas; (2) Susan Elizabeth Utley.
 

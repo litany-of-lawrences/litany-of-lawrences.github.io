@@ -2,7 +2,9 @@
 
 *Engineer and Imperial Advisor in China*
 
-![kennedy-walter-truesdale-1861-1924](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-walter-truesdale-1861-1924-1.png)**Parents:** Thomas Walker Kennedy (1824–1896) and Margaret Truesdale (1824–1907). 
+![kennedy-walter-truesdale-1861-1924](/images/kennedy-walter-truesdale-1861-1924-1.png)
+
+**Parents:** Thomas Walker Kennedy (1824–1896) and Margaret Truesdale (1824–1907). 
 
 **Married:** Mary Anne McCutcheon (1854–1922). 
 

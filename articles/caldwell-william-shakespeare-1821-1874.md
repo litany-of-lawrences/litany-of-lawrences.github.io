@@ -1,6 +1,8 @@
 # Caldwell, William Shakespeare (1821–1874)
 
-![caldwell-william-shakespeare-1821-1874](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-william-shakespeare-1821-1874-1.png)**Parents:** [James Henry Caldwell](/caldwell-james-henry-1865-1931/), the actor (1793–1863), and Maria Carter Hall (1790–1859). 
+![caldwell-william-shakespeare-1821-1874](/images/caldwell-william-shakespeare-1821-1874-1.png)
+
+**Parents:** [James Henry Caldwell](/caldwell-james-henry-1865-1931/), the actor (1793–1863), and Maria Carter Hall (1790–1859). 
 
 **Married:** Mary Elizabeth Grayson Breckenridge (1833–1867), of the Kentucky Breckenridge family. 
 
@@ -28,6 +30,8 @@ Though raised Protestant, William Caldwell was not hostile to Catholicism. His w
 
 Before his death, Caldwell entrusted the care and education of his two young daughters to Irish Catholic acquaintances he had met in New York. These guardians, in turn, placed the girls under the spiritual direction of the thirty-two-year-old Father John Lancaster Spalding, nephew of Archbishop Martin Spalding of Baltimore. At the time, Mary Gwendolin was eleven and Mary Elizabeth nine—a decision that would later have momentous and tragic consequences for the Caldwell family.
 
-![caldwell-william-shakespeare-1821-1874](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-william-shakespeare-1821-1874-2.jpeg)**Legacy**
+![caldwell-william-shakespeare-1821-1874](/images/caldwell-william-shakespeare-1821-1874-2.jpeg)
+
+**Legacy**
 
 William Shakespeare Caldwell’s wealth and pious intentions laid the foundation for one of the most striking episodes in American Catholic history: the philanthropic rise—and later disillusionment—of his two daughters, whose fortunes endowed the Catholic University of America. His name endures in the hospital he founded in Louisville and in the enduring if troubled legacy of the Caldwell sisters’ benefactions to the Church.

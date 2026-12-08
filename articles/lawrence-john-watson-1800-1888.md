@@ -2,7 +2,9 @@
 
 U.S. Congressman
 
-![lawrence-john-watson-1800-1888](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-john-watson-1800-1888-1.jpeg)**Parents:** [Effingham Lawrence (1760–1800)](/lawrence-effingham-1760-1800/) and Elizabeth Watson (1763–1852). 
+![lawrence-john-watson-1800-1888](/images/lawrence-john-watson-1800-1888-1.jpeg)
+
+**Parents:** [Effingham Lawrence (1760–1800)](/lawrence-effingham-1760-1800/) and Elizabeth Watson (1763–1852). 
 
 **Spouse:** Mary King Bowne (1808–1874), daughter of Walter Bowne, Mayor of New York City. 
 

@@ -1,6 +1,8 @@
 # Schieffelin, William Henry (1836–1895)
 
-![schieffelin-william-henry-1836-1895](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-william-henry-1836-1895-1.png)**Parents:** [Samuel Bradhurst Schieffelin (1811–1900)](/schieffelin-samuel-bradhurst-1811-1900/) and Lucretia Hazard (1815–1847). 
+![schieffelin-william-henry-1836-1895](/images/schieffelin-william-henry-1836-1895-1.png)
+
+**Parents:** [Samuel Bradhurst Schieffelin (1811–1900)](/schieffelin-samuel-bradhurst-1811-1900/) and Lucretia Hazard (1815–1847). 
 
 **Married:** Mary Jay (1845–1916), daughter of John Jay (1800–1858) and Eleanor Kingsland Field (1819–1872). 
 

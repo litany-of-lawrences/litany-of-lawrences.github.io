@@ -1,6 +1,8 @@
 # Caldwell, James Henry (1865–1931)
 
-![caldwell-james-henry-1865-1931](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-james-henry-1865-1931-1.jpeg)**Parents:** Edward Holland Caldwell (1844–1872) and Caroline Amelia Shields (1856–1934). 
+![caldwell-james-henry-1865-1931](/images/caldwell-james-henry-1865-1931-1.jpeg)
+
+**Parents:** Edward Holland Caldwell (1844–1872) and Caroline Amelia Shields (1856–1934). 
 
 **Married:** Marguerite Josephine Christie (1865–1919). 
 

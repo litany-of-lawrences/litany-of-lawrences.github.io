@@ -2,7 +2,9 @@
 
 Brigadier General, New York State Infantry
 
-![schieffelin-richard-lawrence-1801-1889](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-richard-lawrence-1801-1889-1.png)**Parents:** [Jacob Schieffelin](/schieffelin-jacob-1757-1835/) II (1757–1835) and [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/). 
+![schieffelin-richard-lawrence-1801-1889](/images/schieffelin-richard-lawrence-1801-1889-1.png)
+
+**Parents:** [Jacob Schieffelin](/schieffelin-jacob-1757-1835/) II (1757–1835) and [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/). 
 
 **Spouse:** Margaret Helen McKay (1813–1892).
 

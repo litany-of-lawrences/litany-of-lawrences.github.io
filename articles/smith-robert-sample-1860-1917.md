@@ -1,6 +1,8 @@
 # Smith, Robert Sample (1860–1917)
 
-![smith-robert-sample-1860-1917](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsmith-robert-sample-1860-1917-1.png)**Parents:** Robert J. Smith (1810-1870) and Sarah Ann Crawford (1822-1890).
+![smith-robert-sample-1860-1917](/images/smith-robert-sample-1860-1917-1.png)
+
+**Parents:** Robert J. Smith (1810-1870) and Sarah Ann Crawford (1822-1890).
 
 **Spouse:** Anna Marietta Templeton (1864-1920). 
 

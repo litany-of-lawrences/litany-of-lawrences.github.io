@@ -1,6 +1,8 @@
 # Lawrence, Ruth Woodhull (1866–1956)
 
-![lawrence-ruth-woodhull-1866-1956](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-ruth-woodhull-1866-1956-1.jpeg)**Parents:** [Abraham Riker Lawrence (1832–1917)](/lawrence-abraham-riker-1832-1917/) and Eliza Miner (1838–1915) 
+![lawrence-ruth-woodhull-1866-1956](/images/lawrence-ruth-woodhull-1866-1956-1.jpeg)
+
+**Parents:** [Abraham Riker Lawrence (1832–1917)](/lawrence-abraham-riker-1832-1917/) and Eliza Miner (1838–1915) 
 
 **Spouse:** None recorded.
 

@@ -1,6 +1,8 @@
 # Forest Hill
 
-![forest-hill](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fforest-hill-1.jpeg)**Location:** near present 133rd St and Riverside Drive, Manhattan, New York.
+![forest-hill](/images/forest-hill-1.jpeg)
+
+**Location:** near present 133rd St and Riverside Drive, Manhattan, New York.
 
 **Built:** early nineteenth century.
 

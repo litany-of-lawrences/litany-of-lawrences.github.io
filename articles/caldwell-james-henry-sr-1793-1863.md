@@ -2,7 +2,9 @@
 
 **The Actor**
 
-![caldwell-james-henry-sr-1793-1863](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-james-henry-sr-1793-1863-1.png)**Parents:** Edward Henry Caldwell (1759–1802) and Margaret Bolton (1769–1857). 
+![caldwell-james-henry-sr-1793-1863](/images/caldwell-james-henry-sr-1793-1863-1.png)
+
+**Parents:** Edward Henry Caldwell (1759–1802) and Margaret Bolton (1769–1857). 
 
 **Married:** (1) Maria Carter Hall Wormeley (1790–1859); (2) Josephine Rowe (1829–1857). 
 

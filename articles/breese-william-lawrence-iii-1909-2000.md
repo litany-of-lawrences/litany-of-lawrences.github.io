@@ -1,14 +1,11 @@
 # Breese, William Lawrence III (1909–2000)
 
-![breese-william-lawrence-iii-1909-2000](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreese-william-lawrence-iii-1909-2000-1.png)**Parents:** [William Lawrence](/lawrence-william-1776-1848/) Breese II (1882–1915) and Julia Kean Fish (1884–1960).
+![breese-william-lawrence-iii-1909-2000](/images/breese-william-lawrence-iii-1909-2000-1.png)
+
+**Parents:** William Lawrence Breese II (1882–1915) and Julia Kean Fish (1884–1960).
 
  **Spouse:** Nora Magee (1915–1980). 
 
-<<<<<<< HEAD
-=======
-**Parents:** William Lawrence Breese II (1882–1915) and Julia Kean Fish (1884–1960).
-**Spouse:** Nora Magee (1915–1980).
->>>>>>> 07cc33684518d923f70c73ea98aabcdc6ddae7a2
 **Children:** Belinda Lawrence Breese (1941–), Peter Allan Breese (1946–), and Penelope Breese (1950–).
 
  **Kinship:** Seventh cousin twice removed of the post–World War II Smith generation.

@@ -1,6 +1,8 @@
 # Cliffside
 
-![cliffside](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcliffside-1.jpeg)**Location:** 24 Lawrence Lane, Palisades, New York.
+![cliffside](/images/cliffside-1.jpeg)
+
+**Location:** 24 Lawrence Lane, Palisades, New York.
 
 **Built:** 1876.
 
@@ -14,7 +16,9 @@ Josiah Cleveland Cady (1837–1919) was a leading New York City architect of the
 
 Cliffside is a substantial two-story, L-shaped stone country house designed in the Flemish Colonial Revival style. Built of random rubble stone, the house is capped by a steep cross-gambrel roof punctuated by dormers and multiple tall stone chimneys, giving it a strong vertical profile when viewed against the wooded Palisades. A one-story wraparound verandah with balustrades extends along the principal elevations, mediating between the interior rooms and the surrounding landscape. The composition emphasizes solidity and picturesque massing rather than strict symmetry, with carefully varied rooflines and fenestration. Sited high above the Hudson River, the house commands long views across the water toward Dobbs Ferry and the eastern shore.
 
-![cliffside](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcliffside-2.png)The estate’s landscape features a park-like setting with original plantings from 1876, including specimen trees imported by owner Henry Effingham Lawrence, an amateur horticulturist, who collaborated with neighbor Winthrop S. Gilman, Jr., to introduce rare varieties from Europe and the Orient, often planted in symmetrical pairs to frame vistas and define the grounds.
+![cliffside](/images/cliffside-2.png)
+
+The estate’s landscape features a park-like setting with original plantings from 1876, including specimen trees imported by owner Henry Effingham Lawrence, an amateur horticulturist, who collaborated with neighbor Winthrop S. Gilman, Jr., to introduce rare varieties from Europe and the Orient, often planted in symmetrical pairs to frame vistas and define the grounds.
 
 **Interior Description**
 

@@ -6,7 +6,9 @@
 
 **Architect**: Robert Henderson Robertson.
 
-![breeses-the](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbreeses-the-1.jpeg)**Architect**
+![breeses-the](/images/breeses-the-1.jpeg)
+
+**Architect**
 
 Robert Henderson Robertson (April 29, 1849 – June 3, 1919) was a prominent American architect based in New York City, celebrated for his versatile designs spanning Gilded Age residences, churches, institutional buildings, and pioneering early steel-frame skyscrapers. Born in Philadelphia to Scottish parents, he was educated partly in Scotland before graduating from Rutgers College in 1869. After early partnerships (including with William Appleton Potter), he established his own practice and became known for robust, often Romanesque-inspired brownstone work in the 1880s, as well as later contributions to tall commercial structures in Manhattan. Among his notable commissions was The Breezes (1887), the Tudor Revival mansion in Tuxedo Park for [James Lawrence Breese](/breese-james-lawrence-1854-1934/), showcasing his skill in elegant country estates amid the era's elite enclaves.
 

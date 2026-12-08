@@ -1,6 +1,8 @@
 # Speyer, Vivian Claire (1907–2001)
 
-![speyer-vivian-claire-1907-2001](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fspeyer-vivian-claire-1907-2001-1.png)**Parents:** [Sir Edgar Speyer (1862–1932)](/speyer-sir-edgar-1862-1932/) and Leonora von Stosch (1872–1956) 
+![speyer-vivian-claire-1907-2001](/images/speyer-vivian-claire-1907-2001-1.png)
+
+**Parents:** [Sir Edgar Speyer (1862–1932)](/speyer-sir-edgar-1862-1932/) and Leonora von Stosch (1872–1956) 
 
 **Spouse:** John Cecil Currie (1902–1973) 
 

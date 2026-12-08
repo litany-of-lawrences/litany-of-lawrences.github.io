@@ -1,17 +1,11 @@
 # Lawrence, William Thomas (1817–1893)
 
-<<<<<<< HEAD
-**Parents:** [John Lawrence](/lawrence-john-1618-1699/) Lawrence (1785–1849) and Sarah Augusta Smith (1784–1877). 
+**Parents:** [John Lawrence Lawrence (1785–1849)](/lawrence-john-lawrence-1785-1849/) and Sarah Augusta Smith (1784–1877). 
 
 **Spouse:** Sophie Clinch Tilley (1832–1894). 
 
 **Children:** Sarah Lawrence (1854–1857); Sophia St. Germain Lawrence (1858– ); Alice Montgomery Lawrence (1863–1895); and Margaret Woodhull Lawrence (1866– ). 
 
-=======
-**Parents:** [John Lawrence Lawrence (1785–1849)](/lawrence-john-lawrence-1785-1849/) and Sarah Augusta Smith (1784–1877).
-**Spouse:** Sophie Clinch Tilley (1832–1894).
-**Children:** Sarah Lawrence (1854–1857); Sophia St. Germain Lawrence (1858– ); Alice Montgomery Lawrence (1863–1895); and Margaret Woodhull Lawrence (1866– ).
->>>>>>> 07cc33684518d923f70c73ea98aabcdc6ddae7a2
 **Kinship:** Fifth cousin five times removed of the post–World War II Smith generation.
 
 **Early Life and Family Background**

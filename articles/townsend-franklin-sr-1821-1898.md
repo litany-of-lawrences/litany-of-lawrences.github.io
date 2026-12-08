@@ -2,7 +2,9 @@
 
 *Adjutant General & Mayor of Albany*
 
-![townsend-franklin-sr-1821-1898](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Ftownsend-franklin-sr-1821-1898-1.png)**Parents:** Isaiah Townsend (1777–1833) and his cousin [Hannah Townsend (1784–1854)](/townsend-hannah-1784-1854/). 
+![townsend-franklin-sr-1821-1898](/images/townsend-franklin-sr-1821-1898-1.png)
+
+**Parents:** Isaiah Townsend (1777–1833) and his cousin [Hannah Townsend (1784–1854)](/townsend-hannah-1784-1854/). 
 
 **Married:** Anne Josephine King (1832–1886). 
 

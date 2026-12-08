@@ -1,6 +1,8 @@
 # Lawrence, Sarah Ray “Dimple” (1884–1902)
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-1.png)**Parents:** [John Smith Lawrence](/lawrence-john-smith-1818-1880/) II (1860–1903) and Sarah Ray Wynn (1864–1904).
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-1.png)
+
+**Parents:** [John Smith Lawrence](/lawrence-john-smith-1818-1880/) II (1860–1903) and Sarah Ray Wynn (1864–1904).
 
 **Kinship**: the seventh cousin three times removed of the post-World War II Smith generation.
 
@@ -14,19 +16,33 @@ Her somewhat mysterious death led to a newspaper feeding frenzy and several thou
 
 **Criminis personae**
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-2.png)**Sarah Ray “Dimple” Lawrence**, 17. She was described as an “heiress,” and at home on the water. Her father at the trial said she was a good swimmer, although others said she could not swim.
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-2.png)
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-3.png)**Clarence T. Foster**, 23, lived in Center Moriches and in Good Ground in the summers. He was short, muscular, and dark, and an expert waterman, During the summers he sailed the house boats of local hotels. He was so expert that he was not allowed to compete in amateur yachting contests. He was a station agent and hotel clerk at Good Ground. He married Lelia Penney in March, 1902, over the strenuous objections of his bride’s parents.
+**Sarah Ray “Dimple” Lawrence**, 17. She was described as an “heiress,” and at home on the water. Her father at the trial said she was a good swimmer, although others said she could not swim.
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-4.png)![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-5.png)**Louis A. Disbrow** 25, was also “wealthy” but came from a non–old–money background. His father was a Fulton Market meat dealer and later a fertilizer manufacturer. He summered in Good Ground. There he met the sisters Edna and Jessie Evertt, whose father kept a livery stable in Jamaica. Around 1898 he married Jessie, who was then 15 years old. Disbrow had been working as a bookkeeper for Swift and Co., but quit his job when the couple went to live with her parents. They were soon separated when his father–in–law insisted that Disbrow find a job. Before he left the Everett household, he had an altercation with another man about his wife and shot the man in the arm. He spent summers in Good Ground, and he and his brothers raced bicycles on the Long Island roads.
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-3.png)
+
+**Clarence T. Foster**, 23, lived in Center Moriches and in Good Ground in the summers. He was short, muscular, and dark, and an expert waterman, During the summers he sailed the house boats of local hotels. He was so expert that he was not allowed to compete in amateur yachting contests. He was a station agent and hotel clerk at Good Ground. He married Lelia Penney in March, 1902, over the strenuous objections of his bride’s parents.
+
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-4.png)
+
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-5.png)
+
+**Louis A. Disbrow** 25, was also “wealthy” but came from a non–old–money background. His father was a Fulton Market meat dealer and later a fertilizer manufacturer. He summered in Good Ground. There he met the sisters Edna and Jessie Evertt, whose father kept a livery stable in Jamaica. Around 1898 he married Jessie, who was then 15 years old. Disbrow had been working as a bookkeeper for Swift and Co., but quit his job when the couple went to live with her parents. They were soon separated when his father–in–law insisted that Disbrow find a job. Before he left the Everett household, he had an altercation with another man about his wife and shot the man in the arm. He spent summers in Good Ground, and he and his brothers raced bicycles on the Long Island roads.
 
 **Dr. John Nugent**, Coroner in Good Ground
 
 **Livingston Smith**, District Attorney for Southhampton
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-6.png)**Rowland Miles**, a political rival of Livingston Smith and the attorney for the accused Louis Disbrow
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-6.png)
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-7.png)![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-8.png)The Vicinity of the Two Deaths
+**Rowland Miles**, a political rival of Livingston Smith and the attorney for the accused Louis Disbrow
+
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-7.png)
+
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-8.png)
+
+The Vicinity of the Two Deaths
 
 **Chronology**
 
@@ -154,7 +170,9 @@ Disbrow left town and behaved very strangely for several days.
 
 There was testimony about the fight on land but no eyewitness testimony about what happened afterwards.
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-9.png)Disbrow in court
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-9.png)
+
+Disbrow in court
 
 The defense responded:
 
@@ -186,7 +204,9 @@ April 1, 1903. [John Smith Lawrence](/lawrence-john-smith-1818-1880/) II, the fa
 
 August 8, 1903. The widow of Clarence Foster, Lilia Belle Penny Foster, married George B. Brown in Bellport, Long Island.
 
-![lawrence-sarah-ray-dimple-1884-1902](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-sarah-ray-dimple-1884-1902-10.jpeg)December 17, 1904. Mrs. [John Smith Lawrence](/lawrence-john-smith-1818-1880/) (Sarah Ray Wynn), age 40, died in Philadelphia.
+![lawrence-sarah-ray-dimple-1884-1902](/images/lawrence-sarah-ray-dimple-1884-1902-10.jpeg)
+
+December 17, 1904. Mrs. [John Smith Lawrence](/lawrence-john-smith-1818-1880/) (Sarah Ray Wynn), age 40, died in Philadelphia.
 
 Louis Disbrow (1876–1939) after the trial was hired as a chauffeur mechanic for Joan Newton Cuneo, a race car driver. Disbrow became a professional race car driver and raced in four Indianapolis 500s. He married Mary Meighan and died at the age of 62 in 1939.
 

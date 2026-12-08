@@ -2,7 +2,9 @@
 
 *Congressman*
 
-![kennedy-james-1853-1928](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-james-1853-1928-1.png)**Parents:** Thomas Walker Kennedy (1824–1896) and Margaret Truesdale (1824–1907).
+![kennedy-james-1853-1928](/images/kennedy-james-1853-1928-1.png)
+
+**Parents:** Thomas Walker Kennedy (1824–1896) and Margaret Truesdale (1824–1907).
 
 **Married:** Phoebe Jane Irwin (1860–1923).
 

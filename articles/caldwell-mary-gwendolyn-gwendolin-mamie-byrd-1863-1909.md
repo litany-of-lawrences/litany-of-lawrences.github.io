@@ -44,6 +44,8 @@ As the initiating benefactor of The Catholic University of America, Caldwell pla
 
 She and her sister both renounced the Catholic Church. The Caldwell sisters were buried in a secular cemetery, not in their father’s grave in the Catholic cemetery in Louisville. On their monument stands the inscription: You shall know the truth, and the truth shall set you free.
 
-![caldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fcaldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909-1.jpeg)The monument was restored with funds from the Catholic University of America.
+![caldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909](/images/caldwell-mary-gwendolyn-gwendolin-mamie-byrd-1863-1909-1.jpeg)
+
+The monument was restored with funds from the Catholic University of America.
 
 ---

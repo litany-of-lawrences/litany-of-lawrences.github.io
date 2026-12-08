@@ -2,7 +2,9 @@
 
 *Doctor of Medicine*
 
-![townsend-peter-solomon-1795-1849](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Ftownsend-peter-solomon-1795-1849-1.png)**Parents:** Samuel Townsend (1746-1811) ) and Anne Hawkhurst Townsend (1761–1823). 
+![townsend-peter-solomon-1795-1849](/images/townsend-peter-solomon-1795-1849-1.png)
+
+**Parents:** Samuel Townsend (1746-1811) ) and Anne Hawkhurst Townsend (1761–1823). 
 
 **Married:** Adaline Emma Dunham (1808–1882).
 

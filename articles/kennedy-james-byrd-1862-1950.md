@@ -2,7 +2,9 @@
 
 *Judge*
 
-![kennedy-james-byrd-1862-1950](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-james-byrd-1862-1950-1.png)**Parents:** John Reid Kennedy (1821–1869) and Elizabeth Byrd (also Bird). 
+![kennedy-james-byrd-1862-1950](/images/kennedy-james-byrd-1862-1950-1.png)
+
+**Parents:** John Reid Kennedy (1821–1869) and Elizabeth Byrd (also Bird). 
 
 **Married:** (1.) Roxanna Rice (1860–1896); (2.) Mary Swift Young (1872–1959).
 

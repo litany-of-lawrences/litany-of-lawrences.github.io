@@ -1,6 +1,8 @@
 # Schieffelin, Samuel Bradhurst (1811–1900)
 
-![schieffelin-samuel-bradhurst-1811-1900](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-samuel-bradhurst-1811-1900-1.png)**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872). 
+![schieffelin-samuel-bradhurst-1811-1900](/images/schieffelin-samuel-bradhurst-1811-1900-1.png)
+
+**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872). 
 
 **Spouse:** Lucretia Holmes Hazard (1816–1899).
 

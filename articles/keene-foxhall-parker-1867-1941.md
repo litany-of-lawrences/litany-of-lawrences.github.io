@@ -2,7 +2,9 @@
 
 *The Last Gentleman Athlete*
 
-![keene-foxhall-parker-1867-1941](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkeene-foxhall-parker-1867-1941-1.png)**Parents:** [James Robert Keene (1838–1913)](/keene-james-robert-1838-1913/) and Sara Joy Daingerfield (1830–1916). 
+![keene-foxhall-parker-1867-1941](/images/keene-foxhall-parker-1867-1941-1.png)
+
+**Parents:** [James Robert Keene (1838–1913)](/keene-james-robert-1838-1913/) and Sara Joy Daingerfield (1830–1916). 
 
 **Married:** [Mary Lawrence (1860–1942)](/lawrence-mary-1860-1942/). 
 
@@ -84,8 +86,12 @@ He died in 1941, leaving behind no descendants but an enduring legend—of coura
 
 On a March evening 86 years later, Taylor and Laura Pickett, the current owners of Foxhall Farm— now called Andor Farm— celebrated the 2006 race by throwing a party that sought to replicate Keene’s inaugural festivity.
 
-![keene-foxhall-parker-1867-1941](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkeene-foxhall-parker-1867-1941-2.jpeg)Laura Pickett called on Brian Boston, executive chef at The Milton Inn, and Carol Westerlund, owner of Larkspur Floral Design, to create a glamorous, Gatsby-esque atmosphere that would allow guests to “walk up the path and through the door and feel that they were back in the 1920s,” says Westerlund, who bedecked the Pickett home with roses, carnations and calla lilies. Female guests were given gardenia corsages at the door, while male guests donned white carnations. “It was a decadent time. We were trying to convey that,” says Boston, who baked a Lady Baltimore cake, among other fare, for the occasion. The original sterling silver Foxhall Cup was on display next to a photo album illustrating the history of the race.
+![keene-foxhall-parker-1867-1941](/images/keene-foxhall-parker-1867-1941-2.jpeg)
 
-![keene-foxhall-parker-1867-1941](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkeene-foxhall-parker-1867-1941-3.jpeg)*Full Tilt: The Sporting Memoirs of Foxhall Keene.*
+Laura Pickett called on Brian Boston, executive chef at The Milton Inn, and Carol Westerlund, owner of Larkspur Floral Design, to create a glamorous, Gatsby-esque atmosphere that would allow guests to “walk up the path and through the door and feel that they were back in the 1920s,” says Westerlund, who bedecked the Pickett home with roses, carnations and calla lilies. Female guests were given gardenia corsages at the door, while male guests donned white carnations. “It was a decadent time. We were trying to convey that,” says Boston, who baked a Lady Baltimore cake, among other fare, for the occasion. The original sterling silver Foxhall Cup was on display next to a photo album illustrating the history of the race.
+
+![keene-foxhall-parker-1867-1941](/images/keene-foxhall-parker-1867-1941-3.jpeg)
+
+*Full Tilt: The Sporting Memoirs of Foxhall Keene.*
 
 The Derrydale Press, 1938.

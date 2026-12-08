@@ -1,6 +1,8 @@
 # Schieffelin, Julia Florence (1869–1963)
 
-![schieffelin-julia-florence-1869-1963](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-julia-florence-1869-1963-1.png)**Parents:** [George Richard Schieffelin (1836–1910)](/schieffelin-george-richard-1836-1910/) and Julia Matilda Delaplaine (1851–1925). 
+![schieffelin-julia-florence-1869-1963](/images/schieffelin-julia-florence-1869-1963-1.png)
+
+**Parents:** [George Richard Schieffelin (1836–1910)](/schieffelin-george-richard-1836-1910/) and Julia Matilda Delaplaine (1851–1925). 
 
 **Spouse:** Joseph Bruce Ismay (1862–1937). 
 

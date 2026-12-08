@@ -1,6 +1,8 @@
 # Hyde, Anne Gale “Angy” (1926–2015)
 
-![hyde-anne-gale-angy-1926-2015](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fhyde-anne-gale-angy-1926-2015-1.jpeg)**Parents:** Robert McKee Hyde (1900–1969) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/). 
+![hyde-anne-gale-angy-1926-2015](/images/hyde-anne-gale-angy-1926-2015-1.jpeg)
+
+**Parents:** Robert McKee Hyde (1900–1969) and [Lydia Lawrence Tonetti (1904–1943)](/tonetti-lydia-lawrence-1904-1943/). 
 
 **Spouse:** Filip Lloyd Bjorklund (1927-1973). 
 

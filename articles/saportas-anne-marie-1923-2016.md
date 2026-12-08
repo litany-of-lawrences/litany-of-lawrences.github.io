@@ -16,11 +16,17 @@ Her wartime marriage to Lt. Allen Thomas Sturges entangled her in a double-bigam
 
 Whenever a newspaper gives a full page to one’s marital affairs, it is a bad sign. Ann Marie managed to get two full-page stories and mentioned in a tragic story. The newspapers were always interested in the American version of morganatic marriages, the unions of Society women and working-class men
 
-![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-1.png)Anne Marie In Bermuda
+![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-1.png)
+
+Anne Marie In Bermuda
 
 **The Course of True Love**
 
-![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-2.png)![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-3.png)**Early Life and Education**
+![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-2.png)
+
+![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-3.png)
+
+**Early Life and Education**
 
 Anne Marie was the daughter of stockbroker [Martin Brown Saportas](/saportas-martin-brown-1896-1970/) and Marion Tiffany. After her divorce from Martin, Marion set up housekeeping for herself and put Anne Marie, fifteen years old, in her own hotel apartment, and enrolled her in a business school to learn typing (perhaps the alimony was not all Marion had hoped for). This was a mistake. There Ann Marie fell for the twenty-year-old Gordon Watson Gillam (1917-1946), the son of a Scottish stationary engineer (i. e., janitor).
 
@@ -66,7 +72,9 @@ However, Gordon changed his mind and tried to contest the annulment, describing 
 
 **The War Hero**
 
-![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-4.png)2nd Lt. Gordon Gillam
+![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-4.png)
+
+2nd Lt. Gordon Gillam
 
 “Luck smiled on Second Lieutenant Gordon W. Gillam of Astoria when the Joseph Hewes went down off North Africa and he smiled right back, Gillam made shore safely, stopped at a bar In Casa Blanca for a drink and met a shipmate who carried word home to the army officer’s parents, Mr. and Mrs. Alexander Gillam of 27-72 12th street, that their son was safe.”
 
@@ -74,7 +82,11 @@ Gordon was promoted to Captain and received the Bronze Star and the Italian Orde
 
 **Double Trouble**
 
-![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-5.png)![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-6.png)Wartime often produces matrimonial muddles (as was shown in the very touching movie The Miracle at Morgan’s Creek). Anne Marie got involved in an interesting one.
+![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-5.png)
+
+![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-6.png)
+
+Wartime often produces matrimonial muddles (as was shown in the very touching movie The Miracle at Morgan’s Creek). Anne Marie got involved in an interesting one.
 
 Ann Marie secretly married Marine Corps flying officer Lieutenant Allen Thomas Sturges (1923-2002) in Vermont in July 1941. Sturges was a “playboy, ” a “socialite,” a member of what my late mother-in-law called Café Society; they were not respectable.
 
@@ -98,7 +110,9 @@ He survived, but the bullet lodged in his brain. To his surgeon’s astonishment
 
 He had left three suicide notes in his pocket, one with identifying information, one to Miss Yturria: “I want to thank you for your help. You are the best friend a man could want – if I had known you longer I would have loved you – But, you are too good a woman for a person like me – Just say a prayer for me once in a while.”
 
-![saportas-anne-marie-1923-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsaportas-anne-marie-1923-2016-7.png)And one to his mother: “My last will and testament: To my mother I will everything, insurance, etc. My body must be cremated. Mother, I love you.”
+![saportas-anne-marie-1923-2016](/images/saportas-anne-marie-1923-2016-7.png)
+
+And one to his mother: “My last will and testament: To my mother I will everything, insurance, etc. My body must be cremated. Mother, I love you.”
 
 His mother expressed doubts that Allen had shot himself, despite the three suicide notes, and she admitted that he was suffering from a “war neurosis.” Four hours before the shooting, a New York paper had received an anonymous tip that Sturges had killed himself, but there were no long distance calls from Houston to that newspaper. Mrs. Taveniere said she had gotten a telephone call that gamblers had pursued her son to Houston and shot him. But the allegations were never resolved.
 

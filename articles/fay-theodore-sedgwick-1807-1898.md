@@ -1,6 +1,8 @@
 # Fay, Theodore Sedgwick (1807–1898)
 
-![fay-theodore-sedgwick-1807-1898](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Ffay-theodore-sedgwick-1807-1898-1.jpeg)**Parents:** Joseph Dewey Fay (1779–1826) and Caroline Broome (1780–1816).
+![fay-theodore-sedgwick-1807-1898](/images/fay-theodore-sedgwick-1807-1898-1.jpeg)
+
+**Parents:** Joseph Dewey Fay (1779–1826) and Caroline Broome (1780–1816).
 
 **Married:** (1) Laura Maria Gardinier (1806–1856); (2) Elizabeth Anne Leutwein. 
 

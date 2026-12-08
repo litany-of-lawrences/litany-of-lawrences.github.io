@@ -1,6 +1,8 @@
 # Townsend, Howard (1823–1867)
 
-![townsend-howard-1823-1867](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Ftownsend-howard-1823-1867-1.jpeg)**Parents**: Isaiah Townsend (1777–1833) and [Hannah Townsend (1784–1854)](/townsend-hannah-1784-1854/). 
+![townsend-howard-1823-1867](/images/townsend-howard-1823-1867-1.jpeg)
+
+**Parents**: Isaiah Townsend (1777–1833) and [Hannah Townsend (1784–1854)](/townsend-hannah-1784-1854/). 
 
 **Married:** Justine Van Rensselaer (1828–1912.)
 

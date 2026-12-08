@@ -1,6 +1,8 @@
 # Schieffelin, Joseph Beggs (1927–2016)
 
-![schieffelin-joseph-beggs-1927-2016](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-joseph-beggs-1927-2016-1.jpeg)**Parents:** [John Jay Schieffelin (1897–1987)](/schieffelin-john-jay-1897-1987/) and Eleanor Curtis Begg (1899–1986). 
+![schieffelin-joseph-beggs-1927-2016](/images/schieffelin-joseph-beggs-1927-2016-1.jpeg)
+
+**Parents:** [John Jay Schieffelin (1897–1987)](/schieffelin-john-jay-1897-1987/) and Eleanor Curtis Begg (1899–1986). 
 
 **Spouse:** Marilyn J. Preusse (1931– ). 
 

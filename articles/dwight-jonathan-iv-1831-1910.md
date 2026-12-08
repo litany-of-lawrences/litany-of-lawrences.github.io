@@ -1,6 +1,8 @@
 # Dwight, Jonathan IV (1831–1910)
 
-![dwight-jonathan-iv-1831-1910](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fdwight-jonathan-iv-1831-1910-1.png)**Parents:** Jonathan Dwight III (1799–1856) and Ann Bartlett Eich (1798–1884). 
+![dwight-jonathan-iv-1831-1910](/images/dwight-jonathan-iv-1831-1910-1.png)
+
+**Parents:** Jonathan Dwight III (1799–1856) and Ann Bartlett Eich (1798–1884). 
 
 **Spouse:** Julia Lawrence Hasbrouck (1838–1914), daughter of Garrett DuBois Hasbrouck (1810–1888) and Julia Lawrence (1809–1873). 
 

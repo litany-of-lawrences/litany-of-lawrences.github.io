@@ -2,7 +2,9 @@
 
 *The Born Speculator*
 
-![keene-james-robert-1838-1913](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkeene-james-robert-1838-1913-1.jpeg)**Parents:** James Keene (1810–1894) and Selina Hicken (1808–1863). 
+![keene-james-robert-1838-1913](/images/keene-james-robert-1838-1913-1.jpeg)
+
+**Parents:** James Keene (1810–1894) and Selina Hicken (1808–1863). 
 
 **Married:** Sarah Joy Daingerfield (1830–1916). 
 
@@ -20,15 +22,21 @@ He returned to California and married Sarah Joy Daingerfield, daughter of Colone
 
 Keene’s first great triumph came in the Nevada Comstock Lode, where he made $6,000,000—a fortune equivalent to roughly $150,000,000 in modern value. In 1876 he left California intending to travel to Europe for his health, but Wall Street diverted his path.
 
-![keene-james-robert-1838-1913](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkeene-james-robert-1838-1913-2.gif)There he met his nemesis, Jay Gould, the most ruthless of the robber barons. Gould reportedly said, “Keene arrived in New York by private railroad car, and I’ll send him home to California in a boxcar.” Gould succeeded: Keene lost his fortune, and when his Newport mansion burned down, he lost nearly everything, including his prized Rosa Bonheur painting Sheep. When a visitor later saw the painting in Gould’s home, Gould allegedly sneered, “There hangs the scalp of James R. Keene.”
+![keene-james-robert-1838-1913](/images/keene-james-robert-1838-1913-2.gif)
 
-![keene-james-robert-1838-1913](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkeene-james-robert-1838-1913-3.jpeg)Jay Gould as seen by small investors
+There he met his nemesis, Jay Gould, the most ruthless of the robber barons. Gould reportedly said, “Keene arrived in New York by private railroad car, and I’ll send him home to California in a boxcar.” Gould succeeded: Keene lost his fortune, and when his Newport mansion burned down, he lost nearly everything, including his prized Rosa Bonheur painting Sheep. When a visitor later saw the painting in Gould’s home, Gould allegedly sneered, “There hangs the scalp of James R. Keene.”
+
+![keene-james-robert-1838-1913](/images/keene-james-robert-1838-1913-3.jpeg)
+
+Jay Gould as seen by small investors
 
 **Rise, Fall, and Return on Wall Street**
 
 Undeterred, Keene began again. He made and lost fortunes repeatedly. In 1879–1880 he attempted to corner the wheat market but failed, losing another $3,000,000. Yet his brilliance as a market operator made him indispensable to the most powerful men in finance. He managed the affairs of Henry Havemeyer’s Sugar Trust and served J. P. Morgan’s syndicate during the battle for control of the Northern Pacific Railroad.
 
-![keene-james-robert-1838-1913](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkeene-james-robert-1838-1913-4.jpeg)When Morgan created United States Steel in 1901, he secretly employed Keene to inflate its stock price before the offering. Keene worked through his son-in-law Talbot J. Taylor’s brokerage firm to disguise the connection. As Keene bought heavily, smaller investors rushed to follow him, believing he had insider knowledge. The stock soared from 39 to 55 before collapsing to 8¾ by 1904. Morgan and Keene profited handsomely; the public was ruined. Such “pool operations” are now strictly illegal.
+![keene-james-robert-1838-1913](/images/keene-james-robert-1838-1913-4.jpeg)
+
+When Morgan created United States Steel in 1901, he secretly employed Keene to inflate its stock price before the offering. Keene worked through his son-in-law Talbot J. Taylor’s brokerage firm to disguise the connection. As Keene bought heavily, smaller investors rushed to follow him, believing he had insider knowledge. The stock soared from 39 to 55 before collapsing to 8¾ by 1904. Morgan and Keene profited handsomely; the public was ruined. Such “pool operations” are now strictly illegal.
 
 Despite the ruthlessness of his methods, Keene astonished contemporaries by his sense of honor. According to his son Foxhall, when his father’s finances recovered, “his first thought was to settle up. He gave a large dinner to all his creditors. Every man found on his plate a check for the full amount owed him.”
 

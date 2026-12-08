@@ -2,7 +2,9 @@
 
 Judge
 
-![kennedy-archie-goodwill-1866-1943](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-archie-goodwill-1866-1943-1.jpeg)**Parents:** [David Stewart Kennedy (1834–1898)](/kennedy-david-stewart-1834-1898/) and Nancy Wills Kelly (1837–1921).
+![kennedy-archie-goodwill-1866-1943](/images/kennedy-archie-goodwill-1866-1943-1.jpeg)
+
+**Parents:** [David Stewart Kennedy (1834–1898)](/kennedy-david-stewart-1834-1898/) and Nancy Wills Kelly (1837–1921).
 
 **Married:** Katherine Herine Fuller (1870–1949).
 

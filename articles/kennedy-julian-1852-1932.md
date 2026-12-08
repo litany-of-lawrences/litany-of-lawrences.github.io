@@ -2,7 +2,9 @@
 
 **World’s Foremost Metallurgical Engineer**
 
-![kennedy-julian-1852-1932](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-julian-1852-1932-1.jpeg)**Parents:** [Thomas Walker Kennedy](/kennedy-thomas-walker-1824-1906/) (1824-1896) and Margaret Truesdale (1824-1907).
+![kennedy-julian-1852-1932](/images/kennedy-julian-1852-1932-1.jpeg)
+
+**Parents:** [Thomas Walker Kennedy](/kennedy-thomas-walker-1824-1906/) (1824-1896) and Margaret Truesdale (1824-1907).
 
 **Married:** Jane Eliza Brenneman (1852-1930)
 
@@ -26,7 +28,9 @@ Kennedy married Jane Eliza (“Jennie”) Brenneman in 1878, with whom he had da
 
 Kennedy’s first significant appointments were in bridge and steel works in the 1870s. By 1879 he was superintendent at Morse Bridge Works in Youngstown, Ohio, where he gained experience in heavy fabrication. In 1883 he moved to Pittsburgh, where he entered the Carnegie system at a moment of rapid consolidation and modernization.
 
-![kennedy-julian-1852-1932](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-julian-1852-1932-2.png)From 1885 to 1888, Kennedy served as general superintendent at the Homestead Works, then the centerpiece of Andrew Carnegie’s empire. At Homestead he participated in the planning and design of new open-hearth and armor-plate mills. As historians of the Carnegie company note, “Julian Kennedy drew up plans for an armor plate mill” during this period, work that directly fed into the United States’ naval rearmament program of the late 1880s and 1890s. Instead of making steel ingots and bars, which had to be sold as mere raw material, the Homestead works began to produce beams, girders, and all manner of structural shapes. At that start there was no strong demand for such things, but then America began building skyscrapers, and vast wealth flowed into Carnegie’s pockets. His role placed him among the select group of Carnegie “lieutenants” who bridged process knowledge and strategic industrial expansion.
+![kennedy-julian-1852-1932](/images/kennedy-julian-1852-1932-2.png)
+
+From 1885 to 1888, Kennedy served as general superintendent at the Homestead Works, then the centerpiece of Andrew Carnegie’s empire. At Homestead he participated in the planning and design of new open-hearth and armor-plate mills. As historians of the Carnegie company note, “Julian Kennedy drew up plans for an armor plate mill” during this period, work that directly fed into the United States’ naval rearmament program of the late 1880s and 1890s. Instead of making steel ingots and bars, which had to be sold as mere raw material, the Homestead works began to produce beams, girders, and all manner of structural shapes. At that start there was no strong demand for such things, but then America began building skyscrapers, and vast wealth flowed into Carnegie’s pockets. His role placed him among the select group of Carnegie “lieutenants” who bridged process knowledge and strategic industrial expansion.
 
 **Consulting Engineer**
 
@@ -76,7 +80,9 @@ In 1893 Russian princes visited Pittsburgh to meet Julian, and in 1896 Julian we
 
 India and the Tata Steel Works
 
-![kennedy-julian-1852-1932](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-julian-1852-1932-3.png)Kennedy’s most consequential foreign work came through his connection with Jamsetji Nusserwanji Tata, the Indian industrialist who envisioned a modern steel industry in India. During Tata’s 1902 visit to the United States, he consulted Kennedy in Pittsburgh about his plans. Kennedy advised Tata to begin with a thorough geological and market survey and recommended Charles Page Perin, a New York consulting engineer, to lead the investigations.
+![kennedy-julian-1852-1932](/images/kennedy-julian-1852-1932-3.png)
+
+Kennedy’s most consequential foreign work came through his connection with Jamsetji Nusserwanji Tata, the Indian industrialist who envisioned a modern steel industry in India. During Tata’s 1902 visit to the United States, he consulted Kennedy in Pittsburgh about his plans. Kennedy advised Tata to begin with a thorough geological and market survey and recommended Charles Page Perin, a New York consulting engineer, to lead the investigations.
 
 By 1907, Kennedy’s firm, in partnership with the Swedish-born engineer Axel Sahlin, was appointed construction engineer for the new Tata Iron and Steel Company (TISCO) at Jamshedpur. Sahlin had supervised the steel mill at Sparrows Point in Maryand. But Julian also went to India, and came back with trunks of Indian tsochkes, which have circulated in the family for over a century.
 

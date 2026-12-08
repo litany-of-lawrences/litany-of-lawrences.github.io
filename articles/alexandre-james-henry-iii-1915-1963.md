@@ -1,6 +1,8 @@
 # Alexandre, James Henry III (1915–1963)
 
-![alexandre-james-henry-iii-1915-1963](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Falexandre-james-henry-iii-1915-1963-1.png)**Parents:** [James Henry Alexandre](/alexandre-james-henry-1848-1912/) Jr. (1883–1956) and [Anne Loomis (1890–1948)](/loomis-anne-1890-1948/).
+![alexandre-james-henry-iii-1915-1963](/images/alexandre-james-henry-iii-1915-1963-1.png)
+
+**Parents:** [James Henry Alexandre](/alexandre-james-henry-1848-1912/) Jr. (1883–1956) and [Anne Loomis (1890–1948)](/loomis-anne-1890-1948/).
 
 **Spouse:** (1) Catherine Holbrook Clark (1920–1982); (2) Florence Gilbert Tucker (1920–1998), formerly Mrs. Leslie Carlisle.
 

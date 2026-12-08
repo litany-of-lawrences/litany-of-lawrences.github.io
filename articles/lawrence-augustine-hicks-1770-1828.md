@@ -2,7 +2,9 @@
 
 Mayor of New York City
 
-![lawrence-augustine-hicks-1770-1828](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-augustine-hicks-1770-1828-1.jpeg)**Parents:** Augustine Lawrence (1719–1794) and Joanna Annajte van Zandt (1729–1809) 
+![lawrence-augustine-hicks-1770-1828](/images/lawrence-augustine-hicks-1770-1828-1.jpeg)
+
+**Parents:** Augustine Lawrence (1719–1794) and Joanna Annajte van Zandt (1729–1809) 
 
 **Spouse:** (1) Catherine Abramse Luquer (various spellings) (dates as given: 1729–1809); (2): Eloise Lawrence Bogart (1799–1880). 
 
@@ -24,7 +26,11 @@ Lawrence was active in commercial, banking, and civic affairs. He was a partner 
 
 The 1810 census records the household as owning two enslaved persons, a reminder that even prominent New York families in commerce and finance participated in slavery during the early nineteenth century. Also, manumission was restricted to prevent elderly former slaves from becoming charges upon public welfare.
 
-![lawrence-augustine-hicks-1770-1828](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-augustine-hicks-1770-1828-2.jpeg)![lawrence-augustine-hicks-1770-1828](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-augustine-hicks-1770-1828-3.jpeg)**Residences and Legacy**
+![lawrence-augustine-hicks-1770-1828](/images/lawrence-augustine-hicks-1770-1828-2.jpeg)
+
+![lawrence-augustine-hicks-1770-1828](/images/lawrence-augustine-hicks-1770-1828-3.jpeg)
+
+**Residences and Legacy**
 
 In 1799–1800, Augustine built a Federal-style row house at what is now 94 Greenwich Street (right). Remarkably, the house survived the large-scale destruction of its neighborhood and was designated a New York City Landmark in 2009. It is widely noted that its preservation was due in part to a later tenant, the Pussycat Lounge, a topless bar that occupied the building and unwittingly kept it from demolition.
 

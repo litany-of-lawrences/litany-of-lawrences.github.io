@@ -8,7 +8,9 @@
 
 **Kinship:** Sixth cousin of the post–WWII Smith generation.
 
-![hyde-joanna-gilman-1961](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fhyde-joanna-gilman-1961-1.jpeg)Joanna, trained in fine arts at Cooper Union, became a monumental artist. Her works include the 10,000 sq. ft. “Self-Organizing Galaxy” (1984) painted on the roof of World Trade Center 5, and “Stratospheric Universe” (2017). She also explored “Satellite Art for Extraterrestrials” (1989), linking earth art to cosmic imagination.
+![hyde-joanna-gilman-1961](/images/hyde-joanna-gilman-1961-1.jpeg)
+
+Joanna, trained in fine arts at Cooper Union, became a monumental artist. Her works include the 10,000 sq. ft. “Self-Organizing Galaxy” (1984) painted on the roof of World Trade Center 5, and “Stratospheric Universe” (2017). She also explored “Satellite Art for Extraterrestrials” (1989), linking earth art to cosmic imagination.
 
 Joanna Hyde’s Self Organizing Galaxy (1984) (left)) on the roof of World Trade Center No. 5
 

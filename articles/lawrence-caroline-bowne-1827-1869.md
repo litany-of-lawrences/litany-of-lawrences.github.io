@@ -1,6 +1,8 @@
 # Lawrence, Caroline Bowne (1827–1869)
 
-![lawrence-caroline-bowne-1827-1869](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-caroline-bowne-1827-1869-1.png)**0**
+![lawrence-caroline-bowne-1827-1869](/images/lawrence-caroline-bowne-1827-1869-1.png)
+
+**0**
 
 **Parents:** Rep. [John Watson Lawrence (1800–1888)](/lawrence-john-watson-1800-1888/) and Mary King Bowne (1808–1874). 
 

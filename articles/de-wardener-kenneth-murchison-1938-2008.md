@@ -1,6 +1,8 @@
 # de Wardener, Kenneth Murchison (1938–2008)
 
-![de-wardener-kenneth-murchison-1938-2008](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fde-wardener-kenneth-murchison-1938-2008-1.jpeg)**Parents:** [Baron Edouard de Wardener (1888–1952)](/de-wardener-baron-edouard-1888-1952/) and Aurélie de Mauriac Murchison (1908–2003). 
+![de-wardener-kenneth-murchison-1938-2008](/images/de-wardener-kenneth-murchison-1938-2008-1.jpeg)
+
+**Parents:** [Baron Edouard de Wardener (1888–1952)](/de-wardener-baron-edouard-1888-1952/) and Aurélie de Mauriac Murchison (1908–2003). 
 
 **Married:** (1) Angela M. Chrones (1940–2005), with whom he had Kim Wardener, Laurie Wardener (born 1957), and Lynn Wardener (born 1968). (2) Arlene Palmisciano (1936–2018). 
 

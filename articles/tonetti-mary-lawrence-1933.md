@@ -30,7 +30,9 @@ A close friend of Julia Child, Mary shared many culinary adventures with her, re
 
 Mary Tonetti Dorra has written travel and lifestyle articles for Gourmet, The New York Times, House Beautiful, HG, Elle Décor, The Los Angeles Times Magazine, and Travel and Leisure.
 
-![tonetti-mary-lawrence-1933](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Ftonetti-mary-lawrence-1933-1.jpeg)Her Gourmet article “Colonial Kitchen Gardens: A National Legacy” (April 1993) inspired her first book, *Beautiful American Vegetable Gardens* (Clarkson Potter, 1993), co-authored with Thomas Christopher. Her article on the rose gardens of Paris, first published in *The New York Times*, was reprinted by permission in The American Rose Society magazine and led to her second book, *Beautiful American Rose Gardens* (Clarkson Potter, 1999), which went into its third printing.
+![tonetti-mary-lawrence-1933](/images/tonetti-mary-lawrence-1933-1.jpeg)
+
+Her Gourmet article “Colonial Kitchen Gardens: A National Legacy” (April 1993) inspired her first book, *Beautiful American Vegetable Gardens* (Clarkson Potter, 1993), co-authored with Thomas Christopher. Her article on the rose gardens of Paris, first published in *The New York Times*, was reprinted by permission in The American Rose Society magazine and led to her second book, *Beautiful American Rose Gardens* (Clarkson Potter, 1999), which went into its third printing.
 
 She also authored *Demeter’s Choice: A Portrait of My Grandmother as a Young Artist*, a biographical reflection on her grandmother, sculptor [Mary Trimble Lawrence](/lawrence-mary-trimble-1869-1945/) Tonetti. Her most recent work, *Two Lives on Four Continents: A Double Memoir* (2020), is a joint reflection on her and Henri Dorra’s careers and travels.
 

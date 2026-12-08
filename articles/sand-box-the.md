@@ -1,6 +1,10 @@
 # Sand Box, The
 
-![sand-box-the](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsand-box-the-1.jpeg)![sand-box-the](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fsand-box-the-2.png)**Location:** the dunes of Bridgehampton between Bridgehampton village and Water Mil 
+![sand-box-the](/images/sand-box-the-1.jpeg)
+
+![sand-box-the](/images/sand-box-the-2.png)
+
+**Location:** the dunes of Bridgehampton between Bridgehampton village and Water Mil 
 
 **Built:** c. 1933
 

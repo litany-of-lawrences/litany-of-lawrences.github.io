@@ -1,6 +1,8 @@
 # Tonetti, Joseph Lawrence (1905–1963)
 
-![tonetti-joseph-lawrence-1905-1963](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Ftonetti-joseph-lawrence-1905-1963-1.jpeg)**Parents:** [François Michel Louis Tonetti (1864–1920)](/tonetti-fran%C3%A7ois-michel-louis-1864-1920/) and [Mary Trimble Lawrence (1869–1945)](/lawrence-mary-trimble-1869-1945/). **Married:** Suzanne McKee Hyde (1905–1989).
+![tonetti-joseph-lawrence-1905-1963](/images/tonetti-joseph-lawrence-1905-1963-1.jpeg)
+
+**Parents:** [François Michel Louis Tonetti (1864–1920)](/tonetti-fran%C3%A7ois-michel-louis-1864-1920/) and [Mary Trimble Lawrence (1869–1945)](/lawrence-mary-trimble-1869-1945/). **Married:** Suzanne McKee Hyde (1905–1989).
 
 **Children:** [Mary Lawrence Tonetti (1933– )](/tonetti-mary-lawrence-1933/), Joseph Lawrence Tonetti Jr. (1936– ), Robert Hyde Tonetti (1937– ) John Underhill Tonetti (1942– ) . **Kinship:** Fourth cousin twice removed of the post–World War II Smith generation.
 

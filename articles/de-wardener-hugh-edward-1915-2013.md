@@ -1,6 +1,8 @@
 # de Wardener, Hugh Edward (1915–2013)
 
-![de-wardener-hugh-edward-1915-2013](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fde-wardener-hugh-edward-1915-2013-1.jpeg)**Parents:** [Baron Edouard de Wardener (1888–1952)](/de-wardener-baron-edouard-1888-1952/) and Rebecca Pierce (1889–1972). 
+![de-wardener-hugh-edward-1915-2013](/images/de-wardener-hugh-edward-1915-2013-1.jpeg)
+
+**Parents:** [Baron Edouard de Wardener (1888–1952)](/de-wardener-baron-edouard-1888-1952/) and Rebecca Pierce (1889–1972). 
 
 **Married:** (1) Janet Lavina Bellis Simon; (2) Diana Crawshaw (1924– ). (3) Jill M. Foxworthy (1930– ); (4) Josephine Margaret Storey (1935–).
 

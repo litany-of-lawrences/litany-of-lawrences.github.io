@@ -2,7 +2,9 @@
 
 Burgess, Banker, and Strike Leader
 
-![kennedy-reid-1864-1953](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-reid-1864-1953-1.png)**Parents:** [David Stewart Kennedy (1834–1898)](/kennedy-david-stewart-1834-1898/) and Nancy Wills Kelly (1837–1921). 
+![kennedy-reid-1864-1953](/images/kennedy-reid-1864-1953-1.png)
+
+**Parents:** [David Stewart Kennedy (1834–1898)](/kennedy-david-stewart-1834-1898/) and Nancy Wills Kelly (1837–1921). 
 
 **Married:** Martha E. West (1865–1946). 
 
@@ -40,4 +42,6 @@ In 1901 Reid became the first president of the Monongahela Trust Company of Home
 
 He was a member of the Duquesne Club, Longue Vue Club, Oakmont Country Club, and the Bankers Association of Pittsburgh.
 
-![kennedy-reid-1864-1953](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-reid-1864-1953-2.png)**Residences and Personal Life**:In 1918 architect Paul W. Irwin designed a residence for him at 6553 Beacon Street, Squirrel Hill, Pittsburgh. The Kennedys wintered in Orlando, Florida, at the Amherst Apartments. Mrs. Kennedy was active socially, and Reid was an accomplished golfer whose holes-in-one were occasionally reported in the press. Their absences from Pennsylvania, widely noted in society columns, unfortunately invited burglary: the Homestead home was looted in 1918, and the Squirrel Hill residence suffered similar break-ins in 1942 and 1950.
+![kennedy-reid-1864-1953](/images/kennedy-reid-1864-1953-2.png)
+
+**Residences and Personal Life**:In 1918 architect Paul W. Irwin designed a residence for him at 6553 Beacon Street, Squirrel Hill, Pittsburgh. The Kennedys wintered in Orlando, Florida, at the Amherst Apartments. Mrs. Kennedy was active socially, and Reid was an accomplished golfer whose holes-in-one were occasionally reported in the press. Their absences from Pennsylvania, widely noted in society columns, unfortunately invited burglary: the Homestead home was looted in 1918, and the Squirrel Hill residence suffered similar break-ins in 1942 and 1950.

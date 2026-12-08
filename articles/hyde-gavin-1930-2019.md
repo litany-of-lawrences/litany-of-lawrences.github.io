@@ -1,6 +1,8 @@
 # Hyde, Gavin (1930–2019 )
 
-![hyde-gavin-1930-2019](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fhyde-gavin-1930-2019-1.png)**Parents:** Robert McKee “Bobby” Hyde (1900–1969) and Florence “Floppy” Tuckerman Andrews (1904–1980). 
+![hyde-gavin-1930-2019](/images/hyde-gavin-1930-2019-1.png)
+
+**Parents:** Robert McKee “Bobby” Hyde (1900–1969) and Florence “Floppy” Tuckerman Andrews (1904–1980). 
 
 **Married:** Maria del Pilar Alvarez y Ruiz (known as Pilar Alvarez VonDracek). 
 

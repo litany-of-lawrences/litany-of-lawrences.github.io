@@ -1,6 +1,8 @@
 # Lawrence, Walter Bowne (1839–1912)
 
-![lawrence-walter-bowne-1839-1912](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-walter-bowne-1839-1912-1.png)**Parents:** [John Watson Lawrence (1800–1888)](/lawrence-john-watson-1800-1888/) and Mary King Bowne (1808–1874). 
+![lawrence-walter-bowne-1839-1912](/images/lawrence-walter-bowne-1839-1912-1.png)
+
+**Parents:** [John Watson Lawrence (1800–1888)](/lawrence-john-watson-1800-1888/) and Mary King Bowne (1808–1874). 
 
 **Spouse:** E. Annie Townsend. 
 

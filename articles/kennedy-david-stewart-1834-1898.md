@@ -2,7 +2,9 @@
 
 **Presbyterian Minister**
 
-![kennedy-david-stewart-1834-1898](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-david-stewart-1834-1898-1.png)**Parents:** James Bailey Kennedy (1794–1873) and Sarah Reid (1792–1873). 
+![kennedy-david-stewart-1834-1898](/images/kennedy-david-stewart-1834-1898-1.png)
+
+**Parents:** James Bailey Kennedy (1794–1873) and Sarah Reid (1792–1873). 
 
 **Married:** Nancy Wills Kelly (1837–1921). 
 

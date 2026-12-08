@@ -1,6 +1,8 @@
 # Webb, Helen Lispenard (1859–1929)
 
-![webb-helen-lispenard-1859-1929](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fwebb-helen-lispenard-1859-1929-1.jpeg)**Parents:** [Alexander Stewart Webb (1835–1911)](/webb-alexander-stewart-1835-1911/) and Anna Elizabeth Remsen (1837–1912).
+![webb-helen-lispenard-1859-1929](/images/webb-helen-lispenard-1859-1929-1.jpeg)
+
+**Parents:** [Alexander Stewart Webb (1835–1911)](/webb-alexander-stewart-1835-1911/) and Anna Elizabeth Remsen (1837–1912).
 
  **Married:** John Ernest Alexandre (1840–1910). 
 

@@ -1,6 +1,8 @@
 # Schieffelin, Henry Maunsell (1809-1890)
 
-![schieffelin-henry-maunsell-1809-1890](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-henry-maunsell-1809-1890-1.png)*Henry Maunsell Schieffelin and Family 1840*
+![schieffelin-henry-maunsell-1809-1890](/images/schieffelin-henry-maunsell-1809-1890-1.png)
+
+*Henry Maunsell Schieffelin and Family 1840*
 
 by Augustin Amant Constant Fidèle Edouart (French, 1789 – 1861)
 

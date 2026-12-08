@@ -48,7 +48,9 @@ His brother Clifton Brown, also serving in Italy, arrived at the scene only hour
 
 Here is the last letter that his mother wrote to Allen. It is marked “return to sender.”
 
-![brown-allan-tupper-1916-1944](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fbrown-allan-tupper-1916-1944-1.jpeg)**Aftermath and Remembrance**
+![brown-allan-tupper-1916-1944](/images/brown-allan-tupper-1916-1944-1.jpeg)
+
+**Aftermath and Remembrance**
 
 When news reached Washington, General Marshall went home from his office to tell Katherine in person. Hundreds of condolence letters arrived; he answered them all himself, sparing her the task. One note that comforted her read:
 

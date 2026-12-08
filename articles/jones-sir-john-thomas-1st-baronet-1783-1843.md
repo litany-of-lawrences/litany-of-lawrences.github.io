@@ -28,7 +28,9 @@ In 1815 Wellington appointed Jones to the Defense Commission for the Netherlands
 
 He was promoted lieutenant-colonel in 1816, aide-de-camp to the king in 1825, and major-general in 1837. During the Belgian revolt of 1830, Jones was sent to the Netherlands as Wellington’s special envoy, where his reports influenced British strategy. For his services he was created a baronet on 30 September 1831, at Wellington’s recommendation.
 
-![jones-sir-john-thomas-1st-baronet-1783-1843](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fjones-sir-john-thomas-1st-baronet-1783-1843-1.jpeg)**Later Work and Honors**
+![jones-sir-john-thomas-1st-baronet-1783-1843](/images/jones-sir-john-thomas-1st-baronet-1783-1843-1.jpeg)
+
+**Later Work and Honors**
 
 Jones later directed fortification work in the Ionian Islands (1823–1825) and drafted comprehensive schemes for the defense of British coasts and colonies. In 1840 he oversaw improvements to the defenses of Gibraltar, where Jones’s Battery was named in his honor.
 

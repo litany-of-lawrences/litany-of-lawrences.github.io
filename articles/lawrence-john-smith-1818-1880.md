@@ -1,6 +1,8 @@
 # Lawrence, John Smith (1818–1880)
 
-![lawrence-john-smith-1818-1880](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-john-smith-1818-1880-1.jpeg)**Parents:** John Lawrence (1785–1849) and Sarah Augusta Smith (1794–1877). 
+![lawrence-john-smith-1818-1880](/images/lawrence-john-smith-1818-1880-1.jpeg)
+
+**Parents:** John Lawrence (1785–1849) and Sarah Augusta Smith (1794–1877). 
 
 **Spouse:** Sarah Elizabeth Mauran (1823–1878). 
 

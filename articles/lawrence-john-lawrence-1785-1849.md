@@ -2,7 +2,9 @@
 
 **New York State Senator and New York City Comptroller**
 
-![lawrence-john-lawrence-1785-1849](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-john-lawrence-1785-1849-1.png)**Parents:** [Jonathan Lawrence (1737–1812)](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) and Ruth Riker (1746–1818). 
+![lawrence-john-lawrence-1785-1849](/images/lawrence-john-lawrence-1785-1849-1.png)
+
+**Parents:** [Jonathan Lawrence (1737–1812)](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) and Ruth Riker (1746–1818). 
 
 **Spouse:** Sarah Augusta Smith (1794–1877). 
 

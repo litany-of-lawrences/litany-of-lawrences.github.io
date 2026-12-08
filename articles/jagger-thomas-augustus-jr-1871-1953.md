@@ -2,7 +2,9 @@
 
 *Vulcanologist*
 
-![jagger-thomas-augustus-jr-1871-1953](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fjagger-thomas-augustus-jr-1871-1953-1.jpeg)**Parents:** [Thomas Augustus Jagger (1839–1912)](/jagger-thomas-augustus-1839-1912/) and [Anna Louise Lawrence (1834–1908)](/lawrence-anna-louise-1834-1908/). 
+![jagger-thomas-augustus-jr-1871-1953](/images/jagger-thomas-augustus-jr-1871-1953-1.jpeg)
+
+**Parents:** [Thomas Augustus Jagger (1839–1912)](/jagger-thomas-augustus-1839-1912/) and [Anna Louise Lawrence (1834–1908)](/lawrence-anna-louise-1834-1908/). 
 
 **Spouse:** Helen Kline (1872–1955). 
 

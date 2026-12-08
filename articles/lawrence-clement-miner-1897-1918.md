@@ -1,6 +1,8 @@
 # Lawrence, Clement Miner (1897–1918)
 
-![lawrence-clement-miner-1897-1918](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-clement-miner-1897-1918-1.png)**Parents:** [William Miner Lawrence (1861–1935)](/lawrence-william-miner-1861-1935/) and Lavinia Oliver (1869–1916). 
+![lawrence-clement-miner-1897-1918](/images/lawrence-clement-miner-1897-1918-1.png)
+
+**Parents:** [William Miner Lawrence (1861–1935)](/lawrence-william-miner-1861-1935/) and Lavinia Oliver (1869–1916). 
 
 **Spouse:** None recorded. 
 
@@ -24,6 +26,8 @@ On 26 September 1918, while in the Briston Channel, returning to port after esco
 
 Clement’s name is recorded among the Coast Guardsmen who died in World War I. The loss of the Tampa is still commemorated annually by the Coast Guard, and those who perished with her are honored for their service.
 
-![lawrence-clement-miner-1897-1918](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-clement-miner-1897-1918-2.png)Ann Abel, a relation of Clement, and Commandant Papp
+![lawrence-clement-miner-1897-1918](/images/lawrence-clement-miner-1897-1918-2.png)
+
+Ann Abel, a relation of Clement, and Commandant Papp
 
 On May 23, 2013, Coast Guard Commandant Robert Papp, Jr. presented the Purple Heart, posthumously to families of Quartermaster Clement Miner Lawrence, who lost his life in the sinking of the Coast Guard Cutter TAMPA in World War I.

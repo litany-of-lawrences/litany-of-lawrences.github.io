@@ -1,6 +1,8 @@
 # Lawrence, Dorothy Quincy (1908–1981)
 
-![lawrence-dorothy-quincy-1908-1981](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Flawrence-dorothy-quincy-1908-1981-1.jpeg)**Parents:** Effingham Lawrence Jr. (1878–1956) and Dorothea Quincy Gookin (1881–1969).
+![lawrence-dorothy-quincy-1908-1981](/images/lawrence-dorothy-quincy-1908-1981-1.jpeg)
+
+**Parents:** Effingham Lawrence Jr. (1878–1956) and Dorothea Quincy Gookin (1881–1969).
 
 **Spouse:** (1) George Robert Fitch (1909–2004) in 1934; (2) Blinn Sill Cushman (1907–1980) in 1949.
 

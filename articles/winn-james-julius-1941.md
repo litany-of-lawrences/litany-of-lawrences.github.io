@@ -1,6 +1,8 @@
 # Winn, James Julius (1941– )
 
-![winn-james-julius-1941](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fwinn-james-julius-1941-1.jpeg)**Parents**: [James Julius Winn (1907–1990)](/winn-james-julius-1907-1990/) and [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/). 
+![winn-james-julius-1941](/images/winn-james-julius-1941-1.jpeg)
+
+**Parents**: [James Julius Winn (1907–1990)](/winn-james-julius-1907-1990/) and [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/). 
 
 **Married**: Elizabeth Kokernot Lacy (1946– ).
 

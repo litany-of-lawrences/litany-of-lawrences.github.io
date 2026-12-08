@@ -1,6 +1,8 @@
 # Schieffelin, Schuyler (1866–1935)
 
-![schieffelin-schuyler-1866-1935](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fschieffelin-schuyler-1866-1935-1.png)**Parents:** [Sidney Augustus Schieffelin (1818–1894)](/schieffelin-sidney-augustus-1818-1894/) and Harriet Anderson Schuyler (1836–1882). 
+![schieffelin-schuyler-1866-1935](/images/schieffelin-schuyler-1866-1935-1.png)
+
+**Parents:** [Sidney Augustus Schieffelin (1818–1894)](/schieffelin-sidney-augustus-1818-1894/) and Harriet Anderson Schuyler (1836–1882). 
 
 **Spouse:** Julia Cooper (1885–1935), grandniece of Peter Cooper (1791–1883) of Cooper Union. 
 

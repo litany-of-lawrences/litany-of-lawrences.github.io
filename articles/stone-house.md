@@ -1,6 +1,8 @@
 # Stone House
 
-![stone-house](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fstone-house-1.jpeg)**Location:** Bayside, Queens, New York. The house stood east of Bayside Avenue, opposite Murdock Avenue, later identified as 39–19 222nd Street. The site overlooked Little Neck Bay.
+![stone-house](/images/stone-house-1.jpeg)
+
+**Location:** Bayside, Queens, New York. The house stood east of Bayside Avenue, opposite Murdock Avenue, later identified as 39–19 222nd Street. The site overlooked Little Neck Bay.
 
 **Built:** 1822
 

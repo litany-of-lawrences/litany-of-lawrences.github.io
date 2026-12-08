@@ -1,6 +1,8 @@
 # Jerome, Leonard Walter (1817–1891)
 
-![jerome-leonard-walter-1817-1891](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fjerome-leonard-walter-1817-1891-1.png)**Parents:** Isaac Jerome (1786–1866) and Aurora Murray (1786–1867). 
+![jerome-leonard-walter-1817-1891](/images/jerome-leonard-walter-1817-1891-1.png)
+
+**Parents:** Isaac Jerome (1786–1866) and Aurora Murray (1786–1867). 
 
 **Married:** Clarissa Hall (1825–1895). 
 

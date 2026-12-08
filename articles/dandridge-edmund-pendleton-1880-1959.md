@@ -2,7 +2,9 @@
 
 **Bishop of the Episcopal Church**
 
-![dandridge-edmund-pendleton-1880-1959](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fdandridge-edmund-pendleton-1880-1959-1.png)**Parents:** [Lemuel Dandridge (1842–1919)](/dandridge-lemuel-1842-1919/) and [Isabella Lawrence (1846–1914)](/lawrence-isabella-1846-1914/), daughter of John Watson Lawrence (1800-1888). 
+![dandridge-edmund-pendleton-1880-1959](/images/dandridge-edmund-pendleton-1880-1959-1.png)
+
+**Parents:** [Lemuel Dandridge (1842–1919)](/dandridge-lemuel-1842-1919/) and [Isabella Lawrence (1846–1914)](/lawrence-isabella-1846-1914/), daughter of John Watson Lawrence (1800-1888). 
 
 **Spouse:** Mary Robertson Lloyd (1881–1951). 
 

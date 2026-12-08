@@ -1,6 +1,8 @@
 # Ding Dong House
 
-![ding-dong-house](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fding-dong-house-1.jpeg)**Location:** 35 Washington Spring Road, Palisades, New York.
+![ding-dong-house](/images/ding-dong-house-1.jpeg)
+
+**Location:** 35 Washington Spring Road, Palisades, New York.
 
 **Built:** 1750 and later additions.
 

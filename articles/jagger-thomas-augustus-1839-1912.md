@@ -2,7 +2,9 @@
 
 ***Bishop of the Episcopal Church***
 
-![jagger-thomas-augustus-1839-1912](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fjagger-thomas-augustus-1839-1912-1.jpeg)**Parents:** Walter A. Jagger (1808–1879) and Julia Ann Niles (1808–1877). 
+![jagger-thomas-augustus-1839-1912](/images/jagger-thomas-augustus-1839-1912-1.jpeg)
+
+**Parents:** Walter A. Jagger (1808–1879) and Julia Ann Niles (1808–1877). 
 
 **Spouse:** (1) [Anna Louise Lawrence (1834–1908)](/lawrence-anna-louise-1834-1908/); (2) Mary Elizabeth Jellison (1864–1931). 
 

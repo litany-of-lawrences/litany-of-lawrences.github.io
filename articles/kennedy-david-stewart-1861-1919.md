@@ -2,7 +2,9 @@
 
 *Member, Pennsylvania House of Representatives*
 
-![kennedy-david-stewart-1861-1919](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2Fkennedy-david-stewart-1861-1919-1.png)**Parents:** John Reid Kennedy (1821–1869) and Elizabeth Byrd (1829–1870). 
+![kennedy-david-stewart-1861-1919](/images/kennedy-david-stewart-1861-1919-1.png)
+
+**Parents:** John Reid Kennedy (1821–1869) and Elizabeth Byrd (1829–1870). 
 
 **Married:** Mary Beazell (1873–1936). 
 
