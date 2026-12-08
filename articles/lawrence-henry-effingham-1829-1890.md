@@ -2,9 +2,12 @@
 
 ![lawrence-henry-effingham-1829-1890](/images/lawrence-henry-effingham-1829-1890-1.jpeg)
 
-**Parents:** Joseph Lawrence (1796–1860) and Rosetta Townsend (1805–1875)
+**Parents:** Joseph Lawrence (1796–1860) and Rosetta Townsend (1805–1875) 
+
 **Spouse:** [Lydia Greene Underhill (1830–1913)](/underhill-lydia-greene-1830-1913/)
-**Children:** Edith Lawrence (1861-1934), Margaret Lawrence (1864-1931), Joseph Lawrence (1866-1898), and Mary Trimble Lawrence (1869-1945).
+
+**Children:** Edith Lawrence (1861-1934), Margaret Lawrence (1864-1931), Joseph Lawrence (1866-1898), and Mary Trimble Lawrence (1869-1945). 
+
 **Kinship:** Second cousin four times removed of the post–World War II Smith generation
 
 **Early Life and Family Background**
