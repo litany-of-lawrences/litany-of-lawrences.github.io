@@ -673,39 +673,208 @@ a.underline {
 // Family tree page
 // =============================================================================
 
-.tree-wrap {
-  position: relative;
+// Author display rules (flex, inline-block) would otherwise beat the hidden
+// attribute the filter and popup rely on.
+.tree-page [hidden],
+.tree-popup-overlay[hidden] {
+    display: none;
 }
 
-.tree-zoom-controls {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 1000;
-  display: flex;
-  flex-direction: column;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+.tree-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
 
-  button {
-    background: #fff;
-    border: none;
-    border-bottom: 1px solid #e6e6e6;
-    width: 40px;
-    height: 40px;
-    font-size: 22px;
-    font-weight: 300;
-    font-family: system-ui, sans-serif;
+.tree-hint {
+    margin: -8px 0 16px;
+    color: $color-muted;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.tree-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+    gap: 12px;
+    justify-items: center;
+    padding: 8px 0 16px;
+}
+
+.tree-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 124px;
+    height: 124px;
+    padding: 14px;
+    border: 1.5px solid $color-border;
+    border-radius: 50%;
+    background: $color-sidebar-bg;
     color: $color-brown;
-    cursor: pointer;
-    line-height: 40px;
+    font-family: $font-serif;
     text-align: center;
-    padding: 0;
+    overflow: hidden;
 
-    &:hover { background: #f5f5f5; }
-    &:last-child { border-bottom: none; }
-  }
+    &.no-article {
+        background: $color-parchment;
+        border-color: rgba($color-border, 0.6);
+        color: $color-muted;
+    }
+}
+
+button.tree-node {
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+
+    &:hover,
+    &:focus-visible {
+        border-color: $color-gold;
+        background: #fff;
+        outline: none;
+    }
+}
+
+.tree-node-name {
+    font-size: 13px;
+    line-height: 1.25;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.tree-node-dates {
+    font-size: 11px;
+}
+
+body.tree-popup-open {
+    overflow: hidden;
+}
+
+.tree-popup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba($color-brown, 0.45);
+}
+
+.tree-popup {
+    position: relative;
+    display: flex;
+    width: min(960px, 100%);
+    max-height: 100%;
+    background: $color-parchment;
+    border: 1px solid $color-border;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.tree-popup-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    z-index: 1;
+    border: none;
+    background: none;
+    color: $color-brown-light;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover { color: $color-brown; }
+}
+
+.tree-popup-body {
+    flex: 1;
+    overflow: auto;
+    padding: 32px 24px 24px;
+}
+
+.tree-popup-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.tree-popup-lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+
+    path {
+        fill: none;
+        stroke: $color-border;
+        stroke-width: 1.5;
+    }
+}
+
+.tree-popup-row {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+
+    // Children read top-down: circles first, then the label.
+    &.children { flex-direction: column-reverse; }
+}
+
+.tree-popup-label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $color-gold;
+}
+
+.tree-popup-nodes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.tree-popup-empty {
+    color: $color-muted;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.tree-popup-focus {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.tree-popup-person {
+    width: 160px;
+    height: 160px;
+    background: #fff;
+    border: 2.5px solid $color-gold;
+
+    &.no-article {
+        background: #fff;
+        border-color: $color-gold;
+    }
+
+    .tree-node-name { font-size: 15px; }
+    .tree-node-dates { font-size: 12px; }
+}
+
+.tree-popup-read {
+    font-size: 14px;
 }
 
 .map-empty-state {

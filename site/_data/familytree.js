@@ -6,6 +6,7 @@ const DATES_RE = /\(\d{4}(?:[–\-]\d*)?\s*\)/;
 const PARENT_COUNT_WARNING_THRESHOLD = 3;
 const SUFFIX_RE_END = /\s+(Jr\.?|IV|III|II|V)$/i;
 const SUFFIX_RE_START = /^(Jr\.?|IV|III|II|V)\b/i;
+const SORT_SUFFIX_RE = /\s+(Jr\.?|Sr\.?|IV|III|II|V)$/i;
 const LINKED_RE = /\[([^\]]+)\]\(\/([^)/]+)\/\)/;
 
 function stripDates(str) {
@@ -46,6 +47,20 @@ function reverseNameOrder(titleAfterDatesStripped) {
     given = given.slice(0, suffixMatch.index).trim();
   }
   return `${given} ${surname}${suffix}`;
+}
+
+// "Given Name Surname [Jr]" → "Surname, Given Name [Jr]", for sorting people
+// who have no article (and so no "Surname, Given" title to sort by).
+// Anything from a "(" (or a mistyped ")") on is dropped: some parsed names carry stray dates
+// such as "(?–1871)" or an unclosed "(c" that would otherwise sort first.
+function surnameFirst(rawName) {
+  const name = rawName.replace(/\s*[()].*$/, "").replace(/^[^\p{L}]+/u, "").trim() || rawName.trim();
+  const suffixMatch = name.match(SORT_SUFFIX_RE);
+  const base = suffixMatch ? name.slice(0, suffixMatch.index).trim() : name;
+  const suffix = suffixMatch ? ` ${suffixMatch[1]}` : "";
+  const lastSpace = base.lastIndexOf(" ");
+  if (lastSpace === -1) return name;
+  return `${base.slice(lastSpace + 1)}, ${base.slice(0, lastSpace)}${suffix}`;
 }
 
 function shouldSkip(name) {
@@ -119,7 +134,8 @@ module.exports = function () {
     const normalized = normalizeJr(rawTitle);
     const withoutDates = stripDates(normalized);
     const name = reverseNameOrder(withoutDates);
-    nodeMap.set(slug, { id: slug, name, dates, hasArticle: true });
+    const sortName = stripDates(rawTitle);
+    nodeMap.set(slug, { id: slug, name, sortName, dates, hasArticle: true });
   }
 
   // Step 2: parse Parents fields, upsert nodes, collect links
@@ -138,13 +154,17 @@ module.exports = function () {
         nodeMap.set(parent.id, {
           id: parent.id,
           name: parent.name,
+          sortName: surnameFirst(parent.name),
           dates: parent.dates,
           hasArticle: false,
         });
       } else {
         // Fill in missing name/dates without overwriting existing values
         const existing = nodeMap.get(parent.id);
-        if (!existing.name && parent.name) existing.name = parent.name;
+        if (!existing.name && parent.name) {
+          existing.name = parent.name;
+          existing.sortName = surnameFirst(parent.name);
+        }
         if (!existing.dates && parent.dates) existing.dates = parent.dates;
       }
 
@@ -174,6 +194,7 @@ module.exports = function () {
 // Expose helpers for unit testing only
 module.exports._test = {
   reverseNameOrder,
+  surnameFirst,
   parseParentsField,
   extractDates,
   stripDates,

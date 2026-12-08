@@ -5,19 +5,25 @@ permalink: /family-tree/
 {% extends "base.njk" %}
 
 {% block head %}
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="/js/family-tree.js?v={{ cacheBust }}" defer></script>
 {% endblock %}
 
 {% block content %}
 <script type="application/json" id="familytree-data" data-pagefind-ignore>{{ familytree | dump | safe }}</script>
-<div class="tree-wrap">
-  <div class="tree-zoom-controls">
-    <button id="tree-zoom-in" aria-label="Zoom in">+</button>
-    <button id="tree-zoom-out" aria-label="Zoom out">&minus;</button>
+<div class="tree-page" data-pagefind-ignore>
+  <div class="index-header">
+    <h1 class="index-title">Family Tree</h1>
+    <input type="text" id="tree-filter" placeholder="Filter names…" aria-label="Filter names" class="index-filter">
   </div>
-  <svg id="family-tree" width="100%" data-pagefind-ignore>
-    <g id="tree-root"></g>
-  </svg>
+  <p class="tree-hint">Choose a person to see their parents and children.</p>
+  <div class="index-letters" id="tree-letters"></div>
+  <div id="tree-groups"></div>
+</div>
+
+<div class="tree-popup-overlay" id="tree-popup" hidden>
+  <div class="tree-popup" role="dialog" aria-modal="true" aria-labelledby="tree-popup-name">
+    <button type="button" class="tree-popup-close" id="tree-popup-close" aria-label="Close">&times;</button>
+    <div class="tree-popup-body" id="tree-popup-body"></div>
+  </div>
 </div>
 {% endblock %}

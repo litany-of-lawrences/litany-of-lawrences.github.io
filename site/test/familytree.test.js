@@ -117,6 +117,28 @@ describe("familytree.js helpers", () => {
   });
 });
 
+describe("surnameFirst", () => {
+  const { surnameFirst } = require("../_data/familytree.js")._test;
+
+  it("moves the surname to the front", () => {
+    assert.equal(surnameFirst("John Ernest Alexandre"), "Alexandre, John Ernest");
+  });
+
+  it("keeps a generational suffix at the end", () => {
+    assert.equal(surnameFirst("DeWitt Loomis Alexandre Jr"), "Alexandre, DeWitt Loomis Jr");
+    assert.equal(surnameFirst("Paul Gibert Thébaud Sr"), "Thébaud, Paul Gibert Sr");
+  });
+
+  it("ignores stray dates and leading brackets", () => {
+    assert.equal(surnameFirst("Benjamin Tonetti (?–1871)"), "Tonetti, Benjamin");
+    assert.equal(surnameFirst("[Joseph A"), "A, Joseph");
+  });
+
+  it("leaves a single name alone", () => {
+    assert.equal(surnameFirst("Regina"), "Regina");
+  });
+});
+
 describe("familytree.js full output", () => {
   it("returns { nodes, links } shape", () => {
     const mod = require("../_data/familytree.js");
@@ -131,6 +153,7 @@ describe("familytree.js full output", () => {
       assert.ok(n.id, `node missing id: ${JSON.stringify(n)}`);
       assert.ok(n.name, `node missing name: ${JSON.stringify(n)}`);
       assert.ok(typeof n.hasArticle === "boolean", `node missing hasArticle: ${JSON.stringify(n)}`);
+      assert.ok(n.sortName, `node missing sortName: ${JSON.stringify(n)}`);
     }
   });
 
@@ -140,6 +163,7 @@ describe("familytree.js full output", () => {
     assert.ok(james, "alexandre-james-henry-1848-1912 node not found");
     assert.ok(james.hasArticle === true);
     assert.equal(james.name, "James Henry Alexandre");
+    assert.equal(james.sortName, "Alexandre, James Henry");
   });
 
   it("node names are in natural order (Given Surname), not title order (Surname, Given)", () => {
