@@ -1,10 +1,12 @@
 # Saportas, William Francis (1871–1941)
 
-**Parents**: Edouard Saportas (1816–1885) and Isabel Jones Maxwell (1831–1908) .
+**Parents**: Edouard Saportas (1816–1885) and Isabel Jones Maxwell (1831–1908) . 
+
 **Spouse:** Frances Goode Cabanne (1872–1959), widow of Sylvester Henry Scovel (1869–1905).
 
-**Children:** None recorded.
-**Kinship:** Uncle of  Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post–World War II Smith generation.
+**Children:** None recorded. 
+
+**Kinship:** Uncle of Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post–World War II Smith generation.
 
 William, known as “Billy,” was a quintessential adventurer.
 
@@ -18,7 +20,7 @@ He returned to the United States and on April 5, 1897, married Frances Goode Cab
 
 Four months later Sylvester was sent to Alaska. to cover the Klondike gold rush; he took his new wife with him on an unusual honeymoon.
 
-In Skagway, Sylvester met two men, whom he put in touch with each other: William Francis “Billy” Saportas and Soapy Smith. Sylvester’s friendship with  Billy Saportas helped Saportas land a job at the Daily Alaskan, which developed into a friendship with Soapy Smith.  Scovel said of Soapy, “Smith may be a grafter, but he is one of the most generous, kind-hearted men I ever met in my life. He is always ready to help those in distress and he loves his family. To know Smith is to like him.” Not everyone agreed.
+In Skagway, Sylvester met two men, whom he put in touch with each other: William Francis “Billy” Saportas and Soapy Smith. Sylvester’s friendship with Billy Saportas helped Saportas land a job at the Daily Alaskan, which developed into a friendship with Soapy Smith. Scovel said of Soapy, “Smith may be a grafter, but he is one of the most generous, kind-hearted men I ever met in my life. He is always ready to help those in distress and he loves his family. To know Smith is to like him.” Not everyone agreed.
 
 A connoisseur of Alaskan history, Jeff Smith, recounted these events in :
 
@@ -44,7 +46,7 @@ Jeff Smith continued his account:
 
 The success of his soap racket and other scams helped him finance three successive criminal empires in Denver and Creede, both in Colorado, and in Skagway, Alaska.
 
-On the evening of July 8, 1898, about 9 p.m., Soapy Smith was inside Smith's Parlor drinking when William ‘Bill’ Saportas, a reporter for the Daily Alaskan and a member of the Soap Gang, came to Smith and gave him a note that read, ’the crowd is angry, if you want to do anything do it quick’' ... [signed] 'S'. Smith stuffed the note into his pocket, grabbed a rifle and revolver and decided to attend the vigilante meeting.
+On the evening of July 8, 1898, about 9 p.m., Soapy Smith was inside Smith's Parlor drinking when William ‘Bill’ Saportas, a reporter for the Daily Alaskan and a member of the Soap Gang, came to Smith and gave him a note that read, ’the crowd is angry, if you want to do anything do it quick’' ... \[signed\] 'S'. Smith stuffed the note into his pocket, grabbed a rifle and revolver and decided to attend the vigilante meeting.
 
 He was killed in the shootout on Juneau Wharf in Skagway, on July 8, 1898.”
 
@@ -52,7 +54,7 @@ His associates, including William Francis Saportas, who protested he was innocen
 
 ![saportas-william-francis-1871-1941](/images/saportas-william-francis-1871-1941-3.png)
 
-The newspaper reported that “W. F. Saportas will return [to Skaguay] on the next steamer. He says he came out to look after some business matters. He thinks that Soapy Smith wanted to commit suicide when he went down to the wharf. He thinks that the matter might have ended very differently had not Soapy ran up against the nervy Reid. He agrees with the prevailing opinion in the north that Skaguay will be a much better town now that Smith is dead.”
+The newspaper reported that “W. F. Saportas will return \[to Skaguay\] on the next steamer. He says he came out to look after some business matters. He thinks that Soapy Smith wanted to commit suicide when he went down to the wharf. He thinks that the matter might have ended very differently had not Soapy ran up against the nervy Reid. He agrees with the prevailing opinion in the north that Skaguay will be a much better town now that Smith is dead.”
 
 No one believed Saportas. But nothing happened to the deportees in Seattle.
 
