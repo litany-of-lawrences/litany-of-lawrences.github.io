@@ -1,7 +1,9 @@
 # Saportas, Edouard W. (1850–1898)
 
-**Parents:** Edouard Saportas (1816–1885) and Isabel Jones Maxwell (1831–1908).
-**Spouse:** Fannie Elmers Nichols (1854–1929).
+**Parents:** Edouard Saportas (1816–1885) and Isabel Jones Maxwell (1831–1908). 
+
+**Spouse:** Fannie Elmers Nichols (1854–1929). 
+
 **Kinship:** Uncle of Regina Matilde Saportas, the wife of Frederick Francis Alexandre, the granduncle of the post–World War II Smith generation.
 
 Born in Antwerp and educated in New York, Edouard W. became one of Thomas Edison’s collaborators and the American agent for the Edison Electric Light Company.
@@ -12,7 +14,7 @@ Restless by temperament, he moved to the Pacific Northwest in the 1890s, managin
 
 In 1869, he and his brothers Arnold, Frederick, and Adrian were listed as students in the French and English Institution for Young Gentlemen in New York. Their home is listed as Europe.
 
-He got the franchise for the first elevated railroad in Chicago. He was a friend of Thomas Edison and the American agent of the Edison Electric Light Company.  He established the Edison European Electric Light Company  and arranged for the illumination of the Kremlin for the coronation of Czar Alexander.
+He got the franchise for the first elevated railroad in Chicago. He was a friend of Thomas Edison and the American agent of the Edison Electric Light Company. He established the Edison European Electric Light Company and arranged for the illumination of the Kremlin for the coronation of Czar Alexander.
 
 However, he was publicly dubious about the future of electric lights. In 1884 he Said “Up to the resent electricity has not shown any great value as a general lighting medium, in fact it is doubtful whether, in competition with gas, Viz : the lighting of large districts from a central station, it can be made a commercial success.”
 
@@ -30,4 +32,4 @@ He boarded the Clara Nevada in Skagway to go to the United States to buy supplie
 
 ![saportas-edouard-w-1850-1898](/images/saportas-edouard-w-1850-1898-2.jpeg)
 
-“One of the 65 victims of the  steamer Clara Nevada, which foundered off the Alaskan coast Feb. 26, was E. W. Saportas, formerly of New York, whose wife has spent much time at the Brooks House and who has many personal friends here. Mr. Saportas has been living in Skagway the past eight months, having important contracts with the American and Canadian governments in regard to the dispatching of mails and to sending supplies to the mounted police. He took passage on the Clara Nevada at Skagway, leaving his brother, W. F. Saportas, at that place. His destination was Seattle, where he was to buy horses to be used in transporting supplies over the dreaded White Pass. The large quantity of powder carried by the Clara Nevada for use in the Treadwell mines near Juneau us supposed to have exploded and caused the destruction of the vessel.”
+“One of the 65 victims of the steamer Clara Nevada, which foundered off the Alaskan coast Feb. 26, was E. W. Saportas, formerly of New York, whose wife has spent much time at the Brooks House and who has many personal friends here. Mr. Saportas has been living in Skagway the past eight months, having important contracts with the American and Canadian governments in regard to the dispatching of mails and to sending supplies to the mounted police. He took passage on the Clara Nevada at Skagway, leaving his brother, W. F. Saportas, at that place. His destination was Seattle, where he was to buy horses to be used in transporting supplies over the dreaded White Pass. The large quantity of powder carried by the Clara Nevada for use in the Treadwell mines near Juneau us supposed to have exploded and caused the destruction of the vessel.”
