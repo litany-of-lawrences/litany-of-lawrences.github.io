@@ -1,6 +1,6 @@
 # Kennedy, Julian (1852-1932)
 
-**World’s Foremost Metallurgical Engineer**
+*World’s Foremost Metallurgical Engineer*
 
 ![kennedy-julian-1852-1932](/images/kennedy-julian-1852-1932-1.jpeg)
 
@@ -8,7 +8,7 @@
 
 **Married:** Jane Eliza Brenneman (1852-1930)
 
-**Children:** Lucy Belle Kennedy (1880-1962); Joseph Walker Kenendy (1884-1950); Julian Kennedy (1886-1955); Hugh Truesdale Kennedy (1888-1889); Eliza Jane Kennedy (1889-1964); Thomas Walker Kennedy (1894-1922). 
+**Children:** Lucy Belle Kennedy (1880-1962); Joseph Walker Kenendy (1884-1950); Julian Kennedy (1886-1955); Hugh Truesdale Kennedy (1888-1889); Eliza Jane Kennedy (1889-1964); Thomas Walker Kennedy (1894-1922).
 
 **Kinship:** Great-grandfather of the post-World War II Smith genration.
 

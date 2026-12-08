@@ -2,9 +2,12 @@
 
 ![schenck-frederic-1887-1919](/images/schenck-frederic-1887-1919-1.jpeg)
 
-**Parents:** John Frederic Schenck (1848–1905) and Mary Louisa Stone (1860–1954).
-**Spouse:** [Marie Civilise Alexandre (1891–1967)](/alexandre-marie-civilise-1891-1967/).
+**Parents:** John Frederic Schenck (1848–1905) and Mary Louisa Stone (1860–1954). 
+
+**Spouse:** [Marie Civilise Alexandre (1891–1967)](/alexandre-marie-civilise-1891-1967/). 
+
 **Children:** Anna (“Nancy”) Remsen Schenck (1919–1993).
+
 **Kinship:** Husband of [Marie Civilise Alexandre](/alexandre-marie-civilise-1891-1967/), the first cousin once removed of the post–World War II Smith generation.
 
 John Frederic was born in Lawrence, Long Island, and prepared at the Groton School. He studied and taught at Harvard. In 1917 he married Marie Civilse Alexandre.
@@ -23,7 +26,7 @@ The Harvard Crimson in its obituary reported:
 
 “Mr. Schenck was especially intimate with the undergraduate body, and spent much time and effort in earnest co-operation with them. As an undergraduate he had himself been president of the Advocate, and he was ever its staunch supporter throughout his connection with the University.
 
-“The following appreciation was written for the CRIMSON by Professor R. B. Merriman '96. [Professor Merriman, known as     , was the tutor of the Harvard undergraduate [Kennedy Smith](/smith-kennedy-1922-1996/).]
+“The following appreciation was written for the CRIMSON by Professor R. B. Merriman '96. \[Professor Merriman, known as , was the tutor of the Harvard undergraduate [Kennedy Smith](/smith-kennedy-1922-1996/).\]
 
 “Names, dates, and official titles, however essential for historic record, are likely to convey but an inadequate idea of a man's real life and work. In the present case they are even less significant than usual. The key to the characters and career of the man whom Harvard mourns today was his overflowing. human sympathy. It enabled him to vitalize everything to which he set his hand, to turn the most perfunctory and mechanical bit of drudgery into an interesting and important task. It was the source of his success as a teacher and administrator. It made him a host of friends, young and old, who flocked to him for help and advice on every conceivable subject.
 
@@ -33,4 +36,4 @@ Self-Sacrifice Always His Watchword.
 
 A Lover of Fair Argumentation
 
-“Intolerance was utterly detestable to him. Himself a man of strong opinions, he was always ready to listen to those of others. He fairly reveled in a stiff argument, provided his opponent would ‘play the game.’ He was never guilty of  ‘talking down’ to anyone, and fiercely resented it, if anyone tried to ‘talk down’ to him. He was sure to see the force of both the Faculty and the undergraduate points of view, and was in himself a solution of the perennial problem of ‘how to bring about a closer relation between teacher and student.’ Throughout his life he had struggled heroically against the galling restrictions imposed by a physical infirmity, and achieved results which would have been impossible for a spirit less gallant. When the great war came, and it was evident that he could not go to fight he manfully stuck to his post at Harvard, devoting all his energies to maintaining the continuity of instruction, and to keeping alive the undergraduate organizations with which he was most closely identified. This was his contribution to the common cause, and it were difficult to imagine a finer or more useful one.”
+“Intolerance was utterly detestable to him. Himself a man of strong opinions, he was always ready to listen to those of others. He fairly reveled in a stiff argument, provided his opponent would ‘play the game.’ He was never guilty of ‘talking down’ to anyone, and fiercely resented it, if anyone tried to ‘talk down’ to him. He was sure to see the force of both the Faculty and the undergraduate points of view, and was in himself a solution of the perennial problem of ‘how to bring about a closer relation between teacher and student.’ Throughout his life he had struggled heroically against the galling restrictions imposed by a physical infirmity, and achieved results which would have been impossible for a spirit less gallant. When the great war came, and it was evident that he could not go to fight he manfully stuck to his post at Harvard, devoting all his energies to maintaining the continuity of instruction, and to keeping alive the undergraduate organizations with which he was most closely identified. This was his contribution to the common cause, and it were difficult to imagine a finer or more useful one.”
