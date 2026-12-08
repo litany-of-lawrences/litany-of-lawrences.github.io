@@ -2,9 +2,12 @@
 
 ![lawrence-hannah-1758-1838](/images/lawrence-hannah-1758-1838-1.png)
 
-**Parents:** John Lawrence (1732–1794) and Ann Burling (1735–1821)
+**Parents:** John Lawrence (1732–1794) and Ann Burling (1735–1821) 
+
 **Spouse:** [Jacob Schieffelin (1757–1835)](/schieffelin-jacob-1757-1835/)
-**Children:** Edward Lawrence Schieffelin (1781–1850), [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/), Anna Maria Schieffelin (1788–1843), Effingham Schieffelin (1791–1863), Jacob Schieffelin (1793–1880), John Lawrence Schieffelin (1796–1866), and [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1899)
+
+**Children:** Edward Lawrence Schieffelin (1781–1850), [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/), Anna Maria Schieffelin (1788–1843), Effingham Schieffelin (1791–1863), Jacob Schieffelin (1793–1880), John Lawrence Schieffelin (1796–1866), and [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1899) 
+
 **Kinship:** Fourth great-grandmother of the post-World War II Smith generation
 
 **Early Life and Family Background**
@@ -65,25 +68,15 @@ Only after her marriage—and after her removal from New York—did it become wi
 
 The following verse, “Address’d to a Canary Bird,” though not political, is characteristic of her style: graceful, observant, and touched with moral reflection.
 
-Address’d to a Canary Bird⟨/center⟩
-––––––––––––
+Address’d to a Canary Bird⟨/center⟩ ––––––––––––
 
-Pensive warbler cease thy fear
-Charmer there’s no danger near
-Rest contented, quite secure
-From the Ills thy race endure.
-If you wing the open air
-Ah! what woes await you there!
-…
-Lovly warbler, rest content,
-All those cruel Ills prevent.
+Pensive warbler cease thy fear Charmer there’s no danger near Rest contented, quite secure From the Ills thy race endure. If you wing the open air Ah! what woes await you there! … Lovly warbler, rest content, All those cruel Ills prevent.
 
 (The spelling and punctuation are preserved as written in the original manuscript.)
 
 Her most daring poem, “On the Purpose to which the Avenue Adjoining Trinity Church has of late been dedicated, 1779,” lampooned the airs and idle behavior of British officers in occupied New York, and especially their habit of using the cemetery walk of Trinity Church as a fashionable promenade. The satire was bold for a young female Friend in wartime, and though she concealed her authorship under the name “Mathilda,” her verses were whispered about with admiration.
 
-From “On the Purpose to which the Avenue Adjoining Trinity Church has of late been dedicated, 1779”
-––––––––––––
+From “On the Purpose to which the Avenue Adjoining Trinity Church has of late been dedicated, 1779” ––––––––––––
 
 This is the scene of gay resort,
 
