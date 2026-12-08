@@ -823,6 +823,20 @@ body.tree-popup-open {
   font-size: 12px;
 }
 
+.tree-page .index-letter-link {
+  width: auto;
+  min-width: 28px;
+  padding: 0 6px;
+}
+
+.tree-popup-generation {
+  margin: 0;
+  color: #7b7b7b;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
 .tree-popup-read {
   font-size: 14px;
 }
@@ -915,167 +929,6 @@ body.tree-popup-open {
   font-style: italic;
   color: #7b7b7b;
   padding: 48px 0;
-}
-
-.generations-page {
-  max-width: 100%;
-  margin: 0 auto;
-  padding: 32px 24px;
-  position: relative;
-}
-
-.generations-container {
-  position: relative;
-}
-
-.generations-empty {
-  text-align: center;
-  font-style: italic;
-  color: #7b7b7b;
-  padding: 48px 0;
-}
-
-.gen-tier {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.gen-tier-label {
-  font-size: 11px;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: #c8a96e;
-  margin-bottom: 10px;
-}
-
-.gen-tier-cards {
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.gen-card {
-  background: #fff;
-  border: 1px solid #c8b89a;
-  border-radius: 6px;
-  padding: 10px 14px;
-  min-width: 120px;
-  max-width: 160px;
-  text-align: center;
-  transition: opacity 0.2s, background 0.2s;
-}
-
-.gen-card--has-article {
-  border-color: #c8a96e;
-}
-.gen-card--has-article .gen-card-name {
-  color: #8b6340;
-  text-decoration: none;
-  display: block;
-}
-.gen-card--has-article .gen-card-name:hover {
-  color: #2c1810;
-}
-
-.gen-card-name {
-  font-size: 13px;
-  font-weight: bold;
-  color: #2c1810;
-  font-family: Baskerville, "Baskerville Old Face", "Libre Baskerville", Georgia, "Times New Roman", serif;
-  margin-bottom: 2px;
-}
-
-.gen-card-dates {
-  font-size: 11px;
-  color: #7b7b7b;
-}
-
-.gen-card.is-dimmed {
-  opacity: 0.3;
-}
-
-.gen-card.is-highlighted {
-  background: rgb(242.075, 234.79, 220.925);
-}
-
-.gen-tier-connector {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 4px 0 8px 0;
-}
-
-.gen-tier-line {
-  width: 2px;
-  height: 18px;
-  background: #c8b89a;
-}
-
-.gen-tier-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #c8a96e;
-}
-
-.gen-svg-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-}
-.gen-svg-overlay line {
-  stroke: #c8a96e;
-  stroke-width: 1.5;
-  opacity: 0;
-  transition: opacity 0.2s;
-}
-.gen-svg-overlay.is-active line.is-visible {
-  opacity: 1;
-}
-
-.gen-dot-nav {
-  position: fixed;
-  right: 24px;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  z-index: 100;
-}
-
-.gen-dot-nav-item {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  border: 2px solid #c8b89a;
-  background: #f5f0e8;
-  color: #7b7b7b;
-  font-family: Baskerville, "Baskerville Old Face", "Libre Baskerville", Georgia, "Times New Roman", serif;
-  font-size: 11px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: all 0.2s;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-}
-.gen-dot-nav-item:hover {
-  border-color: #c8a96e;
-  color: #2c1810;
-}
-.gen-dot-nav-item.is-active {
-  background: #c8a96e;
-  border-color: #c8a96e;
-  color: #fff;
 }
 
 .index-page {
