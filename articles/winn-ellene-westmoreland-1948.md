@@ -2,12 +2,17 @@
 
 ![winn-ellene-westmoreland-1948](/images/winn-ellene-westmoreland-1948-1.png)
 
-Ellene at VMI in 1979, unveiling the statue of her step-grandfather, Gen. Marshall
+*Ellene at VMI in 1979, unveiling the statue of her step-grandfather, Gen. Marshall*
 
-**Parents:** [James Julius Winn (1907–1990)](/winn-james-julius-1907-1990/) and [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/).
-**Married:** Michael Hall Mobbs (1948– ), who represented the U.S. Secretary of Defense at the Strategic Arms Reduction Talks (START) in the 1980s. It appears the marriage ended in divorce; he later married a Russian attorney.
-**Children:** Michael Hill Mobbs, Jr. (1986– ) and Ellene Glenn Mobbs (1989– ).
+**Parents:** [James Julius Winn (1907–1990)](/winn-james-julius-1907-1990/) and [Molly Pender Brown (1912–1997)](/brown-molly-pender-1912-1997/). 
+
+**Married:** Michael Hall Mobbs (1948– ), who represented the U.S. Secretary of Defense at the Strategic Arms Reduction Talks (START) in the 1980s. It appears the marriage ended in divorce; he later married a Russian attorney. 
+
+**Children:** Michael Hill Mobbs, Jr. (1986– ) and Ellene Glenn Mobbs (1989– ). 
+
 **Kinship:** Fourth cousin of the post–World War II Smith generation.
+
+---
 
 **Early Life and Family Background**
 
