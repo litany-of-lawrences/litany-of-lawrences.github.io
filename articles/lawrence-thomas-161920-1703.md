@@ -1,14 +1,16 @@
 # Lawrence, Thomas (1619/20–1703)
 
-Major
+*Major of Horse*
 
-**Parents:** Thomas Lawrence (1588–1624/25) and Joane Antrobus (1592–1661) 
+**Parents:** Thomas Lawrence (1588–1624/25) and Joane Antrobus (1592–1661).
 
-**Spouse:** (1) Name not preserved; (2) Mary Ferguson 
+**Spouse:** (1) Name not preserved; (2) Mary Ferguson.
 
-**Children:** William (by first wife); by Mary Ferguson: Thomas (1644–1703), Elizabeth (165?–1683), Martha (1653–1699), Jonathan (1659–1729) 
+**Children:** William (by first wife); by Mary Ferguson: Thomas (1644–1703), Elizabeth (165?–1683), Martha (1653–1699), Jonathan (1659–1729).
 
-**Kinship:** Eighth great-granduncle of the post–World War II Smith generation
+**Kinship:** Eighth great-granduncle of the post–World War II Smith generation.
+
+---
 
 **Early Life and Emigration**
 

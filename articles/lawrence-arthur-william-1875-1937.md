@@ -2,13 +2,15 @@
 
 ![lawrence-arthur-william-1875-1937](/images/lawrence-arthur-william-1875-1937-1.png)
 
-**Parents**: William van Duzer Lawrence (1842–1927) and Sarah Elizabth Bates (1845–1926)
+**Parents**: William van Duzer Lawrence (1842–1927) and Sarah Elizabth Bates (1845–1926).
 
 **Spouse:** (1) Ida Virginia Heppe (1873–1934); (2) Hilda Seccomb (1879–1978).
 
 **Children**: William van Duzer Lawrence (1904–1976) and Christopher Lawrence (1909–1954).
 
-**Kinship:** Fifth cousin  three times removed of the post-World War Two Smith generation.
+**Kinship:** Fifth cousin three times removed of the post-World War Two Smith generation.
+
+---
 
 **Education**
 
