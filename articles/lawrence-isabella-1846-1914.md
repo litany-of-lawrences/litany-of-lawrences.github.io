@@ -1,12 +1,14 @@
 # Lawrence, Isabella (1846–1914)
 
-**Parents:** [John Watson Lawrence (1800–1888)](/lawrence-john-watson-1800-1888/) and Elizabeth Bowne (1815–1891). 
+**Parents:** [John Watson Lawrence (1800–1888)](/lawrence-john-watson-1800-1888/) and Elizabeth Bowne (1815–1891).
 
-**Spouse:** [Lemuel Dandridge (1842–1919)](/dandridge-lemuel-1842-1919/). 
+**Spouse:** [Lemuel Dandridge (1842–1919)](/dandridge-lemuel-1842-1919/).
 
-**Children:** [Edmund Pendleton Dandridge (1880–1959)](/dandridge-edmund-pendleton-1880-1959/). 
+**Children:** [Edmund Pendleton Dandridge (1880–1959)](/dandridge-edmund-pendleton-1880-1959/).
 
 **Kinship:** The fourth cousin three times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Ancestry**
 

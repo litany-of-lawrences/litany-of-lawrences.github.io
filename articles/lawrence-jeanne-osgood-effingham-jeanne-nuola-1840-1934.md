@@ -4,8 +4,11 @@
 
 **Spouse:** None recorded.
 
-**Children:** None recorded.
+**Children:** None recorded. 
+
 **Kinship:** First cousin four times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Education**
 
@@ -31,29 +34,9 @@ Jeanne later undertook theatrical production herself. She founded a small compan
 
 Jeanne also wrote poetry, sometimes under her stage name. The following poem, published in the Marion Daily Star (Ohio) in 1923, reflects her religious and sentimental style:
 
-**IN MEMORIAM.**
-[By Mme. Jeanne Nuola.]
+**IN MEMORIAM.**\[By Mme. Jeanne Nuola.\]
 
-Grieve not brave heart
-So tried by Fate's decrees
-That mortal man might
-Understand—God took thine own—
-So great in soul, in heart so true—
-To teach humanity
-The depth of immortality—
-All he did undertake
-Was by divine decree,
-And in his “weakness,”
-By the world so called,
-Was his immortal strength.
-By love and tenderness,
-By fellowship for man,
-He won all hearts to him:
-Now bowed in grief too deep:
-To realize the greatness of the man.
-Grieve not brave heart!
-A soldier of the cross was he—
-This valiant man of destiny.
+Grieve not brave heart So tried by Fate's decrees That mortal man might Understand—God took thine own— So great in soul, in heart so true— To teach humanity The depth of immortality— All he did undertake Was by divine decree, And in his “weakness,” By the world so called, Was his immortal strength. By love and tenderness, By fellowship for man, He won all hearts to him: Now bowed in grief too deep: To realize the greatness of the man. Grieve not brave heart! A soldier of the cross was he— This valiant man of destiny.
 
 **Assessment**
 

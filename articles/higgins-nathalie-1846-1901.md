@@ -1,9 +1,14 @@
 # Higgins, Nathalie (1846–1901)
 
-**Parents:** [Nathaniel Dyer Higgins (1823–1882)](/higgins-nathaniel-dyer-1823-1882/) and Elizabeth C. Sturgess (1825–?).
-**Spouse:** Jules Reynal Roche Fermoy de Saint-Michel (1838–1894).
-**Children:** Mathilde Eugénie Reynal (1870–1938), Nathaniel Claude Reynal (1871–1928), Jules Reynal (1874–1879), and Eugène Sugny Reynal (1877–1939).
+**Parents:** [Nathaniel Dyer Higgins (1823–1882)](/higgins-nathaniel-dyer-1823-1882/) and Elizabeth C. Sturgess (1825–?). 
+
+**Spouse:** Jules Reynal Roche Fermoy de Saint-Michel (1838–1894). 
+
+**Children:** Mathilde Eugénie Reynal (1870–1938), Nathaniel Claude Reynal (1871–1928), Jules Reynal (1874–1879), and Eugène Sugny Reynal (1877–1939). 
+
 **Kinship:** Mother-in-law of Sarah Caldwell, the great-grandmother of the post–World War II Smith generation.
+
+---
 
 **Early Life and Marriage**
 
@@ -39,4 +44,4 @@ By then, Nathalie had converted to Catholicism and undertaken a major act of phi
 
 On April 29, 1901, as Nathalie lay dying at her Madison Avenue home, Archbishop Michael Corrigan performed the wedding of her son Nathaniel Claude Reynal to Sara Caldwell Rutter, widow of Nathaniel Rutter. Nathalie died on May 2, 1901, and was buried from St. John the Evangelist, the church she had built.
 
-_____________________________________________________________________________
+---

@@ -1,10 +1,14 @@
 # Lawrence, John Smith II (1860–1903)
 
-**Parents:** [John Smith Lawrence (1818–1880)](/lawrence-john-smith-1818-1880/) and Sarah Elizabeth Mauran (1823–1878). 
+**Parents:** [John Smith Lawrence (1818–1880)](/lawrence-john-smith-1818-1880/) and Sarah Elizabeth Mauran (1823–1878).
 
-**Spouse:** Sarah Ray Wynn (1864–1904). 
+**Spouse:** Sarah Ray Wynn (1864–1904).
 
-**Children:** [John Smith Lawrence](/lawrence-john-smith-1818-1880/) III (1882–1945), [Sarah Ray “Dimple” Lawrence (1884–1902)](/lawrence-sarah-ray-dimple-1884-1902/), \[Infant Lawrence\] (died in infancy), Margaret Mauran Lawrence (1894–1967), and Anna Schiller Lawrence (1897–1988). **Kinship:** Sixth cousin four times removed of the post–World War II Smith generation.
+**Children:** [John Smith Lawrence](/lawrence-john-smith-1818-1880/) III (1882–1945), [Sarah Ray “Dimple” Lawrence (1884–1902)](/lawrence-sarah-ray-dimple-1884-1902/), \[Infant Lawrence\] (died in infancy), Margaret Mauran Lawrence (1894–1967), and Anna Schiller Lawrence (1897–1988). 
+
+**Kinship:** Sixth cousin four times removed of the post–World War II Smith generation.
+
+---
 
 **Biography**
 
