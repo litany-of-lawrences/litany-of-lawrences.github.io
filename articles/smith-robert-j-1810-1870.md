@@ -1,12 +1,14 @@
 # Smith, Robert J. (1810–1870)
 
-**Parents:** Unknown. 
+**Parents:** Unknown.
 
 **Married:** Sarah Ann Crawford (1822–1890).
 
- **Children:** Amanda Smith (1850–1937), George Bruce Smith (b. 1851), Uenia S. Smith (1855–1936), Sarah Eva (“Sadie”) Smith (1858–1942), [Robert Sample Smith (1860–1917)](/smith-robert-sample-1860-1917/), Crawford Porter Smith (1861–1897). 
+**Children:** Amanda Smith (1850–1937), George Bruce Smith (b. 1851), Uenia S. Smith (1855–1936), Sarah Eva (“Sadie”) Smith (1858–1942), [Robert Sample Smith (1860–1917)](/smith-robert-sample-1860-1917/), Crawford Porter Smith (1861–1897).
 
 **Kinship:** Second great-grandfather of the post–World War II Smith generation.
+
+---
 
 **Early Life**
 

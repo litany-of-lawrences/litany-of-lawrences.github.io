@@ -1,12 +1,14 @@
 # Schieffelin, Henry Hamilton (1783–1865)
 
-**Parents:** [Jacob Schieffelin (1757–1835)](/schieffelin-jacob-1757-1835/) and Hannah Lawrence (1758–1858). 
+**Parents:** [Jacob Schieffelin (1757–1835)](/schieffelin-jacob-1757-1835/) and Hannah Lawrence (1758–1858).
 
-**Spouse:** Maria Theresa Bradhurst (1786–1872). 
+**Spouse:** Maria Theresa Bradhurst (1786–1872).
 
 **Children:** Maria Theresa Schieffelin (1807-1886), Henry Maunsell Schieffelin (1808-1890), Samuel Bradhurst Schieffelin (1811-1900), James Lawrence Schieffelin (1813-1880), Philip Schieffelin (1815-1883), Sydney Augustus Schieffelin (1818-1894), Julia Schieffelin (1821-1871), Washington Schieffelin (1823), Bradhurst Schieffelin (1824-1909), and Eugene Schieffelin (1827-1906).
 
 **Kinship:** The first cousin five times removed of the post-World War II Smith generation.
+
+---
 
 Henry Hamilton Schieffelin was born in Detroit and was named after [Jacob Schieffelin](/schieffelin-jacob-1757-1835/)’s General in the British Army. Schieffelin graduated from Columbia College in Manhattan in 1801, where he studied law with Cadwallader D. Colden. Schieffelin office was at 123 Pearl Street in Manhattan.
 

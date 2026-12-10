@@ -2,15 +2,17 @@
 
 ![speyer-vivian-claire-1907-2001](/images/speyer-vivian-claire-1907-2001-1.png)
 
-**Parents:** [Sir Edgar Speyer (1862–1932)](/speyer-sir-edgar-1862-1932/) and Leonora von Stosch (1872–1956) 
+**Parents:** [Sir Edgar Speyer (1862–1932)](/speyer-sir-edgar-1862-1932/) and Leonora von Stosch (1872–1956)
 
-**Spouse:** John Cecil Currie (1902–1973) 
+**Spouse:** John Cecil Currie (1902–1973)
 
-**Children:** Edgar Speyer Currie (b. 1936) and Leonora Currie (b. 1939) 
+**Children:** Edgar Speyer Currie (b. 1936) and Leonora Currie (b. 1939)
 
 **Kinship:** Stepdaughter of Leonora von Stosch, who was the wife of Louis Howland, who was the husband of [Virginia Lee Lawrence](/lawrence-virginia-lee-1864-1891/), the great-grandaunt of the post-World War II Smith generation.
 
-Vivian Claire Speyer was born in London in 1907, the youngest daughter of Sir Edgar and Lady Leonora Speyer. She spent her early childhood in the musical and artistic atmosphere of her parents’ Grosvenor Street home, where such figures as Elgar, Debussy, Percy Grainger, and Richard Strauss were frequent guests. After the family left England in 1915 amid anti-German sentiment, Vivian grew up in New York and was educated in private schools in both America and France.
+---
+
+daughter of Sir Edgar and Lady Leonora Speyer. She spent her early childhood in the musical and artistic atmosphere of her parents’ Grosvenor Street home, where such figures as Elgar, Debussy, Percy Grainger, and Richard Strauss were frequent guests. After the family left England in 1915 amid anti-German sentiment, Vivian grew up in New York and was educated in private schools in both America and France.
 
 In 1930 she married John Cecil Currie, a British civil engineer educated at Cambridge and active in industrial design and later in wartime logistics. The couple divided their lives between London and New York, maintaining the Speyer family’s international character. They had two children, Edgar Speyer Currie and Leonora Currie.
 

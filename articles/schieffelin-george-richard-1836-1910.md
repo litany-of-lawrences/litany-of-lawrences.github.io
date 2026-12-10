@@ -2,15 +2,17 @@
 
 ![schieffelin-george-richard-1836-1910](/images/schieffelin-george-richard-1836-1910-1.jpeg)
 
-**Congressman**
+*Congressman*
 
 **Parents:** [Richard Lawrence](/lawrence-richard-1725-1781/) Schieffelin (1801–1889) and Margaret Helen McKay (1813–1892).
 
- **Married:** Julia Matilda Delaplaine (1851–1915).
+**Married:** Julia Matilda Delaplaine (1851–1915).
 
- **Children:** [Julia Florence Schieffelin (1869–1963)](/schieffelin-julia-florence-1869-1963/); Margaret Helen Schieffelin (1870–1948); Matilda Constance Schieffelin (1873–1963); Sara Dorothy Schieffelin (1877–1946); Dorothy Schieffelin (1880– ); George Delaplaine Schieffelin (1884–1950). 
+**Children:** [Julia Florence Schieffelin (1869–1963)](/schieffelin-julia-florence-1869-1963/); Margaret Helen Schieffelin (1870–1948); Matilda Constance Schieffelin (1873–1963); Sara Dorothy Schieffelin (1877–1946); Dorothy Schieffelin (1880– ); George Delaplaine Schieffelin (1884–1950).
 
 **Kinship:** The second cousin four times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Education**
 

@@ -2,13 +2,15 @@
 
 ![schieffelin-eugene-1827-1906](/images/schieffelin-eugene-1827-1906-1.png)
 
-**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872). 
+**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872).
 
-**Married:** Catherine Tonnelé Hall (1829–1910), daughter of Valentine Gill Hall and Susan Tonnelé, and sister of Valentine Hall Jr., maternal grandfather of First Lady Eleanor Roosevelt. 
+**Married:** Catherine Tonnelé Hall (1829–1910), daughter of Valentine Gill Hall and Susan Tonnelé, and sister of Valentine Hall Jr., maternal grandfather of First Lady Eleanor Roosevelt.
 
-**Children:** None recorded. 
+**Children:** None recorded.
 
 **Kinship:** The second cousin four times removed of the post-World War II Smith generation.
+
+---
 
 **Early Life and Family Background**
 

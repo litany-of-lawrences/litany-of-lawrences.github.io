@@ -2,11 +2,15 @@
 
 ![speyer-sir-edgar-1862-1932](/images/speyer-sir-edgar-1862-1932-1.png)
 
-**Parents:** Gustav Speyer (1828–1903) and Sophia Rubino (1838–1899).
-**Spouses:** (1) Elizabeth Stiefel; (2) Leonora von Stosch (1872–1956).
+**Parents:** Gustav Speyer (1828–1903) and Sophia Rubino (1838–1899). 
+
+**Spouses:** (1) Elizabeth Stiefel; (2) Leonora von Stosch (1872–1956). 
+
 **Children:** Pamela Speyer (1903–1986), Leonora Speyer (1905–1987), and [Vivian Claire Speyer (1907–2001)](/speyer-vivian-claire-1907-2001/).
 
-**Kinship:** Husband of Leonora von Stosch, who was the wife of Louis Howland,  who was the husband of [Virginia Lee Lawrence](/lawrence-virginia-lee-1864-1891/), the great-grandaunt of the post-World War II Smith generation.
+**Kinship:** Husband of Leonora von Stosch, who was the wife of Louis Howland, who was the husband of [Virginia Lee Lawrence](/lawrence-virginia-lee-1864-1891/), the great-grandaunt of the post-World War II Smith generation.
+
+---
 
 **Early Life and Education**
 
@@ -42,4 +46,4 @@ The Speyers took refuge in the United States, but suspicion pursued them. When S
 
 Speyer spent his remaining years quietly in the United States and Europe. He died in 1932 in Germany, where he had traveled for surgery. His treatment by the British government and press has come to be recognized as one of the most unjust episodes of wartime hysteria. Antony Lentin’s study Banker, Traitor, Scapegoat, Spy? The Troublesome Case of Sir Edgar Speyer (Oxford University Press, 2013) provides the fullest account of the case.
 
-______________________________________________________________________________
+---
