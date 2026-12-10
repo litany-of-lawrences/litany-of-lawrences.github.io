@@ -1,5 +1,4 @@
-
-![](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2FBradish%20Johnson%201.png)
+![](/images/Bradish Johnson 1.png)
 
 # Johnson, Bradish (1811-1892)
 
@@ -10,6 +9,8 @@
 **Children:** Lucy Ann Johnson (1837-), William Martin Johnson (1839-1875), Margaret Lawrence Johnson (1841-1884), George Washington Johnson (1843-1883), Louisa Johnson (1846-1901), Sarah Rice Johnson (1847-1920), Bradish Johnson Jr. (1851-1918), Helena Johnson (1855-1927), Henry Meyer Johnson (1855-1907), and Effingham Lawrence Johnson (1860-1897).
 
 **Kinship:** Husband of sixth cousin four times removed of the post-World War II Smith generation.
+
+---
 
 Bradish Johnson was the type of Southerner who gave slavery a bad name and the type of capitalist who inspired Communism. Fortunately, he was related to the Lawrences only by marriage.
 
@@ -25,7 +26,7 @@ Bradish Johnson was named after his father’s business partner, George Bradish.
 
 Johnson started out as a partner in the distilling company William Johnson and Sons. After his father's death, he went into business for decades with a man named Moses Lazarus, the father of poet Emma Lazarus, as Johnson and Lazarus. Upon the retirement of Lazarus, the firm was renamed Bradish Johnson and Sons. The Johnsons owned several properties. The largest facility occupied two city blocks near the Hudson River, from Ninth Avenue to Eleventh Avenue between 15th and 16th Streets. The distillery was east of Tenth Avenue, while the cow barns and dairy were located west of Tenth.
 
-![](http://asset.localhost/C%3A%5CUsers%5CLes%5CAppData%5CRoaming%5Clitany-of-lawrences%5Crepo%2Fimages%2FSwill%20milk.png)
+![](/images/Swill milk.png)
 
 **Swill milk Scandal**
 

@@ -8,6 +8,8 @@
 
 **Kinship:** Mother of [James Henry Caldwell](/caldwell-james-henry-1865-1931/), the third great-grandfather of the post–World War II Smith generation.
 
+---
+
 **Early Life**
 
 Margaret Abrams was born in 1816, reportedly in New York City. Little is yet documented about her family background or early years, and further research may clarify her origins.

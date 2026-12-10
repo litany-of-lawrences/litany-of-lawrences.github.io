@@ -8,6 +8,8 @@
 
 **Kinship:** First cousin once removed of the post–World War II Smith generation.
 
+---
+
 **Early Life and Education**
 
 Dewitt Loomis Alexandre was born in 1917. He was educated at The Pomfret School and later at Harvard University.

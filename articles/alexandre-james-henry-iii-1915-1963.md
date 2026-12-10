@@ -10,6 +10,8 @@
 
 **Kinship:** First cousin once removed of the post–World War II Smith generation.
 
+---
+
 **Early Life and Education**
 
 James Henry Alexandre III was born in 1915, the eldest son of [James Henry Alexandre](/alexandre-james-henry-1848-1912/) Jr. and [Anne Loomis](/loomis-anne-1890-1948/). He was educated at the Pomfret School, Le Rosey in Switzerland, and Harvard University, where he continued to Harvard Law School. While at Harvard he was a member of the Hasty Pudding Institute of 1770 and the Iroquois Club.
