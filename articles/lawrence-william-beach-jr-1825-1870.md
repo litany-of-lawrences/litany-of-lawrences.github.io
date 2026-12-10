@@ -1,16 +1,16 @@
 # Lawrence, William Beach Jr. (1825–1870)
 
-**Parents:** [William Beach Lawrence (1800–1881)](/lawrence-william-beach-1800-1881/) and Esther Rogers Gracie (1801–1857). 
+**Parents:** [William Beach Lawrence (1800–1881)](/lawrence-william-beach-1800-1881/) and Esther Rogers Gracie (1801–1857).
 
-**Spouse:** None recorded. 
+**Spouse:** None recorded.
 
-**Children:** None recorded.. **Kinship:**
+**Children:** None recorded.
 
-Sixth cousin four times removed of the post–World War II Smith generation.
-
-**Family Background**
+**Kinship:** Sixth cousin four times removed of the post–World War II Smith generation.
 
 ---
+
+**Family Background**
 
 William Beach Lawrence, Jr. was the son of [William Beach Lawrence](/lawrence-william-beach-1800-1881/), Sr, the distinguished Rhode Island jurist, international-law scholar, diplomat, and politician who served as Lieutenant Governor and Acting Governor of Rhode Island. Through his mother, Esther Rogers Gracie, he was connected to the prominent Gracie family of New York, placing him within the social and commercial elite of the antebellum Northeast.
 

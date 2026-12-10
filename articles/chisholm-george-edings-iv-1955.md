@@ -1,8 +1,11 @@
 # Chisholm, George Edings IV (1955– )
 
-**Parents:** George Edings Chisholm II (1932– ) and Mary-Burr Chaput (1934–2012).
-**Married:** Vanessa (1955– ).
-**Children:** George Edings Chisholm IV (per family record provided).
+**Parents:** George Edings Chisholm II (1932– ) and Mary-Burr Chaput (1934–2012). 
+
+**Married:** Vanessa (1955– ). 
+
+**Children:** George Edings Chisholm IV (per family record provided). 
+
 **Kinship:** The sixth cousin of the post–World War II Smith generation.
 
 **Scientific work (yeast nitrogen metabolism and gene regulation)**

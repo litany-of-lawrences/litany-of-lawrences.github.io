@@ -2,11 +2,13 @@
 
 **Parents:** [Frederick Newbold Lawrence (1834–1916)](/lawrence-frederick-newbold-1834-1916/) and Elizabeth Miller Boyce (1835–1894).
 
-**Spouse:** [Louis Meredith Howland (1855–1921)](/howland-louis-meredith-1855-1921/) on December 19, 1883, at St. George’s Church, Bayside, Long Island. 
+**Spouse:** [Louis Meredith Howland (1855–1921)](/howland-louis-meredith-1855-1921/) on December 19, 1883, at St. George’s Church, Bayside, Long Island.
 
-**Children:** [Elizabeth Lawrence Howland (1885–1973)](/howland-elizabeth-lawrence-1885-1973/), Hortense Howland (1886–1975), and Nathalie Mary Howland (1887–1931). 
+**Children:** [Elizabeth Lawrence Howland (1885–1973)](/howland-elizabeth-lawrence-1885-1973/), Hortense Howland (1886–1975), and Nathalie Mary Howland (1887–1931).
 
 **Kinship:** Great-grandaunt of the post–World War II Smith generation.
+
+---
 
 **Early Life and Family Background**
 

@@ -1,9 +1,11 @@
 # Clark, Samuel Adams Jr. (1910–1998)
 
-**Parents:** [Samuel Adams Clark (1875–1931)](/clark-samuel-adams-1875-1931/) and [Gertrude Jerome](/jerome-gertrude-1853-1883/) Alexandre (1879–1949).
+**Parents:** [Samuel Adams Clark (1875–1931)](/clark-samuel-adams-1875-1931/) and [Gertrude Jerome](/jerome-gertrude-1853-1883/) Alexandre (1879–1949). 
+
 **Married:** (1.) Elizabeth Lanier Fenno (1916–1969); (2.) Caroline Agnes Franklyn (1924–1981); (3.) Meredith Marie Dunlap (1917–2000).
 
-**Children:** None recorded.
+**Children:** None recorded. 
+
 **Kinship:** First cousin once removed of the post–World War II Smith generation.
 
 **Early Life**
@@ -22,7 +24,7 @@ Following the war, Clark entered civilian employment as an accounts manager with
 
 **Later Marriages and Death**
 
-After his first marriage ended, Clark married Caroline Agnes Franklyn (1924–1981), and later Marie Dunlap Meredith (1917–2000). He lived quietly in California until his death in 1998.\
+After his first marriage ended, Clark married Caroline Agnes Franklyn (1924–1981), and later Marie Dunlap Meredith (1917–2000). He lived quietly in California until his death in 1998.\\
 
 **Note**
 

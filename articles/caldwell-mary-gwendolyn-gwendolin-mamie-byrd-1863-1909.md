@@ -1,10 +1,10 @@
-# Caldwell, Mary Gwendolyn \[Gwendolin\] “Mamie” Byrd (1863–1909)
+# Caldwell, M ary Gwendolyn \[Gwendolin\] “Mamie” Byrd (1863–1909)
 
 **Parents:** [William Shakespeare Caldwell (1821–1874)](/caldwell-william-shakespeare-1821-1874/) and Mary Elizabeth Grayson Breckenridge (1833–1867).
 
-**Married:** François Jean Louis, Marquis des Monstiers-Mérinville (1847–1919). 
+**Married:** François Jean Louis, Marquis des Monstiers-Mérinville (1847–1919).
 
-**Children:** None known. 
+**Children:** None known.
 
 **Kinship:** First cousin three times removed of the post–World War II Smith generation.
 

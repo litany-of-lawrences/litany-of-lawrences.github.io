@@ -1,10 +1,10 @@
 # Lawrence, William (c. 1622–1680)
 
-The Settler
+*The Settler*
 
-**Parents:** [Thomas Lawrence](/lawrence-thomas-1733-1817/) (d. 1625) and (probably) his first, unnamed wife; after his father’s death he was raised by his stepmother, Joan Antrobus, who married John Tuttell. 
+**Parents:** [Thomas Lawrence](/lawrence-thomas-1733-1817/) (d. 1625) and (probably) his first, unnamed wife; after his father’s death he was raised by his stepmother, Joan Antrobus, who married John Tuttell.
 
-**Spouse:** (1) \[name unknown\], by whom he had at least two sons; (2) Elizabeth Smith (m. 1664), widow of Richard Smith of Smithtown. 
+**Spouse:** (1) \[name unknown\], by whom he had at least two sons; (2) Elizabeth Smith (m. 1664), widow of Richard Smith of Smithtown.
 
 **Children:** By first wife: John Lawrence and William Lawrence; with Elizabeth Smith: Mary Lawrence (b. 1665), and possibly other daughters named in some secondary accounts. **Kinship:** Eighth great-grandfather of the post–World War II Smith generation.
 

@@ -2,9 +2,12 @@
 
 ![schieffelin-eugene-1827-1906](/images/schieffelin-eugene-1827-1906-1.png)
 
-**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872).
-**Married:** Catherine Tonnelé Hall (1829–1910), daughter of Valentine Gill Hall and Susan Tonnelé, and sister of Valentine Hall Jr., maternal grandfather of First Lady Eleanor Roosevelt.
-**Children:** None recorded.
+**Parents:** [Henry Hamilton Schieffelin (1783–1865)](/schieffelin-henry-hamilton-1783-1865/) and Maria Theresa Bradhurst (1786–1872). 
+
+**Married:** Catherine Tonnelé Hall (1829–1910), daughter of Valentine Gill Hall and Susan Tonnelé, and sister of Valentine Hall Jr., maternal grandfather of First Lady Eleanor Roosevelt. 
+
+**Children:** None recorded. 
+
 **Kinship:** The second cousin four times removed of the post-World War II Smith generation.
 
 **Early Life and Family Background**
@@ -95,19 +98,9 @@ The starlings flourished and spread rapidly across the continent, ultimately dis
 
 Very quickly sparrows wore out their welcome. In 1881 Fred Mather versified:
 
-**The Poet may sing in the sparrow’s praise,**
-**But our great ornithologist, Dr. Coues, says,**
-**In language of truth and very plain prose,**
-**That the sparrow’s a nuisance and the sooner he goes,**
-**The better we’re off, so to me it’s quite clear,**
-**That the Old World sparrow is not needed here.**
+**The Poet may sing in the sparrow’s praise,But our great ornithologist, Dr. Coues, says,In language of truth and very plain prose,That the sparrow’s a nuisance and the sooner he goes,The better we’re off, so to me it’s quite clear,That the Old World sparrow is not needed here.**
 
-**He defiles our porches, there’s no denying that;**
-**He has ruined my wife’s dress and spoiled my best hat.**
-**He hangs round the bird cage to pilfer the seed,**
-**And gives the canary a foul insect breed.**
-**He never eats worms, let us tell it abroad,**
-**This Old World sparrow is a terrible fraud****.**
+**He defiles our porches, there’s no denying that;He has ruined my wife’s dress and spoiled my best hat.He hangs round the bird cage to pilfer the seed,And gives the canary a foul insect breed.He never eats worms, let us tell it abroad,This Old World sparrow is a terrible fraud**\*\*.\*\*
 
 **The Shakespeare Myth**
 

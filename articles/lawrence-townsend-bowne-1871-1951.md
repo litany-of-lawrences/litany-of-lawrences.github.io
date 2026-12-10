@@ -8,6 +8,8 @@
 
 **Kinship:** Third cousin three times removed of the post–World War II Smith generation.
 
+---
+
 **Education and Military Service**
 
 Townsend Bowne Lawrence graduated from Harvard University in 1894. On 15 January 1896 he enlisted in Troop 2, Squadron A Cavalry, New York City. He was transferred on 21 November 1896 to Troop 1 of the same squadron and was mustered into Troop A, New York Volunteer Cavalry, on 20 May 1898 at Camp Black, Hempstead, Long Island.

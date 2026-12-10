@@ -1,12 +1,12 @@
 # Dandridge, Lemuel (1842–1919)
 
-**Captain, C.S.A.**
+*Captain, C.S.A.*
 
-**Parents:** William Dandridge (1810–1884) and Mary Elizabeth Pendleton (1818–1891). 
+**Parents:** William Dandridge (1810–1884) and Mary Elizabeth Pendleton (1818–1891).
 
 **Spouse:** [Isabella Lawrence (1846–1914)](/lawrence-isabella-1846-1914/)
 
-**Children:** [Edmund Pendleton Dandridge (1880–1959)](/dandridge-edmund-pendleton-1880-1959/) and others who died in infancy. 
+**Children:** [Edmund Pendleton Dandridge (1880–1959)](/dandridge-edmund-pendleton-1880-1959/) and others who died in infancy.
 
 **Kinship:** Husband of the second cousin four times removed of the post–World War II Smith generation.
 

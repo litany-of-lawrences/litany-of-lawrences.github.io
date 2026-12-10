@@ -1,6 +1,10 @@
 # Zara, Katherine Cameron (1976–1995)
 
-**Parents:** [George Alexandre Zara (1949– )](/zara-george-alexandre-1949/) and [Joan Justice Bernard (1948– )](/bernard-joan-justice-1948/). 
+**Parents:** [George Alexandre Zara (1949– )](/zara-george-alexandre-1949/) and [Joan Justice Bernard (1948– )](/bernard-joan-justice-1948/).
+
+**Spouse:** None recorded.
+
+**Children:** None recorded
 
 **Kinship:** Second cousin once removed of the post–World War II Smith generation.
 
