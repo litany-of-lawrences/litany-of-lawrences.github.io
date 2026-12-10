@@ -6,7 +6,9 @@
 
 **Children:** Samuel Burling (1700–1760), Edward Burling Jr. (1703–1770), Mary Burling (1705– ), Sarah Burling (1708– ), and others
 
-**Kinship:** Seventh great-grandfather of the post–World War II Smith generation
+**Kinship:** Seventh great-grandfather of the post–World War II Smith generation.
+
+---
 
 **Early Life and Family**
 

@@ -4,15 +4,17 @@
 
 ![caldwell-james-henry-sr-1793-1863](/images/caldwell-james-henry-sr-1793-1863-1.png)
 
-**Parents:** Edward Henry Caldwell (1759–1802) and Margaret Bolton (1769–1857). 
+**Parents:** Edward Henry Caldwell (1759–1802) and Margaret Bolton (1769–1857).
 
-**Married:** (1) Maria Carter Hall Wormeley (1790–1859); (2) Josephine Rowe (1829–1857). 
+**Married:** (1) Maria Carter Hall Wormeley (1790–1859); (2) Josephine Rowe (1829–1857).
 
-**Other Relationships:** Jane Placide (1804–1835); [Margaret Abrams (1816–1848)](/abrams-margaret-1816-1848/). 
+**Other Relationships:** Jane Placide (1804–1835); [Margaret Abrams (1816–1848)](/abrams-margaret-1816-1848/).
 
 **Children:** With Maria Carter Hall Wormley: [William Shakespeare Caldwell (1821–1874)](/caldwell-william-shakespeare-1821-1874/), Sophia Caldwell (1824–1872); with Josephine Rowe: Harry Stroud Caldwell (1855-1860); with [Margaret Abrams](/abrams-margaret-1816-1848/): [James Henry Caldwell](/caldwell-james-henry-1865-1931/) Jr. (1839–1870), Edward Holland Caldwell (1844–1872.
 
 **Kinship:** Third great-grandfather of the post–World War II Smith generation.
+
+---
 
 **Early Life and Theatrical Beginnings**
 

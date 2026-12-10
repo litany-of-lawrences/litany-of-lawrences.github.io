@@ -4,9 +4,11 @@
 
 **Spouse:** None recorded.
 
-**Children:** None recorded. 
+**Children:** None recorded.
 
-**Kinship:** Third cousin three times removed of the post–World War II Smith generation
+**Kinship:** Third cousin three times removed of the post–World War II Smith generation.
+
+---
 
 **Background**
 

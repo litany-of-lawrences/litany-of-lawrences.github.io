@@ -2,11 +2,13 @@
 
 **Parents:** [Ebenezer Burling (1717–1758)](/burling-ebenezer-1717-1758/) and Mary Lawrence (1718–1776).
 
- **Spouse:** Susanna Carter (m. 1767).
+**Spouse:** Susanna Carter (m. 1767).
 
 **Children:** Ebenezer Burling (1768-1831), Samuel Burling (1770-1843), (1772-1811), Lydia Burling (1775-1844), Anne Burling (1776-1874), William Slocum Burling (1777-1863), Elizabeth Burling Susan Burling (1781-1829), Maria Burling (1789-1781), Thomas Burling (1795-1810).
 
-**Kinship:** First cousin six times removed of the post–World War II Smith generation
+**Kinship:** First cousin six times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Apprenticeship**
 

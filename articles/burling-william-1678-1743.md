@@ -4,9 +4,11 @@
 
 **Spouse:** (1) Rebecca Slocum (1682–1729); (2) Amy Doughty (1695-1747).
 
-**Children:** Mary Burling (1706–1727), Benjamin Burling (1708–1745), William Burling Jr. (1708–1745), Rebecca Burling 1711–1736), Hannah Burling (1713–1777), Sarah Burling (1715–1762), [Ebenezer Burling (1717–1758)](/burling-ebenezer-1717-1758/), Amy Burling (1724-1741). 
+**Children:** Mary Burling (1706–1727), Benjamin Burling (1708–1745), William Burling Jr. (1708–1745), Rebecca Burling 1711–1736), Hannah Burling (1713–1777), Sarah Burling (1715–1762), [Ebenezer Burling (1717–1758)](/burling-ebenezer-1717-1758/), Amy Burling (1724-1741).
 
 **Kinship:** Seventh great-granduncle of the post–World War II Smith generation, who are descended from his brother [Edward Burling (1674–1749)](/burling-edward-1674-1749/).
+
+---
 
 **Early Life and Family**
 
