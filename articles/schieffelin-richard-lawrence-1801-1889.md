@@ -4,13 +4,15 @@ Brigadier General, New York State Infantry
 
 ![schieffelin-richard-lawrence-1801-1889](/images/schieffelin-richard-lawrence-1801-1889-1.png)
 
-**Parents:** [Jacob Schieffelin](/schieffelin-jacob-1757-1835/) II (1757–1835) and [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/). 
+**Parents:** [Jacob Schieffelin](/schieffelin-jacob-1757-1835/) II (1757–1835) and [Hannah Lawrence (1758–1838)](/lawrence-hannah-1758-1838/).
 
 **Spouse:** Margaret Helen McKay (1813–1892).
 
- **Children:** Sarah Sophia Schieffelin (1834–1886), [George Richard Schieffelin (1836–1910)](/schieffelin-george-richard-1836-1910/), [Hannah Lawrence](/lawrence-hannah-1758-1838/) Schieffelin (1840–1935), and Helen Margaret Schieffelin (1841–1895). 
+**Children:** Sarah Sophia Schieffelin (1834–1886), [George Richard Schieffelin (1836–1910)](/schieffelin-george-richard-1836-1910/), [Hannah Lawrence](/lawrence-hannah-1758-1838/) Schieffelin (1840–1935), and Helen Margaret Schieffelin (1841–1895).
 
 **Kinship:** First cousin five times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Education**
 

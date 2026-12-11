@@ -2,13 +2,15 @@
 
 ![schieffelin-joseph-beggs-1927-2016](/images/schieffelin-joseph-beggs-1927-2016-1.jpeg)
 
-**Parents:** [John Jay Schieffelin (1897–1987)](/schieffelin-john-jay-1897-1987/) and Eleanor Curtis Begg (1899–1986). 
+**Parents:** [John Jay Schieffelin (1897–1987)](/schieffelin-john-jay-1897-1987/) and Eleanor Curtis Begg (1899–1986).
 
-**Spouse:** Marilyn J. Preusse (1931– ). 
+**Spouse:** Marilyn J. Preusse (1931– ).
 
-**Children:** Joseph Schieffelin (1958– ), Marilyn Jane Schieffelin (1960– ), Theodore John Schieffelin (1963– ). 
+**Children:** Joseph Schieffelin (1958– ), Marilyn Jane Schieffelin (1960– ), Theodore John Schieffelin (1963– ).
 
 **Kinship:** Sixth cousin of the post–World War II Smith generation.
+
+---
 
 Educated at Groton (Class of 1945), Columbia, and Yale, Joseph combined the family’s intellectual tradition with civic engagement. After moving to Colorado in 1950, he began in banking before shifting to insurance and public policy.
 
