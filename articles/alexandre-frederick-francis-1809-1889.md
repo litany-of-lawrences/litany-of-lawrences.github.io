@@ -8,6 +8,8 @@
 
 **Kinship:** Second great-grandfather of the post–World War II Smith generation.
 
+---
+
 **Early Life and Education**
 
 Frederick Francis Alexandre—also known as François Alexandre—was born on August 5, 1809, in Saint Helier, on the Island of Jersey in the Channel Islands. He was the son of a farmer and was raised in modest circumstances. When his father died, he renounced the family estate—his inheritance under English primogeniture laws—in favor of his sisters, an early sign of the independence and self-reliance that would mark his later life.

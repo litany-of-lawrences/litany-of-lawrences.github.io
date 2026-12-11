@@ -6,6 +6,8 @@
 
 **Kinship:** Second cousin of the post–World War II Smith generation.
 
+---
+
 **Early Life and Family**
 
 Cynthia Lenox Banks Alexandre was born in 1944, the daughter of [Dewitt Loomis Alexandre](/alexandre-dewitt-loomis-1917-1982/) and Cynthia Lenox Banks. She belongs to the branch of the Alexandre family descended from the prominent New York shipping merchant Frederick Francis Alexandre.

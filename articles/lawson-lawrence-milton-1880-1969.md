@@ -2,13 +2,15 @@
 
 ![lawson-lawrence-milton-1880-1969](/images/lawson-lawrence-milton-1880-1969-1.jpeg)
 
-**Parents:** Gaines Lawson (1840–1906) and Laura Lawrence (1845–1894). 
+**Parents:** Gaines Lawson (1840–1906) and Laura Lawrence (1845–1894).
 
-**Spouse:** Marie Joseph Macias (1887–1979). 
+**Spouse:** Marie Joseph Macias (1887–1979).
 
-**Children:** Laura Marie Lawson (1910–1985) and Catherine Lawson (1915–1999). 
+**Children:** Laura Marie Lawson (1910–1985) and Catherine Lawson (1915–1999).
 
 **Kinship:** Fifth cousin three times removed of the post–World War II Smith generation.
+
+---
 
 **Family Background**
 

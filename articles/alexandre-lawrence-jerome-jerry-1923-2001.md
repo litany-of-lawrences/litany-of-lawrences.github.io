@@ -4,11 +4,13 @@
 
 **Parents:** [James Henry Alexandre](/alexandre-james-henry-1848-1912/) III (1915–1963) and [Anne Loomis (1890–1948)](/loomis-anne-1890-1948/).
 
-**Spouse:** (1) Rhea Munroe Elliman (1934–1993),  (2) Katharine Ward  Dickinson Saunders (1929-1984); (3) Margot Edwards (1935–1996).
+**Spouse:** (1) Rhea Munroe Elliman (1934–1993), (2) Katharine Ward Dickinson Saunders (1929-1984); (3) Margot Edwards (1935–1996).
 
 **Children:** With Rhea Munroe Elliman: Nicole Munroe Alexandre (1954– ), Margaret Lindsay Alexandre (1957–2012), and Cary Lawrence Alexandre (1962– ).
 
 **Kinship:** Second cousin of the post–World War II Smith generation.
+
+---
 
 **Early Life and Education**
 

@@ -1,12 +1,14 @@
 # Lawrence, William Miner (1861–1935)
 
-**Parents**: [Abraham Riker Lawrence (1832–1917)](/lawrence-abraham-riker-1832-1917/) and Eliza Williams Miner (1838–1915). 
+**Parents**: [Abraham Riker Lawrence (1832–1917)](/lawrence-abraham-riker-1832-1917/) and Eliza Williams Miner (1838–1915).
 
-**Spouse:** Lavinia Oliver (1869–1916). 
+**Spouse:** Lavinia Oliver (1869–1916).
 
-**Children**: Oliver Philips Lawrence (1892–1975), [Clement Miner Lawrence (1897–1918)](/lawrence-clement-miner-1897-1918/), and Ruth Lawrence (1902–1992). 
+**Children**: Oliver Philips Lawrence (1892–1975), [Clement Miner Lawrence (1897–1918)](/lawrence-clement-miner-1897-1918/), and Ruth Lawrence (1902–1992).
 
 **Kinship**: Sixth cousin four times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Education**
 

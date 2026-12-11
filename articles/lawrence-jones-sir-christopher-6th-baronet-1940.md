@@ -1,12 +1,14 @@
 # Lawrence-Jones, Sir Christopher, 6th Baronet (1940– )
 
-**Parents:** Bertram Edward Jones (1886–1958) and Margaret Louise Cookson (1903–1971). 
+**Parents:** Bertram Edward Jones (1886–1958) and Margaret Louise Cookson (1903–1971).
 
-**Spouse:** Gail Pittar. 
+**Spouse:** Gail Pittar.
 
-**Children:** Mark Christopher Lawrence-Jones (1968–), heir apparent; and John Alexander Lawrence-Jones (1971–). 
+**Children:** Mark Christopher Lawrence-Jones (1968–), heir apparent; and John Alexander Lawrence-Jones (1971–).
 
 **Kinship:** Fifth cousin twice removed of the post–World War II Smith generation.
+
+---
 
 **Education**
 

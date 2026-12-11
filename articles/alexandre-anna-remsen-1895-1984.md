@@ -10,6 +10,8 @@
 
 **Kinship:** First cousin twice removed of the post–World War II Smith generation.
 
+---
+
 **Early Life and Family Background**
 
 Anna Remsen Alexandre was born in 1895 into a socially prominent New York family. She was raised in Manhattan and spent her summers in [Lenox](/lenox/), Massachusetts, at the family residence known as The Gables (see Houses and Estates).

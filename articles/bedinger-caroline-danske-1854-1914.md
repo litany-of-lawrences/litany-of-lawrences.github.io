@@ -2,13 +2,15 @@
 
 ![bedinger-caroline-danske-1854-1914](/images/bedinger-caroline-danske-1854-1914-1.png)
 
-**Parents: [Henry Rutherford Bedinger](/bedinger-henry-rutherford-1812-1858/)** (1812–1858) and [Caroline Bowne Lawrence (1827–1869)](/lawrence-caroline-bowne-1827-1869/).
+**Parents:** Henry Rutherford Bedinger (1812–1858) and [Caroline Bowne Lawrence (1827–1869)](/lawrence-caroline-bowne-1827-1869/).
 
 **Spouse:** Adam Stephen Dandridge (1844–1924).
 
 **Children:** Serena Katherine “Violet” Dandridge (1878–1956), Stephen J. Dandridge (1878–1897), and Dorothea Spottiswoode Dandridge (1896–1907).
 
 **Kinship:** Third cousin three times removed of post-World War II Smith generation.
+
+---
 
 **Early Life and Family Background**
 

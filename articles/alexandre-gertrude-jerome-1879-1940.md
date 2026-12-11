@@ -10,6 +10,8 @@
 
 **Kinship:** Grandaunt of the post–World War II Smith generation.
 
+---
+
 **Early Life**
 
 Gertrude [Jerome Alexandre](/alexandre-jerome-1886-1925/) was born in 1879, the daughter of [James Henry Alexandre](/alexandre-james-henry-1848-1912/), a prominent New York shipping magnate, and his first wife, [Gertrude Jerome](/jerome-gertrude-1853-1883/). Her mother died when she was still a child, and Gertrude was raised by her stepmother, Elizabeth Boyce Lawrence Alexandre, who provided her with the advantages and refinement of the family’s well-connected social circle.

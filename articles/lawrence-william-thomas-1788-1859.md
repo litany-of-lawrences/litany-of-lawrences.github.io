@@ -1,12 +1,14 @@
 # Lawrence, William Thomas (1788–1859)
 
-**Parents:** [Jonathan Lawrence (1737–1812)](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) and Ruth Riker (1746–1818). 
+**Parents:** [Jonathan Lawrence (1737–1812)](/lawrence-jonathan-1737-1812-major-new-york-provincial-militia/) and Ruth Riker (1746–1818).
 
-**Spouse:** Margaret Sophia Müller (1799–1877), daughter of Governor Johannes (Jan) Willem Müller, Dutch governor of St. Martin. 
+**Spouse:** Margaret Sophia Müller (1799–1877), daughter of Governor Johannes (Jan) Willem Müller, Dutch governor of St. Martin.
 
-**Children:** John William Lawrence (1826– ); Augustus Lawrence (1828–1850), died unmarried; and Eliza Riker Lawrence (1831–1907), who married Dr. Alexander S. Wheeler of Elmira, New York. 
+**Children:** John William Lawrence (1826– ); Augustus Lawrence (1828–1850), died unmarried; and Eliza Riker Lawrence (1831–1907), who married Dr. Alexander S. Wheeler of Elmira, New York.
 
 **Kinship:** Fourth cousin six times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Family Background**
 

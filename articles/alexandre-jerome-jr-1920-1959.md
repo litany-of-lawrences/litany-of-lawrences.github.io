@@ -8,6 +8,8 @@
 
 **Kinship:** Second cousin once removed of the post–World War II Smith generation.
 
+---
+
 **Early Life**
 
 [Jerome Alexandre](/alexandre-jerome-1886-1925/) Jr. was born in 1920, the son of [Jerome Alexandre](/alexandre-jerome-1886-1925/) and Helene Gertrude Jones. His father’s death in 1925 left him an orphan at a young age, and he was raised primarily by his half-sister Nathalie Alexandre Biddle. He inherited a portion of his grandfather’s fortune, held in trust until his twenty-first birthday.

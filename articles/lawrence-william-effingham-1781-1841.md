@@ -2,11 +2,13 @@
 
 **Parents:** Effingham Erasmus Lawrence (1735–1806) and Catherine Farmer (1752–1806).
 
- **Spouse:** Mary Ann George Smither (1797–1880). 
+**Spouse:** Mary Ann George Smither (1797–1880).
 
-**Children:** [Robert William Lawrence (1807–1833)](/lawrence-robert-william-1807-1833/), Charles Lawrence (1818– ), Mary Ann Lawrence (1821–1881), [William Lawrence (1823–1898)](/lawrence-william-1823-1898/), Eliza Lawrence (1825–1844), John Effingham Lawrence (1828–1874), Edward Effingham Lawrence (1830–1890) and Effingham Billopp Lawrence (1830–1908) (twins), Emily Lawrence (1832–1855), Octavius Vernon Lawrence (1836–1915), Caroline Lawrence (1837–1865), and Fermor Lawrence (1840– ). 
+**Children:** [Robert William Lawrence (1807–1833)](/lawrence-robert-william-1807-1833/), Charles Lawrence (1818– ), Mary Ann Lawrence (1821–1881), [William Lawrence (1823–1898)](/lawrence-william-1823-1898/), Eliza Lawrence (1825–1844), John Effingham Lawrence (1828–1874), Edward Effingham Lawrence (1830–1890) and Effingham Billopp Lawrence (1830–1908) (twins), Emily Lawrence (1832–1855), Octavius Vernon Lawrence (1836–1915), Caroline Lawrence (1837–1865), and Fermor Lawrence (1840– ).
 
 **Kinship:** First cousin six times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Family Background**
 
@@ -38,6 +40,6 @@ A strong proponent of education, in 1826 he drafted a plan for the Cornwall Coll
 
 **Reputation and Death**
 
-William Effingham Lawrence died  at Launceston on 18 April 1841. Contemporary tributes praised his intellect, integrity, and public service. One obituary wrote that he was “foremost in advocating popular rights… a valuable friend, an able advocate, a disinterested patriot… by pursuing an honest and honourable course of public life… he had rendered himself greatly prized and esteemed.”
+William Effingham Lawrence died at Launceston on 18 April 1841. Contemporary tributes praised his intellect, integrity, and public service. One obituary wrote that he was “foremost in advocating popular rights… a valuable friend, an able advocate, a disinterested patriot… by pursuing an honest and honourable course of public life… he had rendered himself greatly prized and esteemed.”
 
 (Adapted in part from the Australian *Dictionary of Biography*.)

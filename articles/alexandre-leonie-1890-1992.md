@@ -8,6 +8,8 @@
 
 **Kinship:** First cousin twice removed of the post–World War II Smith generation.
 
+---
+
 **Early Life and Charitable Activities**
 
 Leonie Alexandre was born in 1890, the daughter of James Joseph Alexandre, a steamship magnate, and Nathalie Edsall Alexandre. She grew up at Nirvana, the family estate on the Stamford waterfront, which became a setting for many Alexandre family gatherings and charitable events.

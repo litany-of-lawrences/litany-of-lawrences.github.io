@@ -2,9 +2,13 @@
 
 **Parents:** James Joseph Alexandre (1844–1894) and Nathalie Edsall (1863–1944).
 
-**Spouse:** (1) Violet Adelaide Oakley (1884–1918); (2) Helene Gertrude Jones (1893–1935). Children: With Violet Adelaide Oakley: Nathalie Alexandre (1907–2001), Adelaide Alexandre (1910–1910); with Helene Gertrude Jones: Jerome Alexandre Jr. (1920–1959).
+**Spouse:** (1) Violet Adelaide Oakley (1884–1918); (2) Helene Gertrude Jones (1893–1935). 
+
+**Children:** With Violet Adelaide Oakley: Nathalie Alexandre (1907–2001), Adelaide Alexandre (1910–1910); with Helene Gertrude Jones: Jerome Alexandre Jr. (1920–1959).
 
 **Kinship:** First cousin twice removed of the post–World War II Smith generation.
+
+---
 
 **Early Life**
 

@@ -6,7 +6,9 @@
 
 **Children:** Anna Remsen Schenck (1919–1993).
 
-Kinship: First cousin twice removed of the post–World War II Smith generation.
+**Kinship:** First cousin twice removed of the post–World War II Smith generation.
+
+---
 
 **Early Life**
 

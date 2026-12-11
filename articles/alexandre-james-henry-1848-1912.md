@@ -8,6 +8,8 @@
 
 **Kinship:** Great-grandfather of the post–World War II Smith generation.
 
+---
+
 **Early Life**
 
 James Henry Alexandre was born in 1848, the son of [Frederick Francis Alexandre](/alexandre-frederick-francis-1894-1968/), founder of the [Alexandre Line](/alexandre-line/), and Marie Cipriant. He grew up in New York City and Staten Island, where he developed an early interest in horses and yachting. As a boy, he rode on the track at Jerome Park, the center of New York’s Gilded Age racing world.

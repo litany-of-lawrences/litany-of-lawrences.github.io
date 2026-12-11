@@ -8,6 +8,8 @@
 
 **Kinship:** Granduncle of the post–World War II Smith generation.
 
+---
+
 **Early Life**
 
 [James Henry Alexandre](/alexandre-james-henry-1848-1912/) Jr. was born in 1883, the elder child of [James Henry Alexandre](/alexandre-james-henry-1848-1912/) and [Gertrude Jerome](/jerome-gertrude-1853-1883/). His mother died when he was an infant, and he was brought up largely under the influence of his stepmother, Elizabeth Boyce Lawrence Alexandre, connecting him closely with the Lawrence and Boyce families of Bayside and Staten Island.

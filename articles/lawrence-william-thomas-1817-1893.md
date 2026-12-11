@@ -1,16 +1,18 @@
 # Lawrence, William Thomas (1817–1893)
 
-**Parents:** [John Lawrence Lawrence (1785–1849)](/lawrence-john-lawrence-1785-1849/) and Sarah Augusta Smith (1784–1877). 
+**Parents:** [John Lawrence Lawrence (1785–1849)](/lawrence-john-lawrence-1785-1849/) and Sarah Augusta Smith (1784–1877).
 
-**Spouse:** Sophie Clinch Tilley (1832–1894). 
+**Spouse:** Sophie Clinch Tilley (1832–1894).
 
-**Children:** Sarah Lawrence (1854–1857); Sophia St. Germain Lawrence (1858– ); Alice Montgomery Lawrence (1863–1895); and Margaret Woodhull Lawrence (1866– ). 
+**Children:** Sarah Lawrence (1854–1857); Sophia St. Germain Lawrence (1858– ); Alice Montgomery Lawrence (1863–1895); and Margaret Woodhull Lawrence (1866– ).
 
 **Kinship:** Fifth cousin five times removed of the post–World War II Smith generation.
 
+---
+
 **Early Life and Family Background**
 
-William Thomas Lawrence  was born in New York City on February 7, 1817. He was a member of the long-established Lawrence and Smith families of New York. Through his mother, he was descended from the Smiths of Smithtown, Long Island.
+William Thomas Lawrence was born in New York City on February 7, 1817. He was a member of the long-established Lawrence and Smith families of New York. Through his mother, he was descended from the Smiths of Smithtown, Long Island.
 
 **Career**
 

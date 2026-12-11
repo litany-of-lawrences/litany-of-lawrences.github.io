@@ -6,6 +6,8 @@
 
 **Built:** 1849
 
+---
+
 **Architectural Description**
 
 Bay Lawn was a large mid-nineteenth-century country estate overlooking Little Neck Bay in what is now the Bayside section of Queens. The mansion was a substantial, three-story residence of formal, classically influenced design, surrounded by landscaped grounds suitable for large social gatherings. Contemporary photographs show a broad, symmetrical structure with a columned veranda wrapping the principal façade, deep eaves with decorative brackets, and tall sash windows, giving the house both grandeur and openness to its waterfront setting.

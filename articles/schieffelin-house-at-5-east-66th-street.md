@@ -8,9 +8,13 @@
 
 **Architect:** **Richard Howland Hunt**
 
+---
+
 **Architect**
 
-**Richard Howland Hunt** **(**1862–1931) was a prominent New York architect, born in Paris and the son of the legendary Richard Morris Hunt, one of America's foremost Gilded Age designers. After studying at MIT and the École des Beaux-Arts in Paris (following his father's path), Richard joined his father's firm in 1887, later partnering with his brother Joseph as Hunt & Hunt after their father's death in 1895. He continued many of his father's projects, including elements of the Metropolitan Museum of Art, while attracting wealthy clients for opulent residences. Unlike his father's more historical French château influences, Richard drew from the flamboyant, early 20th-century "modern" French or cartouche style—characterized by exuberant ornamentation—for this commission, producing a refined yet lavish townhouse that showcased his skill in Beaux-Arts detailing and site-sensitive elegance.
+---
+
+**Richard Howland Hunt** \*\*(\*\*1862–1931) was a prominent New York architect, born in Paris and the son of the legendary Richard Morris Hunt, one of America's foremost Gilded Age designers. After studying at MIT and the École des Beaux-Arts in Paris (following his father's path), Richard joined his father's firm in 1887, later partnering with his brother Joseph as Hunt & Hunt after their father's death in 1895. He continued many of his father's projects, including elements of the Metropolitan Museum of Art, while attracting wealthy clients for opulent residences. Unlike his father's more historical French château influences, Richard drew from the flamboyant, early 20th-century "modern" French or cartouche style—characterized by exuberant ornamentation—for this commission, producing a refined yet lavish townhouse that showcased his skill in Beaux-Arts detailing and site-sensitive elegance.
 
 **Architectural Description**:
 
@@ -34,7 +38,7 @@ On the second floor, the library extended across the width of the house overlook
 
 **History**
 
-In 1891 [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) married Maria Louise Vanderbilt Shepard. At first they lived in a mansion on East 57th St, (which had been given to them as a wedding present)  but commerce began encouraging, and Maria’s mother, Margaret Vanderbilt Shepard, purchased  5 and 7 East 66th Street (next door to the former home of Ulysses S. Grant) and commissioned  Richard Hpwland Hunt to design a double townhouse in the fashionable French style. The Schieffelins lived in the house while their ten children were being raised; then in 1925, when—following the trend among wealthy New Yorkers—they moved to an apartment at 620 Park Avenue, leaving the house to family. By the mid-1930s, occupants like Dr. Carl Eggers continued grand entertainments. Post-World War II, in 1947, the mansion was sold to the Lotos Club, which still occupies it.
+In 1891 [William Jay Schieffelin](/schieffelin-william-jay-1866-1955/) married Maria Louise Vanderbilt Shepard. At first they lived in a mansion on East 57th St, (which had been given to them as a wedding present) but commerce began encouraging, and Maria’s mother, Margaret Vanderbilt Shepard, purchased 5 and 7 East 66th Street (next door to the former home of Ulysses S. Grant) and commissioned Richard Hpwland Hunt to design a double townhouse in the fashionable French style. The Schieffelins lived in the house while their ten children were being raised; then in 1925, when—following the trend among wealthy New Yorkers—they moved to an apartment at 620 Park Avenue, leaving the house to family. By the mid-1930s, occupants like Dr. Carl Eggers continued grand entertainments. Post-World War II, in 1947, the mansion was sold to the Lotos Club, which still occupies it.
 
 ![schieffelin-house-at-5-east-66th-street](/images/schieffelin-house-at-5-east-66th-street-6.jpeg)
 

@@ -1,12 +1,24 @@
-# Alexandre, Frederick Francis (1894–1968)
+# Alexandre, Fred
+
+---
+
+---
+
+---
+
+# erick Francis (1894–1968)
 
 ![alexandre-frederick-francis-1894-1968](/images/alexandre-frederick-francis-1894-1968-1.png)
 
-**Parents:** [James Henry Alexandre (1848–1912)](/alexandre-james-henry-1848-1912/) and Elizabeth Boyce Lawrence (1862–1906). Spouse: Regina Mathilde Saportas (1898–1957)..
+**Parents:** [James Henry Alexandre (1848–1912)](/alexandre-james-henry-1848-1912/) and Elizabeth Boyce Lawrence (1862–1906). 
+
+**Spouse:** Regina Mathilde Saportas (1898–1957). 
 
 **Children:** Elizabeth Lawrence Alexandre (1917–1964), Frederick Francis Alexandre Jr. (1920–1945), Mathilde Marie Alexandre (1921–2009), Joan Alexandre (1923–1984), Lawrence Armitage Alexandre (1924–1996), Anthony Joseph Alexandre (1926–2021), and Patricia Jane Alexandre (1928–2017).
 
 **Kinship:** Granduncle of the post–World War II Smith generation.
+
+---
 
 **Early Life and Education**
 
@@ -24,7 +36,7 @@ After the war, Alexandre entered finance and became a senior partner at the New 
 
 Alexandre’s lifelong passion was the world of horses and coaching. He was a member of the Coaching Club, vice president of the United Hunt Association, and a member of the Turf and Field Club. He served on the board of the Rockaway Hunting Club in Lawrence, Long Island, and raced steeplechase horses during the 1930s. He and his wife Regina were noted figures in New York’s equestrian social circles and attended the 1938 Horse Show Ball, an important event in the metropolitan sporting calendar.
 
-**Family Gatherings and Social Standing** 
+**Family Gatherings and Social Standing**
 
 The family’s hospitality was well known. The *Brooklyn Daily Eagle* reported on the Alexandres’ 1937 Christmas dinner:
 

@@ -2,13 +2,15 @@
 
 ![lawrence-william-van-duzer-1842-1927](/images/lawrence-william-van-duzer-1842-1927-1.jpeg)
 
-**Parents:** Robert David Lawrence (1808–1896) and Keturah (Catherine) Louisa van Duzer (1809–1896). 
+**Parents:** Robert David Lawrence (1808–1896) and Keturah (Catherine) Louisa van Duzer (1809–1896).
 
-**Spouse:** Sarah Elizabeth Bates (1845–1926). 
+**Spouse:** Sarah Elizabeth Bates (1845–1926).
 
-**Children:** Alice Manning Lawrence (1868–1960), Louise Adele Lawrence (1871–1965), Anna Bates Lawrence (1871–1950), [Arthur William Lawrence (1875–1937)](/lawrence-arthur-william-1875-1937/), and Dudley Bates Lawrence (1875–1970). 
+**Children:** Alice Manning Lawrence (1868–1960), Louise Adele Lawrence (1871–1965), Anna Bates Lawrence (1871–1950), [Arthur William Lawrence (1875–1937)](/lawrence-arthur-william-1875-1937/), and Dudley Bates Lawrence (1875–1970).
 
 **Kinship:** Fourth cousin four times removed of the post–World War II Smith generation.
+
+---
 
 **Early Life and Family Background**
 

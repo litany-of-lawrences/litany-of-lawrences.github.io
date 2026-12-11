@@ -10,6 +10,8 @@
 
 **Kinship:** Second cousin of the post–World War II Smith generation.
 
+---
+
 **Early Life and Education**
 
 [Dewitt Loomis Alexandre](/alexandre-dewitt-loomis-1917-1982/) II was born in 1949, the son of [Dewitt Loomis Alexandre](/alexandre-dewitt-loomis-1917-1982/) and [Cynthia Lenox Banks Alexandre](/alexandre-cynthia-lenox-banks-1944/). He attended Salisbury School in Connecticut and later graduated from the University of Denver.

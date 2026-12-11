@@ -1,10 +1,10 @@
 # Loomis, Anne (1890–1948)
 
-**Parents:** Dewitt Loomis (1850–1907) and Anne Williams Wallace (1869–1940). 
+**Parents:** Dewitt Loomis (1850–1907) and Anne Williams Wallace (1869–1940).
 
-**Spouse:** James Henry Alexandre (1883–1956). 
+**Spouse:** James Henry Alexandre (1883–1956).
 
-**Children:** [James Henry Alexandre](/alexandre-james-henry-1848-1912/) III (1915–1963), [Dewitt Loomis Alexandre (1917–1982)](/alexandre-dewitt-loomis-1917-1982/), and Lawrence Jerome Alexandre (1923–2001). 
+**Children:** [James Henry Alexandre](/alexandre-james-henry-1848-1912/) III (1915–1963), [Dewitt Loomis Alexandre (1917–1982)](/alexandre-dewitt-loomis-1917-1982/), and Lawrence Jerome Alexandre (1923–2001).
 
 **Kinship:** Wife of the granduncle of the post–World War II Smith generation.
 

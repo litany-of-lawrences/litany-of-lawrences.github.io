@@ -1,10 +1,12 @@
-# Bedford
+# Bedford0
 
 ![bedford](/images/bedford-1.jpeg)
 
 **Location:** near Shepherdstown in Jefferson County, Virginia (now West Virginia). The estate sat in the Shenandoah Valley region, close to the Potomac River
 
 **Built:** 1799-1801.
+
+---
 
 **Architectural Description**
 
